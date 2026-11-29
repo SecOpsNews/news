@@ -1,5 +1,136 @@
 [
  {
+  "id": "secopsnews-rundown-2026-11-29-pm",
+  "generated": "2026-11-29T16:17:23Z",
+  "title": "SecOps rundown, Sun 29 Nov afternoon: 5 critical, 1 advisories",
+  "counts": {
+   "last_24h": 13,
+   "critical": 5,
+   "advisories": 1,
+   "status": 1
+  },
+  "providers": [
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 5,
+   "items": [
+    {
+     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+     "source": "BleepingComputer",
+     "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]"
+    },
+    {
+     "title": "Drupal warns of new site takeover flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]"
+    },
+    {
+     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+     "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+     "source": "The Hacker News",
+     "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution."
+    },
+    {
+     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+     "source": "The Hacker News",
+     "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday."
+    },
+    {
+     "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+     "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
+     "source": "The Register",
+     "summary": "India’s free e-government platform has a critical SQL injection flaw that thousands of organizations must patch to protect up to two billion citizens. The platform is called the Digital Infrastructure for Governance…"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 1,
+   "items": [
+    {
+     "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 23,
+   "items": [
+    {
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+     "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Unkernel and Trynix just transported computing to 2035",
+     "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+     "source": "The Register"
+    },
+    {
+     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+     "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+     "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+     "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "New Boston Scientific data breach exposes personal, medical info",
+     "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "pCloud confirms password manager hack after suspicious login alerts",
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 0,
+   "items": []
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Incident with Actions",
+     "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-11-28-pm",
   "generated": "2026-11-28T16:12:13Z",
   "title": "SecOps rundown, Sat 28 Nov afternoon: 8 critical, 2 advisories",
@@ -2193,177 +2324,6 @@
      "title": "Service is operating normally: [RESOLVED] Increased Connectivity issues in US-EAST-1",
      "url": "https://status.aws.amazon.com/",
      "source": "AWS"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-15-pm",
-  "generated": "2026-11-15T14:47:05Z",
-  "title": "SecOps rundown, Sun 15 Nov afternoon: 7 critical, 16 advisories",
-  "counts": {
-   "last_24h": 8,
-   "critical": 7,
-   "advisories": 16,
-   "status": 7
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 5
-   },
-   {
-    "name": "GitHub",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 7,
-   "items": [
-    {
-     "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
-     "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-     "source": "The Hacker News",
-     "summary": "A type confusion flaw in PostgreSQL lets a database user who can create objects run code on the server. Updates released yesterday fix it, along with 51 other security flaws. Full protection from this flaw also…"
-    },
-    {
-     "title": "Check Point warns of zero-day flaw exploited for root access",
-     "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-     "source": "BleepingComputer",
-     "summary": "Check Point Software has released emergency hotfixes to address a high-severity flaw that hackers have been exploiting to gain root privileges and establish persistence on vulnerable devices since late October. [...]"
-    },
-    {
-     "title": "How one AI agent exposed five critical enterprise security gaps",
-     "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-     "source": "BleepingComputer",
-     "summary": "An AI agent built to automate invoice processing could be manipulated into changing vendor bank details through a malicious email, without triggering traditional security alerts. Token Security examines five critical…"
-    },
-    {
-     "title": "Hackers Exploit New N-central Zero-Day Hours After PoC Publication",
-     "url": "https://www.securityweek.com/hackers-exploit-new-n-central-zero-day-hours-after-poc-publication/",
-     "source": "SecurityWeek",
-     "summary": "Dubbed 4EverAble2Shell, the flaw could allow remote, unauthenticated attackers to execute code with root privileges."
-    },
-    {
-     "title": "PHP2Shell Exploited in Destructive Check Point Gateway Attacks",
-     "url": "https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/",
-     "source": "SecurityWeek",
-     "summary": "PHP2Shell enabled initial compromise, while CVE-2026-123039 allowed attackers to elevate privileges to root."
-    },
-    {
-     "title": "Nightmare Eclipse Drops Windows Zero-Day Exploit ‘SignDrop’",
-     "url": "https://www.securityweek.com/nightmare-eclipse-drops-windows-zero-day-exploit-signdrop/",
-     "source": "SecurityWeek",
-     "summary": "It abuses CLFS and Windows Defender to trigger arbitrary file creation in the context of the antimalware process."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 16,
-   "items": [
-    {
-     "title": "CastleRAT - 179,745 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/CastleRAT",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "AI Source Code Analysis Detection Evasion Techniques",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/18",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "[REVIVE-SA-2026-004] Revive Adserver Vulnerabilities",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/23",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "APPLE-SA-11-09-2026-1 iOS 27.2.1 and iPadOS 27.2.1",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/24",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "APPLE-SA-11-09-2026-2 iOS 26.7.3 and iPadOS 26.7.3",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/25",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "APPLE-SA-11-09-2026-3 iOS 18.7.12 and iPadOS 18.7.12",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/26",
-     "source": "Full Disclosure"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 37,
-   "items": [
-    {
-     "title": "Stolen Fireworks AI Key Led to Cursor Data Breach and Trojanized Claude Code Extension",
-     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "US disrupts North Korean campaign behind $400 million crypto theft",
-     "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Cursor confirms security breach led to malicious Claude Code extension",
-     "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-     "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
-     "url": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
-     "url": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Is AI Making Us Worse at Cybersecurity?",
-     "url": "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Big Tech takes a beating as online safety experts accuse companies of doing bare minimum",
-     "url": "https://www.theregister.com/security/2026/11/14/big-tech-takes-a-beating-as-online-safety-experts-accuse-companies-of-doing-bare-minimum/5309302",
-     "source": "The Register"
-    },
-    {
-     "title": "This year’s bug count just passed 100K",
-     "url": "https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882",
-     "source": "The Register"
-    },
-    {
-     "title": "FAA Ground Stop Issued Due to ‘Extraordinary Circumstances’",
-     "url": "https://www.securityweek.com/faa-ground-stop-issued-due-to-extraordinary-circumstances/",
-     "source": "SecurityWeek"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 0,
-   "items": []
-  },
-  "outages": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Copilot experiencing degraded model availability for some GPT models",
-     "url": "https://www.githubstatus.com/incidents/51drrqvsv66g",
-     "source": "GitHub"
-    },
-    {
-     "title": "Incident with Pull Requests",
-     "url": "https://www.githubstatus.com/incidents/1xzmt89vv61l",
-     "source": "GitHub"
     }
    ]
   }

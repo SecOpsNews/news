@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T16:12:13Z",
+ "generated": "2026-11-29T16:17:23Z",
  "stars": 75,
  "counts": {
-  "last_24h": 16,
-  "critical": 8,
-  "advisories": 2,
-  "status": 0
+  "last_24h": 13,
+  "critical": 5,
+  "advisories": 1,
+  "status": 1
  },
  "providers": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "name": "GitHub",
-   "notices": 0
+   "notices": 1
   },
   {
    "name": "Slack",
@@ -38,6 +38,123 @@
   }
  ],
  "items": [
+  {
+   "source": "GitHub",
+   "category": "status",
+   "title": "Incident with Actions",
+   "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+   "published": "2026-11-29T13:42:52Z",
+   "summary": "Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138102: D-Link DIR-620S Diagnostic anweb os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138102",
+   "published": "2026-11-29T07:40:09Z",
+   "summary": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138165: D-Link R15 Upload nodered os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138165",
+   "published": "2026-11-29T07:40:08Z",
+   "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138199: D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138199",
+   "published": "2026-11-29T07:40:08Z",
+   "summary": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138201: D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138201",
+   "published": "2026-11-29T07:40:07Z",
+   "summary": "A vulnerability was identified in D-Link DIR-629 1.03.B01CN. Affected is an unknown function of the file /etc/services/DEVICE.TIME.php of the component NTP Time Service. Such manipulation of the argument server leads…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138082: Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138082",
+   "published": "2026-11-28T23:45:21Z",
+   "summary": "A vulnerability has been found in Tenda AC10U 15.03.06.48multiTDE01. This vulnerability affects the function ateifconfigset of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138090: Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138090",
+   "published": "2026-11-28T23:45:21Z",
+   "summary": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ateifconfigset of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138091: Tenda AC10U Web UI telnet TendaTelnet missing authentication",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138091",
+   "published": "2026-11-28T23:45:20Z",
+   "summary": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published": "2026-11-28T23:45:19Z",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138005: TRENDnet TEW-751DR UPnP Event gena.php GENA_notify_init os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138005",
+   "published": "2026-11-28T16:57:27Z",
+   "summary": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENAnotifyinit of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "published": "2026-11-28T16:57:20Z",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Unkernel and Trynix just transported computing to 2035",
+   "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+   "published": "2026-11-28T16:57:20Z",
+   "summary": "What's the difference between just-for-fun demo hacks, and serious carefully designed large-scale software architecture? It's the quick-and-dirty jobs that end up transforming computing. A blog post earlier this week…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "published": "2026-11-28T16:57:19Z",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.",
+   "critical": false
+  },
   {
    "source": "The Hacker News",
    "category": "news",
@@ -496,402 +613,6 @@
    "published": "2026-11-27T04:18:56Z",
    "summary": "India’s free e-government platform has a critical SQL injection flaw that thousands of organizations must patch to protect up to two billion citizens. The platform is called the Digital Infrastructure for Governance…",
    "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136823: D-Link R32 flupl self Endpoint httpd os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136823",
-   "published": "2026-11-26T21:41:41Z",
-   "summary": "A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-133971: Authentication Bypass Vulnerability in HPE Networking Management Software (Airwave)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-133971",
-   "published": "2026-11-26T21:41:40Z",
-   "summary": "An authentication bypass vulnerability exists in the web management interface of HPE Networking Management Software (Airwave). Successful exploitation could allow an unauthenticated remote attacker to gain…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-133972: Authentication Bypass Vulnerabilities in API of HPE Networking Management Software (Airwave)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-133972",
-   "published": "2026-11-26T21:41:40Z",
-   "summary": "A vulnerability in system functionality could allow an attacker with network access to bypass authentication. Successful exploitation could potentially allow an attacker to perform unauthorized actions, affecting…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-133973: Unauthenticated Command Injection Vulnerability in Web-Based Management Interface of HPE Networking Management Software (Airwave)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-133973",
-   "published": "2026-11-26T21:41:39Z",
-   "summary": "A command injection vulnerability exists in the web-based management interface of HPE Networking Management Software (Airwave). Successful exploitation could allow an unauthenticated remote attacker to execute…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-135203: JavaScript payload-mapping sandbox escape allows arbitrary code execution in the connectivity service",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-135203",
-   "published": "2026-11-26T21:41:39Z",
-   "summary": "In Eclipse Ditto versions 0.3.0-M1 through 3.8.15 and 3.9.0 through 3.9.9, the JavaScript payload mapper of the connectivity service executes user-supplied mapping scripts in a Mozilla Rhino engine without a…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-124840: Legacy GINA recovery-session purpose confusion permits takeover",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-124840",
-   "published": "2026-11-26T21:41:38Z",
-   "summary": "SEPPmail Secure Email Gateway before 15.1.2 reuses a broad legacy GINA session purpose across registration and recovery workflows. A remote attacker who knows an account security answer can use a recovery session in…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-124843: Hard-coded fallback cryptographic key enables token forgery",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-124843",
-   "published": "2026-11-26T21:41:38Z",
-   "summary": "SEPPmail Secure Email Gateway before 15.1.2 uses a source-visible hard-coded fallback secret for legacy GINA token and Large File Transfer cryptographic operations when expected key material is unavailable or…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-131767: WordPress FunnelKit Automations plugin <= 3.9.0.1 - PHP Object Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-131767",
-   "published": "2026-11-26T21:41:37Z",
-   "summary": "Deserialization of Untrusted Data vulnerability in Aman FunnelKit Automations wp-marketing-automations allows Object Injection.This issue affects FunnelKit Automations: from n/a through 3.9.0.1.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-134481: WordPress Ultimate Member plugin <= 2.14.1 - PHP Object Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-134481",
-   "published": "2026-11-26T21:41:36Z",
-   "summary": "Deserialization of Untrusted Data vulnerability in Ultimate Member Ultimate Member ultimate-member allows Object Injection.This issue affects Ultimate Member: from n/a through 2.14.1.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-130637: Pre-authentication server-side template injection in SEPPMAIL Secure E-Mail Gateway",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-130637",
-   "published": "2026-11-26T21:41:36Z",
-   "summary": "SEPPMAIL Secure E-Mail Gateway versions before 15.1.2 are affected by a pre-authentication server-side template injection vulnerability that allows unauthenticated remote attackers to disclose sensitive account…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137567: llama.cpp b11450 before b12658 Out-of-Bounds Write via RPC copy_tensor",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137567",
-   "published": "2026-11-26T21:41:35Z",
-   "summary": "llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to write to arbitrary heap addresses via zero-element destination tensors.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-104998: Product Input Fields for WooCommerce <= 2.1.0 - Unauthenticated Arbitrary File Upload via Cart File Upload Field",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-104998",
-   "published": "2026-11-26T21:41:35Z",
-   "summary": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the processfileinputfield function. This is due to missing file…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-133951: Simple Membership <= 4.8.9 - Unauthenticated Privilege Escalation to Editor via Forged 'swpm_level_hash'",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-133951",
-   "published": "2026-11-26T21:41:34Z",
-   "summary": "The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 4.8.9 This is due to the site-wide signing secret swpmprivatekeyone being generated at install time…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-134173: Iptanus File Upload <= 5.3.1 - Unauthenticated Arbitrary File Deletion via 'wfu_ajax_action_handshake' and 'wfu_ajax_action_send_email_notification' AJAX Actions",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-134173",
-   "published": "2026-11-26T21:41:34Z",
-   "summary": "The WordPress File Upload plugin for WordPress is vulnerable to Arbitrary File Deletion in versions up to, and including, 5.3.1 via the 'wfuajaxactionhandshake' and 'wfuajaxactionsendemailnotification' AJAX Actions.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-135641: WP Job Portal <= 2.7.2 - Unauthenticated Privilege Escalation via Account Takeover to 'wpjobportal-socialid' Cookie",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-135641",
-   "published": "2026-11-26T21:41:33Z",
-   "summary": "The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Authentication Bypass leading to Account Takeover in all versions up to, and including, 2.7.2…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136240: PDF Invoice for WooCommerce + Drag and Drop Template Builder <= 7.2.0 - Unauthenticated PHP Object Injection to Arbitrary File Deletion via 'billing_address.first_name' Parameter via WC Store API Checkout",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136240",
-   "published": "2026-11-26T21:41:33Z",
-   "summary": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input . This…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-126984: Pulp_python: pulp_python: pull-through caching fetches a client-supplied url with the remote's credentials",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-126984",
-   "published": "2026-11-26T21:41:32Z",
-   "summary": "A server-side request forgery flaw has been found in the getremoteartifacturl() function in pulppython/app/models.py of the pull-through caching feature in the pulppython package. The function uses the redirect query…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137481: Traefik before 2.11.62 Authorization Bypass via sanitizePath Path-Parameter Dot-Segments",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137481",
-   "published": "2026-11-26T21:41:32Z",
-   "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option leaves dot-segments carrying path parameters, such as /..;x/, unresolved when…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137494: Budibase before 4.0.0 Cross-Tenant File Deletion via Attachment Key",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137494",
-   "published": "2026-11-26T21:41:31Z",
-   "summary": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-   "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-   "published": "2026-11-26T21:41:31Z",
-   "summary": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail…",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137498: Budibase Server 3.39.18 before 4.0.0 MongoDB Filter Erasure via __proto__ Keys",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137498",
-   "published": "2026-11-26T21:41:31Z",
-   "summary": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying proto as a dynamic JSON key in PUBLIC queries.…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-   "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-   "published": "2026-11-26T21:41:30Z",
-   "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137499: Budibase 3.41.0 before 4.0.0 Account Takeover via Unverified-Email OIDC Linking",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137499",
-   "published": "2026-11-26T21:41:30Z",
-   "summary": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137536: ToolJet before 3.21.94-beta Account Takeover via SSO Email-Based Account Linking",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137536",
-   "published": "2026-11-26T21:41:30Z",
-   "summary": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking emailverified or…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "published": "2026-11-26T21:41:30Z",
-   "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert…",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137544: LaraDashboard before 1.5.0 Path Traversal RCE via module.json Namespace Parsing",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137544",
-   "published": "2026-11-26T21:41:29Z",
-   "summary": "LaraDashboard before 1.5.0 contains a path traversal vulnerability in module.json providers and composer.json psr-4 namespace parsing that derives destination folder names without excluding traversal characters.…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-   "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-   "published": "2026-11-26T21:41:29Z",
-   "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-   "critical": false
-  },
-  {
-   "source": "Graham Cluley",
-   "category": "blog",
-   "title": "New York bans AI chatbot toys – but not in time for Christmas",
-   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys",
-   "published": "2026-11-26T21:41:28Z",
-   "summary": "Talking teddies that describe massacres and help kids break bedtime rules? New York has had enough, and has banned AI chatbot toys for five years. Just not in time for Christmas.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-137550: Frappe Framework before 15.122.0 Authorization Bypass via Document.update()",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137550",
-   "published": "2026-11-26T21:41:28Z",
-   "summary": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "published": "2026-11-26T21:41:28Z",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "published": "2026-11-26T21:41:23Z",
-   "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need…",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Hackers help themselves to 1Password's source code and customer data",
-   "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-   "published": "2026-11-26T21:41:23Z",
-   "summary": "1Password is reassuring customers that their vaults remain secure after an attacker breached its systems and stole account information and private source code. The Canadian security biz disclosed this week that an…",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "published": "2026-11-26T21:41:22Z",
-   "summary": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025.",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Company was religious about backups but sinned by leaving them exposed",
-   "url": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-   "published": "2026-11-26T21:41:22Z",
-   "summary": "Welcome, once again, to PWNED, where we’re thankful every time someone leaves a password sticky note on a monitor or fails to delete a terminated employee’s admin account. But neither of those common occurrences is…",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-   "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Wyoming uranium operation shuts down after cyberattack",
-   "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "Peninsula Energy has temporarily shut down its Wyoming uranium operation after a \"cybersecurity incident\" affected plant and wellfield control systems. The Australian uranium producer said on Wednesday that it had…",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and…",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Indie web browser Ladybird enters alpha testing",
-   "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "The independent Ladybird web browser has reached an important milestone: an alpha test version. What's more, it works well. These may not be the criteria by which some will judge it, though. Earlier this week, the…",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-   "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "Travel giant Flight Centre Travel Group (FLT) says \"a significant number of customer records\" may have been accessed by \"unknown persons\" following a cyberattack. The Brisbane-headquartered company said the incident…",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-   "published": "2026-11-26T21:41:21Z",
-   "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "UK privacy watchdog faces probe into its workplace culture",
-   "url": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
-   "published": "2026-11-26T21:41:20Z",
-   "summary": "Britain's privacy watchdog is getting a taste of its own medicine, with an independent review set to examine the culture, governance, and accountability surrounding the events that led to former Information…",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-   "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-   "published": "2026-11-26T21:41:20Z",
-   "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.",
-   "critical": false
-  },
-  {
-   "source": "NHS Digital",
-   "category": "advisory",
-   "title": "CC-4905 - Active Exploitation of Critical Vulnerability in Drupal Core",
-   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4905",
-   "published": "2026-11-26T21:41:20Z",
-   "summary": "Severity: Medium",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-   "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-   "published": "2026-11-26T21:41:20Z",
-   "summary": "Chinese and North Korean state-sponsored hacking crews are among the growing number of groups known for using the ARTEX pentesting tool in attacks, Microsoft said this week. ARTEX is an open source, AI-powered…",
-   "critical": false
   }
  ]
 }
