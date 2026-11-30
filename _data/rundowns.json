@@ -1,5 +1,135 @@
 [
  {
+  "id": "secopsnews-rundown-2026-11-30-pm",
+  "generated": "2026-11-30T20:16:29Z",
+  "title": "SecOps rundown, Mon 30 Nov afternoon: 3 critical, 2 advisories",
+  "counts": {
+   "last_24h": 35,
+   "critical": 3,
+   "advisories": 2,
+   "status": 1
+  },
+  "providers": [
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+     "source": "The Hacker News",
+     "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted…"
+    },
+    {
+     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+     "source": "The Hacker News",
+     "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem…"
+    },
+    {
+     "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+     "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+     "source": "SecurityWeek",
+     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Decathlon - 137,535 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Decathlon",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "Defending against ARTEX with Microsoft Perception",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+     "source": "Microsoft Security"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 13,
+   "items": [
+    {
+     "title": "Shadow AI: Why You Cannot Govern What You Cannot See",
+     "url": "https://grcsolutions.io/shadow-ai-why-you-cannot-govern-what-you-cannot-see/",
+     "source": "IT Governance"
+    },
+    {
+     "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+     "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Boston Scientific Data Breach Exposes 177,000 People",
+     "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "RuneScape dev discloses breach, warns players to change passwords",
+     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Com group leader gets 14.5 years for blackmailing young girls",
+     "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+     "url": "https://www.troyhunt.com/weekly-update-532/",
+     "source": "Troy Hunt"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Incident with Actions",
+     "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-11-29-pm",
   "generated": "2026-11-29T16:17:23Z",
   "title": "SecOps rundown, Sun 29 Nov afternoon: 5 critical, 1 advisories",
@@ -2212,109 +2342,6 @@
      "url": "https://1password.statuspage.io/incidents/pjzfk1k4w5bh",
      "source": "1Password"
     },
-    {
-     "title": "Service impact: Increased Connectivity issues in US-EAST-1",
-     "url": "https://status.aws.amazon.com/",
-     "source": "AWS"
-    },
-    {
-     "title": "Service is operating normally: [RESOLVED] Increased Connectivity issues in US-EAST-1",
-     "url": "https://status.aws.amazon.com/",
-     "source": "AWS"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-16-pm",
-  "generated": "2026-11-16T17:03:56Z",
-  "title": "SecOps rundown, Mon 16 Nov afternoon: 0 critical, 0 advisories",
-  "counts": {
-   "last_24h": 10,
-   "critical": 0,
-   "advisories": 0,
-   "status": 4
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 2
-   },
-   {
-    "name": "AWS",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 0,
-   "items": []
-  },
-  "advisories": {
-   "total": 0,
-   "items": []
-  },
-  "headlines": {
-   "total": 14,
-   "items": [
-    {
-     "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Meta Fined $887 Million in Italy Over Android Gallery Photos and Videos on Facebook",
-     "url": "https://www.securityweek.com/meta-fined-887-million-in-italy-over-android-gallery-photos-and-videos-on-facebook/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Pentagon Renames CDAO ‘Super Intelligence Office’",
-     "url": "https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
-     "url": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "TSMC employee data breach linked to cloud provider",
-     "url": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Stolen Fireworks AI Key Led to Cursor Data Breach and Trojanized Claude Code Extension",
-     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "US disrupts North Korean campaign behind $400 million crypto theft",
-     "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Cursor confirms security breach led to malicious Claude Code extension",
-     "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-     "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 0,
-   "items": []
-  },
-  "outages": {
-   "total": 2,
-   "items": [
     {
      "title": "Service impact: Increased Connectivity issues in US-EAST-1",
      "url": "https://status.aws.amazon.com/",
