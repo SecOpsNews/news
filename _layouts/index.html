@@ -26,13 +26,14 @@ layout: base
     </section>
 
     {% include sponsor.html %}
+    {% include find-sponsored-posts.html %}
 
     <div class="grid">
         {% include panel.html title="Headlines" items=headlines id="headlines" show=15 %}
         {% include panel.html title="Advisories &amp; breaches" items=advisories id="advisories" show=12 %}
         <div class="stack">
             {% include panel.html title="Critical CVEs" items=cves id="cves" show=6 %}
-            {% include panel.html title="From the blogs" items=blogs id="blogs" show=6 %}
+            {% include panel.html title="From the blogs" items=blogs id="blogs" show=6 pinned=sponsored_posts %}
             {% include panel.html title="Outages &amp; maintenance" items=status id="outages" show=6 %}
         </div>
     </div>

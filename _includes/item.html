@@ -1,5 +1,14 @@
+{%- if include.item.sponsor %}
+{%- if include.item.url contains "?" %}{% assign item_link = include.item.url | append: "&r=thechelsuk" %}{% else %}{% assign item_link = include.item.url | append: "?r=thechelsuk" %}{% endif %}
+<a class="item" href="{{ item_link | escape }}" rel="sponsored noopener" target="_blank">
+    <span class="sev sponsored">Sponsored</span>
+    <span class="title">{{ include.item.title }}</span>
+    <small>Sponsored · {{ include.item.sponsor }}</small>
+</a>
+{%- else %}
 <a class="item" href="{{ include.item.url | escape }}" rel="noopener" target="_blank">
     {%- if include.item.critical %}<span class="sev">Critical</span>{% endif -%}
     <span class="title">{{ include.item.title }}</span>
     <small>{{ include.item.source }} · <time datetime="{{ include.item.published }}">{{ include.item.published | date: "%-d %b, %H:%M" }}</time></small>
 </a>
+{%- endif %}

@@ -2,6 +2,7 @@ import json
 import os
 import re
 import requests
+import yaml
 from datetime import datetime, timezone
 import config
 
@@ -225,6 +226,8 @@ def build_items(issues):
     for issue in issues:
         if issue.get("pull_request"):
             continue
+        if any(label.get("name") == "sponsored" for label in issue.get("labels") or []):
+            continue
         item = parse_issue(issue)
         key = (item["source"], item["title"].lower())
         if key in seen:
@@ -273,13 +276,43 @@ def _section(items, limit, summary=False):
     return {"total": len(items), "items": [_brief(i, summary) for i in items[:limit]]}
 
 
-def build_rundown(data):
+def _day(value):
+    return str(value)[:10]
+
+
+def with_referral(url):
+    """Add the ?r=thechelsuk tag sponsors use to see visits from SecOpsNews."""
+    return url + ("&" if "?" in url else "?") + "r=thechelsuk"
+
+
+def active_sponsored_posts(posts, today):
+    """The sponsored posts whose start and end days (both inclusive) include today."""
+    on_day = _day(today)
+    return [p for p in posts or [] if _day(p["start"]) <= on_day <= _day(p["end"])]
+
+
+def load_sponsored_posts(path):
+    """Read the sponsored posts data file; a missing or empty file means none."""
+    try:
+        with open(path) as f:
+            return yaml.safe_load(f) or []
+    except FileNotFoundError:
+        return []
+
+
+def build_rundown(data, sponsored_posts=None):
     """A snapshot of the dashboard for the RSS feed."""
     generated = datetime.fromisoformat(data["generated"].replace("Z", "+00:00"))
     half = "am" if generated.hour < 12 else "pm"
     items = data["items"]
     counts = data["counts"]
     critical = [i for i in items if i["critical"] and i["category"] != "cve"]
+    sponsored = [
+        {"title": p["title"], "url": with_referral(p["url"]), "source": f"Sponsored · {p['sponsor']}"}
+        for p in active_sponsored_posts(sponsored_posts, generated.date())
+    ]
+    blogs = _section([i for i in items if i["category"] == "blog"], 4)
+    blogs = {"total": blogs["total"] + len(sponsored), "items": sponsored + blogs["items"]}
     return {
         "id": f"secopsnews-rundown-{generated:%Y-%m-%d}-{half}",
         "generated": data["generated"],
@@ -291,7 +324,7 @@ def build_rundown(data):
         "critical": _section(critical, 6, summary=True),
         "advisories": _section([i for i in items if i["category"] in ("advisory", "breach")], 6),
         "headlines": _section([i for i in items if i["category"] == "news" and not i["critical"]], 10),
-        "blogs": _section([i for i in items if i["category"] == "blog"], 4),
+        "blogs": blogs,
         "outages": _section([i for i in items if i["category"] == "status" and i["source"] != "Cloudflare"], 3),
     }
 
@@ -359,6 +392,7 @@ def main():
     output_file = os.environ.get("OUTPUT_FILE", "index.md")
     data_file = os.environ.get("DATA_FILE", "_data/news.json")
     rundowns_file = os.environ.get("RUNDOWNS_FILE", "_data/rundowns.json")
+    sponsored_file = os.environ.get("SPONSORED_POSTS_FILE", "_data/sponsored_posts.yml")
 
     try:
         print(f"Fetching issues for {repo_owner}/{repo_name}...")
@@ -367,7 +401,7 @@ def main():
         stars = fetch_stars(repo_owner, repo_name, token, previous_stars(data_file))
         data = build_data(items, stars)
         write_data(data_file, data)
-        update_rundowns(rundowns_file, build_rundown(data))
+        update_rundowns(rundowns_file, build_rundown(data, load_sponsored_posts(sponsored_file)))
         write_to_file(output_file, create_string(items))
         return 0
     except ValueError as e:

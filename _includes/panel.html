@@ -1,10 +1,14 @@
 {%- comment -%}
-  A dashboard panel. Params: title, items, id, show (how many before "show more").
+  A dashboard panel. Params: title, items, id, show (how many before "show more"),
+  pinned (sponsored posts shown first, not counted).
 {%- endcomment -%}
 {%- assign show = include.show | default: 12 %}
 <section class="panel" id="{{ include.id }}" aria-labelledby="{{ include.id }}-title">
     <h2 id="{{ include.id }}-title">{{ include.title }}<span>{{ include.items.size }}</span></h2>
-    {%- if include.items.size == 0 %}
+    {%- for item in include.pinned %}
+    {% include item.html item=item %}
+    {%- endfor %}
+    {%- if include.items.size == 0 and include.pinned.size == 0 %}
     <p class="empty">Nothing in the last couple of days.</p>
     {%- endif %}
     {%- for item in include.items limit: show %}

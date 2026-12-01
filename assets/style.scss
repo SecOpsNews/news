@@ -347,6 +347,11 @@ summary:focus-visible {
     vertical-align: 1px;
 }
 
+.sev.sponsored {
+    background: $line;
+    color: $accent;
+}
+
 .more summary {
     padding: 10px 0 2px;
     border-top: 1px solid $line;

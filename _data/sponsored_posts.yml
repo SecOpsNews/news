@@ -1,0 +1,17 @@
+# Sponsored articles, pinned at the top of "From the blogs" and in each
+# twice-daily rundown while they run (start and end are both inclusive,
+# YYYY-MM-DD, normally 7 days). The site rebuilds when the feed updates
+# (07:17 and 14:17 UTC), so a post goes live or comes down at the first
+# build on or after its date.
+#
+# Each booking also gets a GitHub issue labelled `sponsored`, which the
+# generator leaves off the dashboard so the post isn't listed twice.
+#
+#   - sponsor: Acme Security
+#     title: Why your CI logs leak keys
+#     summary: A short guide to finding secrets in build output.
+#     url: https://example.com/ci-logs
+#     start: 2026-12-10
+#     end: 2026-12-16
+
+[]

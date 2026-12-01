@@ -40,7 +40,7 @@ permalink: /feed.rss
 <h2>{{ parts[1] }}</h2>
 <ul>
 {%- for i in sec.items %}
-<li><a href="{{ i.url | escape }}">{{ i.title | escape }}</a> <small>({{ i.source | escape }})</small>{% if i.summary %}<br>{{ i.summary | escape }}{% endif %}</li>
+<li><a href="{{ i.url | escape }}"{% if i.source contains "Sponsored · " %} rel="sponsored"{% endif %}>{{ i.title | escape }}</a> <small>({{ i.source | escape }})</small>{% if i.summary %}<br>{{ i.summary | escape }}{% endif %}</li>
 {%- endfor %}
 </ul>
 {%- if sec.total > sec.items.size %}

@@ -1,0 +1,13 @@
+{%- comment -%}
+  Sets `sponsored_posts` to the entries in _data/sponsored_posts.yml whose
+  start and end dates include include.date (default: the build time).
+{%- endcomment -%}
+{%- assign on_day = include.date | default: site.time | date: "%Y-%m-%d" %}
+{%- assign sponsored_posts = "" | split: "," %}
+{%- for p in site.data.sponsored_posts %}
+{%- assign p_start = p.start | date: "%Y-%m-%d" %}
+{%- assign p_end = p.end | date: "%Y-%m-%d" %}
+{%- if p_start <= on_day and p_end >= on_day %}
+{%- assign sponsored_posts = sponsored_posts | push: p %}
+{%- endif %}
+{%- endfor %}
