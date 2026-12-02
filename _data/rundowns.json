@@ -1,5 +1,178 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-02-am",
+  "generated": "2026-12-02T04:31:34Z",
+  "title": "SecOps rundown, Wed 2 Dec morning: 10 critical, 20 advisories",
+  "counts": {
+   "last_24h": 80,
+   "critical": 10,
+   "advisories": 20,
+   "status": 1
+  },
+  "providers": [
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 10,
+   "items": [
+    {
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+     "source": "SecurityWeek",
+     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution."
+    },
+    {
+     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks."
+    },
+    {
+     "title": "miniBB 3.7.2 `X-Forwarded-For` SQL Injection\tVulnerability(CRITICAL)",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
+     "source": "Full Disclosure",
+     "summary": "Posted by Khashayar Fereidani on Dec 01"
+    },
+    {
+     "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+     "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+     "source": "The Register",
+     "summary": "Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking…"
+    },
+    {
+     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+     "source": "The Hacker News",
+     "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login."
+    },
+    {
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+     "source": "BleepingComputer",
+     "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 20,
+   "items": [
+    {
+     "title": "Kilo server runs repo-supplied plugin/MCP code on project load;\tCWE-829, CVSS 7.8",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/0",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "0day Rubbish batch 19 - 7 advisories (2 unauthenticated) in closed-source products",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/1",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "Follow-Up: Incomplete Remediation of CVE-2020-8166 and CSRF Isolation Weaknesses in Ruby on Rails",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/2",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "Android Setup Wizard pre-provisioned state escape (Pixel, Samsung, Motorola, others), unpatched, vendor Won't Fix",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/3",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting\tVulnerability",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/4",
+     "source": "Full Disclosure"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 68,
+   "items": [
+    {
+     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+     "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+     "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+     "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+     "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+     "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Post-quantum cryptography is still safe",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+     "url": "https://www.troyhunt.com/weekly-update-532/",
+     "source": "Troy Hunt"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Incident with Actions",
+     "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-11-30-pm",
   "generated": "2026-11-30T20:16:29Z",
   "title": "SecOps rundown, Mon 30 Nov afternoon: 3 critical, 2 advisories",
@@ -2197,160 +2370,6 @@
      "title": "Degraded Device Trust Authentication Experience",
      "url": "https://1password.statuspage.io/incidents/pjzfk1k4w5bh",
      "source": "1Password"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-17-pm",
-  "generated": "2026-11-17T16:54:14Z",
-  "title": "SecOps rundown, Tue 17 Nov afternoon: 4 critical, 1 advisories",
-  "counts": {
-   "last_24h": 101,
-   "critical": 4,
-   "advisories": 1,
-   "status": 36
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 33
-   },
-   {
-    "name": "AWS",
-    "notices": 2
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites",
-     "url": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-     "source": "SecurityWeek",
-     "summary": "Affected organizations include BBC, CNN, Zoom, GitLab, Salesforce, Equifax, HSBC, and IKEA."
-    },
-    {
-     "title": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
-     "url": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-     "source": "BleepingComputer",
-     "summary": "A Kazakh national has been extradited from Italy to face charges alleging he targeted US schools, hospitals, and healthcare entities in ransomware attacks. [...]"
-    },
-    {
-     "title": "Recent UnrealIRCd Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "Tracked as CVE-2026-114713, the high-severity flaw allows attackers to execute commands with server/IRCOp privileges."
-    },
-    {
-     "title": "Telegram Widgets Hit by RCE Demos, Malware Warning Days After Launch",
-     "url": "https://www.securityweek.com/telegram-widgets-hit-by-rce-demos-malware-warning-days-after-launch/",
-     "source": "SecurityWeek",
-     "summary": "Kaspersky suspects exploitation of Telegram’s new widgets to deliver WebRAT, as researchers demo RCE and Pavel Durov disputes the claims."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 1,
-   "items": [
-    {
-     "title": "CC-4894 - Mitel Releases Security Update for MiCollab",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4894",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 68,
-   "items": [
-    {
-     "title": "Up to 99% of UK civil servants rely on Microsoft for comms, minister admits",
-     "url": "https://www.theregister.com/software/2026/11/17/up-to-99-of-uk-civil-servants-rely-on-microsoft-for-comms-minister-admits/5310385",
-     "source": "The Register"
-    },
-    {
-     "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
-     "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Crook turns LearnWorlds' free trials into phishing factory, sends 13,000 fake YouTube copyright notices",
-     "url": "https://www.theregister.com/security/2026/11/16/crook-turns-learnworlds-free-trials-into-phishing-factory-sends-13000-fake-youtube-copyright-notices/5310122",
-     "source": "The Register"
-    },
-    {
-     "title": "California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack",
-     "url": "https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-     "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Japan's Fugaku supercomputer has decidedly un-super security",
-     "url": "https://www.theregister.com/security/2026/11/17/japans-fugaku-supercomputer-has-decidedly-un-super-security/5310333",
-     "source": "The Register"
-    },
-    {
-     "title": "N-able Kills Legacy APIs, Patches 17 N-central Zero-Days",
-     "url": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-     "url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
-     "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Corma Receives $125 Million to Train Foundation Models for Defensive Cybersecurity",
-     "url": "https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/",
-     "source": "SecurityWeek"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Reflecting on the Optimizely Incident and Why We Keep Failing",
-     "url": "https://scotthelme.co.uk/reflecting-on-the-optimizely-incident-and-why-we-keep-failing/",
-     "source": "Scott Helme"
-    },
-    {
-     "title": "Weekly Update 530: Email Dependencies & Apps",
-     "url": "https://www.troyhunt.com/weekly-update-530/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 3,
-   "items": [
-    {
-     "title": "Degraded Device Trust Authentication Experience",
-     "url": "https://1password.statuspage.io/incidents/pjzfk1k4w5bh",
-     "source": "1Password"
-    },
-    {
-     "title": "Service impact: Increased Connectivity issues in US-EAST-1",
-     "url": "https://status.aws.amazon.com/",
-     "source": "AWS"
-    },
-    {
-     "title": "Service is operating normally: [RESOLVED] Increased Connectivity issues in US-EAST-1",
-     "url": "https://status.aws.amazon.com/",
-     "source": "AWS"
     }
    ]
   }
