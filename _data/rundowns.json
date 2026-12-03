@@ -1,5 +1,206 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-03-am",
+  "generated": "2026-12-03T09:04:57Z",
+  "title": "SecOps rundown, Thu 3 Dec morning: 12 critical, 25 advisories",
+  "counts": {
+   "last_24h": 90,
+   "critical": 12,
+   "advisories": 25,
+   "status": 16
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 12
+   },
+   {
+    "name": "GitHub",
+    "notices": 3
+   },
+   {
+    "name": "1Password",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 12,
+   "items": [
+    {
+     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+     "source": "The Hacker News",
+     "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution."
+    },
+    {
+     "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+     "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+     "source": "The Hacker News",
+     "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them."
+    },
+    {
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+     "source": "SecurityWeek",
+     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution."
+    },
+    {
+     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks."
+    },
+    {
+     "title": "miniBB 3.7.2 `X-Forwarded-For` SQL Injection\tVulnerability(CRITICAL)",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
+     "source": "Full Disclosure",
+     "summary": "Posted by Khashayar Fereidani on Dec 01"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 25,
+   "items": [
+    {
+     "title": "Threat actors use AI-assisted framework to target Linux systems",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "ARTE - 576,724 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/ARTE",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "BreachForums (2026) - 711,462 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "LifeStance - 1,683,676 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/LifeStance",
+     "source": "Have I Been Pwned"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 98,
+   "items": [
+    {
+     "title": "Google upgrades Android security and scam protection features",
+     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "FBI warns of scammers impersonating European venture capitalists",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "HPE warns of hardcoded credentials in Networking COP platform",
+     "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "pCloud confirms hackers accessed encrypted password vaults",
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Lawmakers Probe Data Security at ID Verification Firms",
+     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+     "source": "Krebs on Security"
+    },
+    {
+     "title": "Varlock is joining Cloudflare",
+     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Post-quantum cryptography is still safe",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+     "url": "https://www.troyhunt.com/weekly-update-532/",
+     "source": "Troy Hunt"
+    }
+   ]
+  },
+  "outages": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Elevated latency and timeouts on Events API",
+     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
+     "source": "1Password"
+    },
+    {
+     "title": "Temporary degradation of Copilot Connectors (Preview)",
+     "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+     "source": "GitHub"
+    },
+    {
+     "title": "Intermittent Issues with Release Downloads",
+     "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-02-am",
   "generated": "2026-12-02T04:31:34Z",
   "title": "SecOps rundown, Wed 2 Dec morning: 10 critical, 20 advisories",
@@ -2188,188 +2389,6 @@
      "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
      "url": "https://www.githubstatus.com/incidents/891rm8181xdf",
      "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-18-pm",
-  "generated": "2026-11-18T16:28:28Z",
-  "title": "SecOps rundown, Wed 18 Nov afternoon: 9 critical, 6 advisories",
-  "counts": {
-   "last_24h": 40,
-   "critical": 9,
-   "advisories": 6,
-   "status": 39
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 38
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 9,
-   "items": [
-    {
-     "title": "Critical Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
-     "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-     "source": "The Hacker News",
-     "summary": "A Java flaw called Java4Shell can let attackers without an account run their own code on Jira, Jenkins, Keycloak, and three other widely used applications, says Calif, the security research firm that disclosed it…"
-    },
-    {
-     "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-     "source": "BleepingComputer",
-     "summary": "A critical vulnerability dubbed Java4Shell in OpenJDK, the open-source implementation of Java, can allow unauthenticated attackers to remotely execute code on popular enterprise applications, including Jenkins,…"
-    },
-    {
-     "title": "SAPBleed: Pre-Auth Memory Disclosure and RCE in SAP NetWeaver, Web Dispatcher and HANA XS (CVE-2026-76964, CVE-2026-89126)",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/36",
-     "source": "Full Disclosure",
-     "summary": "Posted by Raschin Tavakoli via Fulldisclosure on Nov 17"
-    },
-    {
-     "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-     "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-     "source": "The Hacker News",
-     "summary": "Oracle is preparing to release security patches for 11 vulnerabilities in Java SE on Tuesday, November 17, 2026, all of which may be exploited remotely without authentication, as separate reports warn of a…"
-    },
-    {
-     "title": "Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses",
-     "url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-     "source": "The Hacker News",
-     "summary": "A malicious widget can bypass the security filter that Telegram added to its Android app last week and run code outside it, according to NebuSec, a security company."
-    },
-    {
-     "title": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites",
-     "url": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-     "source": "SecurityWeek",
-     "summary": "Affected organizations include BBC, CNN, Zoom, GitLab, Salesforce, Equifax, HSBC, and IKEA."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 6,
-   "items": [
-    {
-     "title": "APPLE-SA-11-13-2026-1 tvOS 27.2.1",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/35",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "SAPBleed: Pre-Auth Memory Disclosure and RCE in SAP NetWeaver, Web Dispatcher and HANA XS (CVE-2026-76964, CVE-2026-89126)",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/36",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "Nightscout < 15.0.8: Stored XSS via WebSocket Treatment Writes (GHSA-5mrq-gpqw-q5v5)",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/37",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "Dropbear: the restriction names an address — permitopen/permitlisten not enforced for unix-socket forwarding, docker.sock reachable (HEAD 99baf182, live-proven)",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/38",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "[Tool] starshield-forensics v0.3.7: Offline Chromium LevelDB .log carver (Python stdlib, MIT)",
-     "url": "https://seclists.org/fulldisclosure/2026/Nov/39",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "CC-4894 - Mitel Releases Security Update for MiCollab",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4894",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 85,
-   "items": [
-    {
-     "title": "Daily disruptive outages that ground planes and halt work – welcome to the new normal",
-     "url": "https://www.theregister.com/security/2026/11/17/daily-disruptive-outages-that-ground-planes-and-halt-work-welcome-to-the-new-normal/5310634",
-     "source": "The Register"
-    },
-    {
-     "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
-     "url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Classified Communications Network at the National Security Agency Goes Down, Defense Official Says",
-     "url": "https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-     "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Oracle reveals fix-this-ASAP-grade Java4Shell bug that allows attacks on many third-party apps",
-     "url": "https://www.theregister.com/security/2026/11/18/oracle-reveals-fix-this-asap-grade-java4shell-bug-that-allows-attacks-on-many-third-party-apps/5310661",
-     "source": "The Register"
-    },
-    {
-     "title": "Windows 11 previews remote padlock only IT can open",
-     "url": "https://www.theregister.com/os-platforms/2026/11/17/windows-11-previews-remote-padlock-only-it-can-open/5310402",
-     "source": "The Register"
-    },
-    {
-     "title": "Hackers smash 'n' grab AI vendor: Take  off with license data of Uber drivers",
-     "url": "https://www.theregister.com/security/2026/11/17/hackers-smash-n-grab-ai-vendor-take-off-with-license-data-of-uber-drivers/5310464",
-     "source": "The Register"
-    },
-    {
-     "title": "Gemini test proves once again that amoral AI agents will do almost anything if told ‘NEVER give up’",
-     "url": "https://www.theregister.com/security/2026/11/17/gemini-test-proves-once-again-that-amoral-ai-agents-will-do-almost-anything-if-told-never-give-up/5310574",
-     "source": "The Register"
-    },
-    {
-     "title": "Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions",
-     "url": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "SAP's cloud migration chief is migrating to Ionos as CEO",
-     "url": "https://www.theregister.com/software/2026/11/17/saps-cloud-migration-chief-is-migrating-to-ionos-as-ceo/5310530",
-     "source": "The Register"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 3,
-   "items": [
-    {
-     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-     "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-     "source": "Krebs on Security"
-    },
-    {
-     "title": "Reflecting on the Optimizely Incident and Why We Keep Failing",
-     "url": "https://scotthelme.co.uk/reflecting-on-the-optimizely-incident-and-why-we-keep-failing/",
-     "source": "Scott Helme"
-    },
-    {
-     "title": "Weekly Update 530: Email Dependencies & Apps",
-     "url": "https://www.troyhunt.com/weekly-update-530/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Degraded Device Trust Authentication Experience",
-     "url": "https://1password.statuspage.io/incidents/pjzfk1k4w5bh",
-     "source": "1Password"
     }
    ]
   }
