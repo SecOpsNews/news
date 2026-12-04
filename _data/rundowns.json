@@ -1,5 +1,206 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-04-pm",
+  "generated": "2026-12-04T22:01:19Z",
+  "title": "SecOps rundown, Fri 4 Dec afternoon: 28 critical, 27 advisories",
+  "counts": {
+   "last_24h": 110,
+   "critical": 28,
+   "advisories": 27,
+   "status": 35
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 31
+   },
+   {
+    "name": "GitHub",
+    "notices": 3
+   },
+   {
+    "name": "1Password",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 28,
+   "items": [
+    {
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+     "source": "BleepingComputer",
+     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+    },
+    {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "source": "BleepingComputer",
+     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+    },
+    {
+     "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+     "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+     "source": "SecurityWeek",
+     "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw."
+    },
+    {
+     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+     "source": "BleepingComputer",
+     "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
+    },
+    {
+     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure."
+    },
+    {
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "source": "BleepingComputer",
+     "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 27,
+   "items": [
+    {
+     "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "What’s new in Microsoft Security: December 2026",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+     "source": "Microsoft Security"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 125,
+   "items": [
+    {
+     "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+     "source": "The Register"
+    },
+    {
+     "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+     "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+     "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+     "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+     "source": "The Register"
+    },
+    {
+     "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+     "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+     "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+     "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+     "source": "The Register"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 5,
+   "items": [
+    {
+     "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
+     "url": "https://grahamcluley.com/smashing-security-podcast-495/",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
+     "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Lawmakers Probe Data Security at ID Verification Firms",
+     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+     "source": "Krebs on Security"
+    }
+   ]
+  },
+  "outages": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Elevated latency and timeouts on Events API",
+     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
+     "source": "1Password"
+    },
+    {
+     "title": "Temporary degradation of Copilot Connectors (Preview)",
+     "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+     "source": "GitHub"
+    },
+    {
+     "title": "Intermittent Issues with Release Downloads",
+     "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-04-am",
   "generated": "2026-12-04T08:38:40Z",
   "title": "SecOps rundown, Fri 4 Dec morning: 17 critical, 27 advisories",
@@ -2215,198 +2416,6 @@
     {
      "title": "Disruption with some GitHub services",
      "url": "https://www.githubstatus.com/incidents/m310qbkfm3ww",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-20-pm",
-  "generated": "2026-11-20T21:57:17Z",
-  "title": "SecOps rundown, Fri 20 Nov afternoon: 45 critical, 10 advisories",
-  "counts": {
-   "last_24h": 91,
-   "critical": 45,
-   "advisories": 10,
-   "status": 43
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 40
-   },
-   {
-    "name": "GitHub",
-    "notices": 3
-   }
-  ],
-  "critical": {
-   "total": 45,
-   "items": [
-    {
-     "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-     "source": "BleepingComputer",
-     "summary": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]"
-    },
-    {
-     "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server",
-     "url": "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382",
-     "source": "The Register",
-     "summary": "Suspected Chinese spies deployed AI agents which worked autonomously to find a zero-day in an open source application and then abuse the flaw to break into university networks, gaining full control of a server,…"
-    },
-    {
-     "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
-     "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-     "source": "The Hacker News",
-     "summary": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today."
-    },
-    {
-     "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-     "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-     "source": "The Hacker News",
-     "summary": "A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited account, not…"
-    },
-    {
-     "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-     "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-     "source": "The Hacker News",
-     "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026."
-    },
-    {
-     "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-     "source": "The Hacker News",
-     "summary": "Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept (PoC) exploit."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 10,
-   "items": [
-    {
-     "title": "Too Lost - 724,323 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/TooLost",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "CC-4901 - Ruby Releases Security Advisories Addressing Critical Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4901",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "Careers360 - 3,609,421 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/Careers360",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "CC-4897 - F5 Releases Security Advisory for Critical Vulnerabilities in NGINX Open Source and NGINX Plus",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4897",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4898 - F5 Releases Out-of-band Security Notification for Critical Vulnerabilities in BIG-IP",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4898",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4899 - Critical Zero-Day Vulnerability in VMware vCenter",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4899",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 75,
-   "items": [
-    {
-     "title": "Visa, Mastercard theft included info useful for phishing, but not draining bank accounts, say researchers",
-     "url": "https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478",
-     "source": "The Register"
-    },
-    {
-     "title": "N-able says recent security breach led to major service outage",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Still tracking company passwords in spreadsheets? You’re flying blind.",
-     "url": "https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand",
-     "url": "https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292",
-     "source": "The Register"
-    },
-    {
-     "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-     "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Dutch data watchdog highlights safety issues with AI glasses",
-     "url": "https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345",
-     "source": "The Register"
-    },
-    {
-     "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-     "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Signal slams door on prying AI agents to protect privacy",
-     "url": "https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466",
-     "source": "The Register"
-    },
-    {
-     "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-     "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-     "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 3,
-   "items": [
-    {
-     "title": "n0n extortion gang leaks data of JPMorgan Chase, Visa, and Mastercard customers",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Cold Relic: What you need to know",
-     "url": "https://www.fortra.com/blog/cold-relic-what-you-need-know",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Smashing Security podcast #493: Why your AI model could be a sleeper agent",
-     "url": "https://grahamcluley.com/smashing-security-podcast-493/",
-     "source": "Graham Cluley"
-    }
-   ]
-  },
-  "outages": {
-   "total": 3,
-   "items": [
-    {
-     "title": "Degraded availability for GPT-6 Luna in Copilot",
-     "url": "https://www.githubstatus.com/incidents/gp7nhc88bwv9",
-     "source": "GitHub"
-    },
-    {
-     "title": "Disruption with some GitHub services",
-     "url": "https://www.githubstatus.com/incidents/m310qbkfm3ww",
-     "source": "GitHub"
-    },
-    {
-     "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
-     "url": "https://www.githubstatus.com/incidents/891rm8181xdf",
      "source": "GitHub"
     }
    ]
