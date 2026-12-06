@@ -1,5 +1,167 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-06-pm",
+  "generated": "2026-12-06T16:24:20Z",
+  "title": "SecOps rundown, Sun 6 Dec afternoon: 14 critical, 23 advisories",
+  "counts": {
+   "last_24h": 39,
+   "critical": 14,
+   "advisories": 23,
+   "status": 28
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 28
+   }
+  ],
+  "critical": {
+   "total": 14,
+   "items": [
+    {
+     "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+     "source": "Microsoft MSRC",
+     "summary": "Information published."
+    },
+    {
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "source": "The Hacker News",
+     "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI)…"
+    },
+    {
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known…"
+    },
+    {
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+     "source": "BleepingComputer",
+     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+    },
+    {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "source": "BleepingComputer",
+     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+    },
+    {
+     "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+     "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+     "source": "SecurityWeek",
+     "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 23,
+   "items": [
+    {
+     "title": "Chromium: CVE-2026-1220 Race in V8",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-91745: Use after free",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 48,
+   "items": [
+    {
+     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+     "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "GL.iNet admits using reverse shells on routers during breach response",
+     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+     "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "The State of Cybersecurity in the Age of AI",
+     "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+     "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+     "source": "Dark Reading"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+     "source": "Graham Cluley"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-05-pm",
   "generated": "2026-12-05T16:23:53Z",
   "title": "SecOps rundown, Sat 5 Dec afternoon: 22 critical, 10 advisories",
@@ -2231,183 +2393,6 @@
      "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
      "url": "https://www.troyhunt.com/weekly-update-531/",
      "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 0,
-   "items": []
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-22-pm",
-  "generated": "2026-11-22T15:20:39Z",
-  "title": "SecOps rundown, Sun 22 Nov afternoon: 20 critical, 6 advisories",
-  "counts": {
-   "last_24h": 18,
-   "critical": 20,
-   "advisories": 6,
-   "status": 10
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 10
-   }
-  ],
-  "critical": {
-   "total": 20,
-   "items": [
-    {
-     "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-     "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-     "source": "The Hacker News",
-     "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it."
-    },
-    {
-     "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-     "source": "BleepingComputer",
-     "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant…"
-    },
-    {
-     "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities…"
-    },
-    {
-     "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-     "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-     "source": "The Hacker News",
-     "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat…"
-    },
-    {
-     "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-     "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-     "source": "The Hacker News",
-     "summary": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG."
-    },
-    {
-     "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-     "source": "SecurityWeek",
-     "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 6,
-   "items": [
-    {
-     "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "Too Lost - 724,323 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/TooLost",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "CC-4901 - Ruby Releases Security Advisories Addressing Critical Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4901",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "Careers360 - 3,609,421 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/Careers360",
-     "source": "Have I Been Pwned"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 39,
-   "items": [
-    {
-     "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-     "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-     "url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-     "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-     "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-     "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-     "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-     "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-     "url": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "In Security, Words Matter as Much as Tools, Maybe More",
-     "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-     "source": "Dark Reading"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 5,
-   "items": [
-    {
-     "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
-     "url": "https://www.troyhunt.com/weekly-update-531/",
-     "source": "Troy Hunt"
-    },
-    {
-     "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-     "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-     "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-     "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-     "source": "Krebs on Security"
     }
    ]
   },
