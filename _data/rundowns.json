@@ -1,5 +1,167 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-07-pm",
+  "generated": "2026-12-07T20:47:31Z",
+  "title": "SecOps rundown, Mon 7 Dec afternoon: 12 critical, 26 advisories",
+  "counts": {
+   "last_24h": 67,
+   "critical": 12,
+   "advisories": 26,
+   "status": 4
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 4
+   }
+  ],
+  "critical": {
+   "total": 12,
+   "items": [
+    {
+     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+     "source": "SecurityWeek",
+     "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf."
+    },
+    {
+     "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server."
+    },
+    {
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+     "source": "SecurityWeek",
+     "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges."
+    },
+    {
+     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+     "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+     "source": "The Hacker News",
+     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions."
+    },
+    {
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "source": "The Hacker News",
+     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday."
+    },
+    {
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 26,
+   "items": [
+    {
+     "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "DoorDash (2026) - 273,905,108 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "CC-4909 - Active Exploitation of Vulnerability in Microsoft Exchange Server (CVE-2026-145693)",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4909",
+     "source": "NHS Digital"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 30,
+   "items": [
+    {
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+     "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "US Power Giant NRG Reveals Customer Data Theft",
+     "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+     "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+     "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+     "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+     "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "NRG Energy discloses data breach exposing customer information",
+     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+     "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+     "source": "The Register"
+    },
+    {
+     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+     "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+     "source": "Graham Cluley"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-06-pm",
   "generated": "2026-12-06T16:24:20Z",
   "title": "SecOps rundown, Sun 6 Dec afternoon: 14 critical, 23 advisories",
@@ -2273,132 +2435,6 @@
      "source": "GitHub"
     }
    ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-23-pm",
-  "generated": "2026-11-23T19:15:30Z",
-  "title": "SecOps rundown, Mon 23 Nov afternoon: 8 critical, 0 advisories",
-  "counts": {
-   "last_24h": 5,
-   "critical": 8,
-   "advisories": 0,
-   "status": 0
-  },
-  "providers": [],
-  "critical": {
-   "total": 8,
-   "items": [
-    {
-     "title": "Google claims last week’s critical VMware bug was under attack in September",
-     "url": "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547",
-     "source": "The Register",
-     "summary": "Google’s Mandiant unit has claimed that the critical flaw VMware last week revealed in its vCenter product was under attack by a China-linked threat actor which knew of the bug in July and exploited it in September.…"
-    },
-    {
-     "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-     "source": "BleepingComputer",
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]"
-    },
-    {
-     "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-     "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-     "source": "The Hacker News",
-     "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it."
-    },
-    {
-     "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-     "source": "BleepingComputer",
-     "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant…"
-    },
-    {
-     "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities…"
-    },
-    {
-     "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-     "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-     "source": "The Hacker News",
-     "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat…"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 0,
-   "items": []
-  },
-  "headlines": {
-   "total": 12,
-   "items": [
-    {
-     "title": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-     "url": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-     "source": "The Register"
-    },
-    {
-     "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-     "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-     "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-     "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-     "url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-     "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-     "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-     "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
-     "url": "https://www.troyhunt.com/weekly-update-531/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 0,
-   "items": []
   }
  }
 ]
