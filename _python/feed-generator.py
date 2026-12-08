@@ -38,7 +38,7 @@ SOURCES = {
     "RegisterSec": ("The Register", "news"),
     "RegisterSoftware": ("The Register", "news"),
     "DarkReading": ("Dark Reading", "news"),
-    "ITGovernance": ("IT Governance", "news"),
+    "GRCSolutions": ("GRC Solutions", "news"),
 }
 
 # Providers shown in the status strip, in display order.

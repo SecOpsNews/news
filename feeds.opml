@@ -13,10 +13,10 @@
       <outline type="rss" text="The Register" title="The Register" xmlUrl="https://www.theregister.com/security/headlines.atom"/>
       <outline type="rss" text="The Register" title="The Register" xmlUrl="https://www.theregister.com/software/headlines.atom"/>
       <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/"/>
-      <outline type="rss" text="IT Governance" title="IT Governance" xmlUrl="https://www.itgovernance.co.uk/blog/feed"/>
+      <outline type="rss" text="GRC Solutions" title="GRC Solutions" xmlUrl="https://grcsolutions.io/feed/"/>
     </outline>
     <outline text="Advisories" title="Advisories">
-      <outline type="rss" text="CISA" title="CISA" xmlUrl="https://www.cisa.gov/uscert/ncas/alerts.xml"/>
+      <outline type="rss" text="CISA" title="CISA" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml"/>
       <outline type="rss" text="Full Disclosure" title="Full Disclosure" xmlUrl="http://seclists.org/rss/fulldisclosure.rss"/>
       <outline type="rss" text="Microsoft MSRC" title="Microsoft MSRC" xmlUrl="https://api.msrc.microsoft.com/update-guide/rss"/>
       <outline type="rss" text="NCSC guidance" title="NCSC guidance" xmlUrl="https://www.ncsc.gov.uk/api/1/services/v1/guidance-rss-feed.xml"/>
@@ -43,7 +43,7 @@
       <outline type="rss" text="1Password" title="1Password" xmlUrl="https://1password.statuspage.io/history.atom"/>
       <outline type="rss" text="GitHub" title="GitHub" xmlUrl="https://www.githubstatus.com/history.rss"/>
       <outline type="rss" text="Cloudflare" title="Cloudflare" xmlUrl="https://www.cloudflarestatus.com/history.atom"/>
-      <outline type="rss" text="Slack" title="Slack" xmlUrl="https://status.slack.com/feed/rss"/>
+      <outline type="rss" text="Slack" title="Slack" xmlUrl="https://slack-status.com/feed/rss"/>
       <outline type="rss" text="Azure" title="Azure" xmlUrl="https://rssfeed.azure.status.microsoft/en-us/status/feed/"/>
       <outline type="rss" text="Google Cloud" title="Google Cloud" xmlUrl="https://status.cloud.google.com/en/feed.atom"/>
       <outline type="rss" text="AWS" title="AWS" xmlUrl="https://status.aws.amazon.com/rss/all.rss"/>

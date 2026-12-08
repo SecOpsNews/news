@@ -20,7 +20,7 @@ jobs:
               continue-on-error: true
               with:
                   repo-token: ${{secrets.GITHUB_TOKEN}}
-                  feed: "https://www.cisa.gov/uscert/ncas/alerts.xml"
+                  feed: "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml"
                   prefix: "[CISA]"
                   dry-run: "false"
                   lastTime: "24h"
@@ -286,18 +286,18 @@ jobs:
                   lastTime: "24h"
                   labels: "CloudflareCVE"
 
-    ITGovernance:
+    GRCSolutions:
         runs-on: ubuntu-latest
         steps:
             - uses: guilhem/rss-issues-action@0.5.2
               continue-on-error: true
               with:
                   repo-token: ${{secrets.GITHUB_TOKEN}}
-                  feed: "https://www.itgovernance.co.uk/blog/feed"
-                  prefix: "[IT Governance]"
+                  feed: "https://grcsolutions.io/feed/"
+                  prefix: "[GRC Solutions]"
                   dry-run: "false"
                   lastTime: "24h"
-                  labels: "ITGovernance"
+                  labels: "GRCSolutions"
     NHSDigital:
         runs-on: ubuntu-latest
         steps:

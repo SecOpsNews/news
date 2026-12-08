@@ -28,14 +28,14 @@ jobs:
                   feed: "https://www.troyhunt.com/rss/"
                   prefix: "[TroyHunt]"
                   labels: "TroyHunt"
-    ITGovernance:
+    GRCSolutions:
         runs-on: ubuntu-latest
         steps:
             - uses: guilhem/rss-issues-action@0.5.2
               with:
-                  feed: "https://www.itgovernance.co.uk/blog/feed"
-                  prefix: "[IT Governance]"
-                  labels: "ITGovernance"
+                  feed: "https://grcsolutions.io/feed/"
+                  prefix: "[GRC Solutions]"
+                  labels: "GRCSolutions"
     Unknown:
         runs-on: ubuntu-latest
         steps:
@@ -49,7 +49,7 @@ jobs:
 SOURCES = {
     "CISA": ("CISA", "advisory"),
     "TroyHunt": ("Troy Hunt", "blog"),
-    "ITGovernance": ("IT Governance", "news"),
+    "GRCSolutions": ("GRC Solutions", "news"),
 }
 
 
@@ -64,7 +64,7 @@ def test_reads_every_feed_job(tmp_path):
     assert [f["url"] for f in feeds] == [
         "https://www.cisa.gov/alerts.xml",
         "https://www.troyhunt.com/rss/",
-        "https://www.itgovernance.co.uk/blog/feed",
+        "https://grcsolutions.io/feed/",
         "https://example.com/feed?a=1&b=2",
     ]
 
@@ -73,7 +73,7 @@ def test_names_and_categories_come_from_sources(tmp_path):
     feeds = {f["url"]: f for f in opml.read_feeds(write(tmp_path), SOURCES)}
     assert feeds["https://www.cisa.gov/alerts.xml"]["title"] == "CISA"
     assert feeds["https://www.cisa.gov/alerts.xml"]["category"] == "advisory"
-    assert feeds["https://www.itgovernance.co.uk/blog/feed"]["title"] == "IT Governance"
+    assert feeds["https://grcsolutions.io/feed/"]["title"] == "GRC Solutions"
 
 
 def test_unknown_label_falls_back_to_news(tmp_path):
@@ -106,7 +106,7 @@ def test_opml_is_valid_and_grouped(tmp_path):
     groups = {g.get("text"): g for g in root.find("body")}
     assert list(groups) == ["Headlines", "Advisories", "Blogs"]
     news = [o.get("xmlUrl") for o in groups["Headlines"]]
-    assert news == ["https://www.itgovernance.co.uk/blog/feed", "https://example.com/feed?a=1&b=2"]
+    assert news == ["https://grcsolutions.io/feed/", "https://example.com/feed?a=1&b=2"]
     first = groups["Advisories"][0]
     assert first.get("type") == "rss" and first.get("text") == "CISA" and first.get("title") == "CISA"
 

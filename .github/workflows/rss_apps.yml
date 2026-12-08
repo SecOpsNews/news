@@ -58,7 +58,7 @@ jobs:
               continue-on-error: true
               with:
                   repo-token: ${{ secrets.GITHUB_TOKEN }}
-                  feed: "https://status.slack.com/feed/rss"
+                  feed: "https://slack-status.com/feed/rss"
                   prefix: "[Slack]"
                   dry-run: "false"
                   lastTime: "24h"
