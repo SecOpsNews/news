@@ -1,5 +1,182 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-08-pm",
+  "generated": "2026-12-08T19:33:11Z",
+  "title": "SecOps rundown, Tue 8 Dec afternoon: 21 critical, 368 advisories",
+  "counts": {
+   "last_24h": 453,
+   "critical": 21,
+   "advisories": 368,
+   "status": 3
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 2
+   },
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 21,
+   "items": [
+    {
+     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…"
+    },
+    {
+     "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+     "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+     "source": "SecurityWeek",
+     "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities."
+    },
+    {
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+     "source": "BleepingComputer",
+     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]"
+    },
+    {
+     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain…"
+    },
+    {
+     "title": "Vast.ai: 276-entry assessment, 17 Critical returned as P4 or Duplicate, no fix confirmed on day 46",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/17",
+     "source": "Full Disclosure",
+     "summary": "Posted by security on Dec 07"
+    },
+    {
+     "title": "CC-4910 - TeamViewer Releases Updates Addressing Critical Vulnerability Chain",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4910",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 368,
+   "items": [
+    {
+     "title": "CVE-2026-124180 RPC Runtime Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124169 Windows Sensor Data Service Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124169",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124167 Windows USB Driver Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124167",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124162 Windows HTTP Protocol Stack Tampering Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124162",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124161 HTTP.sys Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124161",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124160 Windows Mobile Device Management Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124160",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 64,
+   "items": [
+    {
+     "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+     "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+     "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+     "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+     "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+     "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+     "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Weekly Update 533: The LifeStance Breach",
+     "url": "https://www.troyhunt.com/weekly-update-533/",
+     "source": "Troy Hunt"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Disruption with GitHub Actions",
+     "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-07-pm",
   "generated": "2026-12-07T20:47:31Z",
   "title": "SecOps rundown, Mon 7 Dec afternoon: 12 critical, 26 advisories",
@@ -2242,193 +2419,6 @@
      "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
      "source": "GitHub"
     },
-    {
-     "title": "Degraded Availability for MAI Code 2 in Copilot",
-     "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-24-pm",
-  "generated": "2026-11-24T18:54:33Z",
-  "title": "SecOps rundown, Tue 24 Nov afternoon: 20 critical, 13 advisories",
-  "counts": {
-   "last_24h": 174,
-   "critical": 20,
-   "advisories": 13,
-   "status": 12
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 11
-   },
-   {
-    "name": "GitHub",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 20,
-   "items": [
-    {
-     "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…"
-    },
-    {
-     "title": "CC-4903 - Broadcom Releases Security Advisory for Critical Vulnerabilities in VMware vCenter and ESX",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4903",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
-     "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
-     "source": "SecurityWeek",
-     "summary": "The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts."
-    },
-    {
-     "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-     "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-     "source": "The Hacker News",
-     "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication."
-    },
-    {
-     "title": "Norway links energy firm cyberattacks to critical Azure API Management flaw",
-     "url": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598",
-     "source": "The Register",
-     "summary": "Microsoft has issued a critical vulnerability advisory after attackers were caught raiding Azure API Management (APIM) instances for secrets and performing admin operations. According to a nonpublic advisory, seen by…"
-    },
-    {
-     "title": "Critical Cisco remote code execution bug under attack",
-     "url": "https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722",
-     "source": "The Register",
-     "summary": "Attackers are currently exploiting a critical vulnerability tracked as CVE-2026-76466 in Cisco Expressway that allows them to remotely execute commands as root without any authentication, according to warnings from…"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 13,
-   "items": [
-    {
-     "title": "CC-4902 - Active Exploitation of Vulnerability in Cisco Expressway Series",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4902",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4903 - Broadcom Releases Security Advisory for Critical Vulnerabilities in VMware vCenter and ESX",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4903",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-119848 Windows Message Queuing Denial of Service Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119848",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-109481 ASP.NET Core Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109481",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-96233 ASP.NET Core Denial of Service Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96233",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-96225 .NET Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96225",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 63,
-   "items": [
-    {
-     "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-     "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-     "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-     "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-     "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-     "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-     "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "McDonald's Japan data breach exposes customer location information",
-     "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-     "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
-     "url": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-     "url": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Signal blocks AI assistants from snooping on your encrypted messages",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/signal-ai-assistants-snooping-encrypted-messages",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-     "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-     "source": "Troy Hunt"
-    },
-    {
-     "title": "Probing DNS at Cloudflare",
-     "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
-     "url": "https://www.troyhunt.com/weekly-update-531/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
     {
      "title": "Degraded Availability for MAI Code 2 in Copilot",
      "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
