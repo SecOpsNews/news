@@ -1,5 +1,197 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-09-pm",
+  "generated": "2026-12-09T22:28:55Z",
+  "title": "SecOps rundown, Wed 9 Dec afternoon: 11 critical, 703 advisories",
+  "counts": {
+   "last_24h": 709,
+   "critical": 11,
+   "advisories": 703,
+   "status": 5
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 3
+   },
+   {
+    "name": "Slack",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 11,
+   "items": [
+    {
+     "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+     "source": "The Register",
+     "summary": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its…"
+    },
+    {
+     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+     "source": "The Hacker News",
+     "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit."
+    },
+    {
+     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+     "source": "The Hacker News",
+     "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have…"
+    },
+    {
+     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+     "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+     "source": "The Hacker News",
+     "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network."
+    },
+    {
+     "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+     "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+     "source": "BleepingComputer",
+     "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
+    },
+    {
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "source": "The Hacker News",
+     "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 703,
+   "items": [
+    {
+     "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CC-4911 - Active Exploitation of Critical Microsoft .NET Framework Vulnerability (NemesIIS)",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4911",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4912 - Microsoft Releases December 2026 Security Updates",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4912",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CVE-2026-122879 Windows DNS Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122879",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-122878 Windows Biometric Service Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122878",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 45,
+   "items": [
+    {
+     "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+     "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+     "source": "The Register"
+    },
+    {
+     "title": "UK plans new powers to keep suspected hackers on a tight leash",
+     "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+     "source": "The Register"
+    },
+    {
+     "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+     "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+     "source": "The Register"
+    },
+    {
+     "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+     "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+     "source": "The Register"
+    },
+    {
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Microsoft fixes boot issues caused by recent Windows updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+     "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+     "source": "SecurityWeek"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 6,
+   "items": [
+    {
+     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+     "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+     "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "source": "Krebs on Security"
+    }
+   ]
+  },
+  "outages": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
+     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+     "source": "Slack"
+    },
+    {
+     "title": "Notice: Hybrid Post-Quantum Encryption Updates",
+     "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+     "source": "Slack"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-08-pm",
   "generated": "2026-12-08T19:33:11Z",
   "title": "SecOps rundown, Tue 8 Dec afternoon: 21 critical, 368 advisories",
@@ -2230,198 +2422,6 @@
     {
      "title": "Investigating degraded experiences across GitHub products",
      "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-25-pm",
-  "generated": "2026-11-25T17:58:48Z",
-  "title": "SecOps rundown, Wed 25 Nov afternoon: 24 critical, 15 advisories",
-  "counts": {
-   "last_24h": 130,
-   "critical": 24,
-   "advisories": 15,
-   "status": 23
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 21
-   },
-   {
-    "name": "GitHub",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 24,
-   "items": [
-    {
-     "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-     "source": "BleepingComputer",
-     "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]"
-    },
-    {
-     "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-     "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-     "source": "The Hacker News",
-     "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from."
-    },
-    {
-     "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-     "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days."
-    },
-    {
-     "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-     "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes…"
-    },
-    {
-     "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4904",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-     "source": "The Hacker News",
-     "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 15,
-   "items": [
-    {
-     "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4904",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CC-4902 - Active Exploitation of Vulnerability in Cisco Expressway Series",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4902",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4903 - Broadcom Releases Security Advisory for Critical Vulnerabilities in VMware vCenter and ESX",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4903",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-119848 Windows Message Queuing Denial of Service Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119848",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-109481 ASP.NET Core Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109481",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 83,
-   "items": [
-    {
-     "title": "Hackers reportedly breached CIA intelligence analysis system",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft confirms authentication issues after November updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Debian wakes up wearing Windows XP's actual skin",
-     "url": "https://www.theregister.com/os-platforms/2026/11/25/debian-wakes-up-wearing-windows-xps-actual-skin/5312111",
-     "source": "The Register"
-    },
-    {
-     "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-     "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-     "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-     "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-     "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
-     "url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-     "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Introducing Search for Agents",
-     "url": "https://blog.cloudflare.com/search-for-agents/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Signal blocks AI assistants from snooping on your encrypted messages",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/signal-ai-assistants-snooping-encrypted-messages",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-     "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-     "source": "Troy Hunt"
-    },
-    {
-     "title": "Probing DNS at Cloudflare",
-     "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Disruption with Code Completions and Next Edit Suggestions",
-     "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
-     "source": "GitHub"
-    },
-    {
-     "title": "Degraded Availability for MAI Code 2 in Copilot",
-     "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
      "source": "GitHub"
     }
    ]
