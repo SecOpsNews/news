@@ -1,5 +1,197 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-11-am",
+  "generated": "2026-12-11T00:14:15Z",
+  "title": "SecOps rundown, Fri 11 Dec morning: 19 critical, 697 advisories",
+  "counts": {
+   "last_24h": 62,
+   "critical": 19,
+   "advisories": 697,
+   "status": 8
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 6
+   },
+   {
+    "name": "Slack",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 19,
+   "items": [
+    {
+     "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+     "source": "SecurityWeek",
+     "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges."
+    },
+    {
+     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]"
+    },
+    {
+     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+     "source": "The Hacker News",
+     "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday."
+    },
+    {
+     "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+     "source": "The Hacker News",
+     "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian."
+    },
+    {
+     "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+     "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+     "source": "The Register",
+     "summary": "Nvidia claims that most of the stolen data that ransomware criminals leaked on Tuesday came from a third-party supplier and doesn’t involve its customers or employees. “The majority of the Nvidia information…"
+    },
+    {
+     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+     "source": "The Hacker News",
+     "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 697,
+   "items": [
+    {
+     "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CC-4911 - Active Exploitation of Critical Microsoft .NET Framework Vulnerability (NemesIIS)",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4911",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4912 - Microsoft Releases December 2026 Security Updates",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4912",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CVE-2026-122879 Windows DNS Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122879",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 54,
+   "items": [
+    {
+     "title": "The Hidden Cost of Bias in Cybersecurity",
+     "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "UK public sector's annual Microsoft bill tops £2B",
+     "url": "https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526",
+     "source": "The Register"
+    },
+    {
+     "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+     "url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+     "source": "The Register"
+    },
+    {
+     "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
+     "url": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
+     "source": "The Register"
+    },
+    {
+     "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+     "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+     "source": "The Register"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 7,
+   "items": [
+    {
+     "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+     "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+     "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
+     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+     "source": "Slack"
+    },
+    {
+     "title": "Notice: Hybrid Post-Quantum Encryption Updates",
+     "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+     "source": "Slack"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-09-pm",
   "generated": "2026-12-09T22:28:55Z",
   "title": "SecOps rundown, Wed 9 Dec afternoon: 11 critical, 703 advisories",
@@ -2216,198 +2408,6 @@
   },
   "outages": {
    "total": 3,
-   "items": [
-    {
-     "title": "LFS degradation for some customers",
-     "url": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
-     "source": "GitHub"
-    },
-    {
-     "title": "MAI Code 2 Degredation",
-     "url": "https://www.githubstatus.com/incidents/189rrqcfhc75",
-     "source": "GitHub"
-    },
-    {
-     "title": "Investigating degraded experiences across GitHub products",
-     "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-26-pm",
-  "generated": "2026-11-26T17:44:10Z",
-  "title": "SecOps rundown, Thu 26 Nov afternoon: 15 critical, 15 advisories",
-  "counts": {
-   "last_24h": 77,
-   "critical": 15,
-   "advisories": 15,
-   "status": 38
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 33
-   },
-   {
-    "name": "GitHub",
-    "notices": 5
-   }
-  ],
-  "critical": {
-   "total": 15,
-   "items": [
-    {
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "source": "The Hacker News",
-     "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild."
-    },
-    {
-     "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-     "source": "BleepingComputer",
-     "summary": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather…"
-    },
-    {
-     "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-     "source": "BleepingComputer",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and…"
-    },
-    {
-     "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-     "source": "BleepingComputer",
-     "summary": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]"
-    },
-    {
-     "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-     "source": "BleepingComputer",
-     "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]"
-    },
-    {
-     "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-     "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-     "source": "The Hacker News",
-     "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 15,
-   "items": [
-    {
-     "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4904",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CC-4902 - Active Exploitation of Vulnerability in Cisco Expressway Series",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4902",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4903 - Broadcom Releases Security Advisory for Critical Vulnerabilities in VMware vCenter and ESX",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4903",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-119848 Windows Message Queuing Denial of Service Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119848",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 81,
-   "items": [
-    {
-     "title": "UK Home Office waved through border system without a working fix for bad data",
-     "url": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-     "source": "The Register"
-    },
-    {
-     "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-     "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-     "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Microsoft fixes Office dialog that had nothing to say and wouldn't go away",
-     "url": "https://www.theregister.com/software/2026/11/25/microsoft-fixes-office-dialog-that-had-nothing-to-say-and-wouldnt-go-away/5312057",
-     "source": "The Register"
-    },
-    {
-     "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-     "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "It's a Bot World. We're Just Living in It",
-     "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-     "source": "Dark Reading"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 3,
-   "items": [
-    {
-     "title": "Smashing Security podcast #494: The Russian accused of spying on Palantir from Starbucks",
-     "url": "https://grahamcluley.com/smashing-security-podcast-494/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Introducing Search for Agents",
-     "url": "https://blog.cloudflare.com/search-for-agents/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Signal blocks AI assistants from snooping on your encrypted messages",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/signal-ai-assistants-snooping-encrypted-messages",
-     "source": "Graham Cluley"
-    }
-   ]
-  },
-  "outages": {
-   "total": 5,
    "items": [
     {
      "title": "LFS degradation for some customers",
