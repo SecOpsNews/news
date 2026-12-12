@@ -1,5 +1,206 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-12-pm",
+  "generated": "2026-12-12T23:08:00Z",
+  "title": "SecOps rundown, Sat 12 Dec afternoon: 45 critical, 412 advisories",
+  "counts": {
+   "last_24h": 114,
+   "critical": 45,
+   "advisories": 412,
+   "status": 23
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 19
+   },
+   {
+    "name": "GitHub",
+    "notices": 2
+   },
+   {
+    "name": "Slack",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 45,
+   "items": [
+    {
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "source": "Microsoft Security",
+     "summary": "In this article"
+    },
+    {
+     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+     "source": "BleepingComputer",
+     "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
+    },
+    {
+     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+     "source": "BleepingComputer",
+     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…"
+    },
+    {
+     "title": "Unpatched critical orjson Python library flaws allow code execution",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+     "source": "BleepingComputer",
+     "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…"
+    },
+    {
+     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 412,
+   "items": [
+    {
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+     "source": "Microsoft Security"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 98,
+   "items": [
+    {
+     "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+     "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+     "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Microsoft confirms Windows Hello issues after December updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+     "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 10,
+   "items": [
+    {
+     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+     "source": "Krebs on Security"
+    },
+    {
+     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+     "url": "https://blog.cloudflare.com/pq-your-domain/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Incident with Multiple GitHub Services",
+     "url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+     "source": "GitHub"
+    },
+    {
+     "title": "Incident with Copilot",
+     "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+     "source": "GitHub"
+    },
+    {
+     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
+     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+     "source": "Slack"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-12-am",
   "generated": "2026-12-12T00:32:26Z",
   "title": "SecOps rundown, Sat 12 Dec morning: 46 critical, 655 advisories",
@@ -2307,143 +2508,6 @@
      "source": "GitHub"
     }
    ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-28-pm",
-  "generated": "2026-11-28T16:12:13Z",
-  "title": "SecOps rundown, Sat 28 Nov afternoon: 8 critical, 2 advisories",
-  "counts": {
-   "last_24h": 16,
-   "critical": 8,
-   "advisories": 2,
-   "status": 0
-  },
-  "providers": [],
-  "critical": {
-   "total": 8,
-   "items": [
-    {
-     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-     "source": "BleepingComputer",
-     "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]"
-    },
-    {
-     "title": "Drupal warns of new site takeover flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]"
-    },
-    {
-     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-     "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-     "source": "The Hacker News",
-     "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution."
-    },
-    {
-     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-     "source": "The Hacker News",
-     "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday."
-    },
-    {
-     "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-     "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-     "source": "The Register",
-     "summary": "India’s free e-government platform has a critical SQL injection flaw that thousands of organizations must patch to protect up to two billion citizens. The platform is called the Digital Infrastructure for Governance…"
-    },
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 2,
-   "items": [
-    {
-     "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CC-4905 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4905",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 35,
-   "items": [
-    {
-     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-     "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-     "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-     "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "New Boston Scientific data breach exposes personal, medical info",
-     "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "pCloud confirms password manager hack after suspicious login alerts",
-     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-     "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-     "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "SAP confirms security incident after suspicious GitHub activity",
-     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 1,
-   "items": [
-    {
-     "title": "New York bans AI chatbot toys – but not in time for Christmas",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys",
-     "source": "Graham Cluley"
-    }
-   ]
-  },
-  "outages": {
-   "total": 0,
-   "items": []
   }
  }
 ]

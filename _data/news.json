@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T00:32:26Z",
+ "generated": "2026-12-12T23:08:00Z",
  "stars": 76,
  "counts": {
-  "last_24h": 168,
-  "critical": 46,
-  "advisories": 655,
-  "status": 17
+  "last_24h": 114,
+  "critical": 45,
+  "advisories": 412,
+  "status": 23
  },
  "providers": [
   {
    "name": "Cloudflare",
-   "notices": 13
+   "notices": 19
   },
   {
    "name": "Google Cloud",
@@ -38,6 +38,267 @@
   }
  ],
  "items": [
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ATL (Atlanta) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/n77ke3saybis",
+   "published": "2026-12-12T15:01:58Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-14 between 07:00 and 11:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ORD (Chicago) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/d43ptcts3jsh",
+   "published": "2026-12-12T15:01:57Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-14 between 08:00 and 12:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "IAD (Ashburn) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/b96wa9kb4raf",
+   "published": "2026-12-12T15:01:57Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2026-12-15 between 07:00 and 11:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "EWR (Newark) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/s3id1yck0kps",
+   "published": "2026-12-12T15:01:56Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-15 between 07:00 and 14:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ATL (Atlanta) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/8zdlc71qitxl",
+   "published": "2026-12-12T15:01:55Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-15 between 07:00 and 11:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ORD (Chicago) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/bbelc1n1mcmx",
+   "published": "2026-12-12T15:01:55Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-15 between 08:00 and 12:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-143989: WordPress OpenID Connect Generic Client plugin < 3.11.7 - Privilege Escalation vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143989",
+   "published": "2026-12-12T14:54:16Z",
+   "summary": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-56105: Iocharger firmware before 20261027 OS Command Injection via OCPP DataTransfer",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-56105",
+   "published": "2026-12-12T14:54:15Z",
+   "summary": "Iocharger firmware before 20261027 contains an OS command injection vulnerability that allows a malicious OCPP backend to execute root commands via vendor-specific DataTransfer requests. Attackers who redirect the…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "published": "2026-12-12T14:54:15Z",
+   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-121840: Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-121840",
+   "published": "2026-12-12T14:54:15Z",
+   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-121844: Quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-121844",
+   "published": "2026-12-12T14:54:14Z",
+   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150331: Incus before 7.7.0 Information Disclosure via GET /1.0 and Exports",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150331",
+   "published": "2026-12-12T14:54:14Z",
+   "summary": "Incus before 7.7.0 contains an information disclosure vulnerability that allows lower-privileged clients to read credentials and other projects' details through API responses, exported files and host artifacts.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150514: Wollomatic socket-proxy 1.8.0 before 1.13.0 Bind Mount Restriction Bypass via -allowbindmountfrom",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150514",
+   "published": "2026-12-12T14:54:13Z",
+   "summary": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2025-8387: Zombify <= 1.7.5 - Unauthenticated Arbitrary File Upload",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2025-8387",
+   "published": "2026-12-12T14:54:12Z",
+   "summary": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zfcreateFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150421: WAVLINK WL-WN570HA1-B/WL-WN570HA2 Login protocol.csp missing authentication",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150421",
+   "published": "2026-12-12T14:54:12Z",
+   "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 MV260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150684: Incus before 7.7.0 Privilege Escalation via core.trust_ca_certificates CA Mode",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150684",
+   "published": "2026-12-12T14:54:11Z",
+   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trustcacertificates is enabled. Attackers can delete or re-key their…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150683: Incus before 7.7.0 Authentication Bypass via Cluster Forwarded Requestor Headers",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150683",
+   "published": "2026-12-12T14:54:11Z",
+   "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded- headers on forwarded cluster requests.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150682: Incus 7.3.0 before 7.7.0 Authorization Bypass via Certificate Renewal Race",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150682",
+   "published": "2026-12-12T14:54:10Z",
+   "summary": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "published": "2026-12-12T14:54:10Z",
+   "summary": "In this article",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "published": "2026-12-12T14:54:10Z",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C source code sent by its operators in memory on an infected machine,…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150681: Incus before 7.7.0 Project Restriction Bypass via Profile Rename Race",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150681",
+   "published": "2026-12-12T14:54:10Z",
+   "summary": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race.…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "published": "2026-12-12T14:54:09Z",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "published": "2026-12-12T14:54:09Z",
+   "summary": "In this article",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150675: Better Auth Electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 2FA Bypass",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150675",
+   "published": "2026-12-12T14:54:09Z",
+   "summary": "@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "published": "2026-12-12T14:54:09Z",
+   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150674: better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 Account Takeover via emailOTP",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150674",
+   "published": "2026-12-12T14:54:08Z",
+   "summary": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords. Attackers…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published": "2026-12-12T14:54:08Z",
+   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150649: Letta through 0.16.8 Default PostgreSQL Superuser Credentials Exposed via compose.yaml",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150649",
+   "published": "2026-12-12T14:54:08Z",
+   "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the lettadb PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "published": "2026-12-12T14:54:07Z",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…",
+   "critical": false
+  },
   {
    "source": "Cloudflare",
    "category": "status",
@@ -5279,1347 +5540,6 @@
   {
    "source": "Microsoft MSRC",
    "category": "advisory",
-   "title": "Chromium CVE-2026-141827: Uninitialized resource in Viz.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141827",
-   "published": "2026-12-09T04:57:06Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141806: Incorrect authorization in FileSystem.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141806",
-   "published": "2026-12-09T04:57:05Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141816: Race condition in Loader.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141816",
-   "published": "2026-12-09T04:57:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141797: Use after free in Editing.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141797",
-   "published": "2026-12-09T04:57:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141792: Out of bounds read in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141792",
-   "published": "2026-12-09T04:57:03Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141798: Buffer overflow in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141798",
-   "published": "2026-12-09T04:57:02Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141793: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141793",
-   "published": "2026-12-09T04:57:02Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141799: Uninitialized resource in GPU.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141799",
-   "published": "2026-12-09T04:57:01Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141791: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141791",
-   "published": "2026-12-09T04:57:00Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141794: Use after free in DOM.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141794",
-   "published": "2026-12-09T04:56:59Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141781: Out of bounds write in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141781",
-   "published": "2026-12-09T04:56:58Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141795: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141795",
-   "published": "2026-12-09T04:56:57Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141790: Use after free in History.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141790",
-   "published": "2026-12-09T04:56:57Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141768: Use after free in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141768",
-   "published": "2026-12-09T04:56:56Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141788: Out of bounds read in Storage.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141788",
-   "published": "2026-12-09T04:56:55Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141766: Use after free in Network.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-   "published": "2026-12-09T04:56:54Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141783: Use after free in Extensions.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141783",
-   "published": "2026-12-09T04:56:54Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141780: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141780",
-   "published": "2026-12-09T04:56:53Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141782: Use after free in Bluetooth.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-   "published": "2026-12-09T04:56:52Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-   "published": "2026-12-09T04:56:51Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141772: Use after free in Prerender.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141772",
-   "published": "2026-12-09T04:56:51Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141786: Use after free in ServiceWorker.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141786",
-   "published": "2026-12-09T04:56:50Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
-   "published": "2026-12-09T04:56:49Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141769: Race condition in FileSystem.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141769",
-   "published": "2026-12-09T04:56:48Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141777: Out of bounds write in Dawn.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141777",
-   "published": "2026-12-09T04:56:47Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141789: Out of bounds write in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141789",
-   "published": "2026-12-09T04:56:47Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141773: Out of bounds write in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141773",
-   "published": "2026-12-09T04:56:46Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141776: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141776",
-   "published": "2026-12-09T04:56:45Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141775: Buffer overflow in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141775",
-   "published": "2026-12-09T04:56:44Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141761: Buffer overflow in WebCodecs.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141761",
-   "published": "2026-12-09T04:56:44Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141767: Out of bounds write in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141767",
-   "published": "2026-12-09T04:56:43Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141779: Uninitialized resource in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141779",
-   "published": "2026-12-09T04:56:42Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141764: Out of bounds read in Blink.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141764",
-   "published": "2026-12-09T04:56:42Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141760: Out of bounds write in Loader.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-   "published": "2026-12-09T04:56:41Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141765: Use after free in Forms.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
-   "published": "2026-12-09T04:56:40Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141749: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141749",
-   "published": "2026-12-09T04:56:40Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141752: Use after free in Forms.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
-   "published": "2026-12-09T04:56:39Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141756: Privilege elevation in Bindings.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141756",
-   "published": "2026-12-09T04:56:38Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141759: Buffer overflow in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141759",
-   "published": "2026-12-09T04:56:37Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141754: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141754",
-   "published": "2026-12-09T04:56:37Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141758: Use after free in Blink.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141758",
-   "published": "2026-12-09T04:56:36Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141733: Buffer overflow in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141733",
-   "published": "2026-12-09T04:56:35Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141757: Use after free in Blink.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141757",
-   "published": "2026-12-09T04:56:34Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141750: Use after free in Services.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141750",
-   "published": "2026-12-09T04:56:33Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141731: Inappropriate implementation in Network.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141731",
-   "published": "2026-12-09T04:56:32Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141742: Use after free in Autofill.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141742",
-   "published": "2026-12-09T04:56:32Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141730: Race condition in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141730",
-   "published": "2026-12-09T04:56:31Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141740: Incorrect reference resolution in Cache.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141740",
-   "published": "2026-12-09T04:56:30Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141746: Use after free in DOM.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141746",
-   "published": "2026-12-09T04:56:30Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141747: Use after free in Input.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141747",
-   "published": "2026-12-09T04:56:29Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141741: Out of bounds write in Tint.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141741",
-   "published": "2026-12-09T04:56:28Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141748: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141748",
-   "published": "2026-12-09T04:56:27Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141732: Use after free in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141732",
-   "published": "2026-12-09T04:56:27Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141745: Incorrect authorization in StreamsAPI.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141745",
-   "published": "2026-12-09T04:56:26Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141743: Use after free in WebGPU.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141743",
-   "published": "2026-12-09T04:56:25Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141744: Out of bounds read in Video.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141744",
-   "published": "2026-12-09T04:56:25Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141737: Out of bounds read in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141737",
-   "published": "2026-12-09T04:56:24Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141738: Use after free in ANGLE.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141738",
-   "published": "2026-12-09T04:56:23Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141734: Incomplete cleanup in CacheStorage.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141734",
-   "published": "2026-12-09T04:56:23Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141735: Use after free in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141735",
-   "published": "2026-12-09T04:56:22Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141739: Missing authorization in ServiceWorker.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141739",
-   "published": "2026-12-09T04:56:21Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141724: Use after free in DOM.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
-   "published": "2026-12-09T04:56:20Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141725: Use after free in Browser.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141725",
-   "published": "2026-12-09T04:56:20Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141736: Buffer overflow in ANGLE.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141736",
-   "published": "2026-12-09T04:56:19Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141722: Use after free in Preload.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141722",
-   "published": "2026-12-09T04:56:18Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141720: Use after free in Media.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141720",
-   "published": "2026-12-09T04:56:17Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141723: Improper state validation in Script.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141723",
-   "published": "2026-12-09T04:56:17Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-   "published": "2026-12-09T04:56:16Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141721: Use after free in Loader.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141721",
-   "published": "2026-12-09T04:56:15Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141710: Use after free in SurfaceCapture.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141710",
-   "published": "2026-12-09T04:56:14Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141728: Use after free in Animation.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141728",
-   "published": "2026-12-09T04:56:13Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141712: Use after free in Accessibility.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141712",
-   "published": "2026-12-09T04:56:12Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141727: Use after free in Paint.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141727",
-   "published": "2026-12-09T04:56:12Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141718: Use after free in ServiceWorker.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141718",
-   "published": "2026-12-09T04:56:11Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141719: Use after free in Browser.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141719",
-   "published": "2026-12-09T04:56:10Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141717: Use after free in Forms.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
-   "published": "2026-12-09T04:56:09Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141713: Improper resource exposure in Focus.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141713",
-   "published": "2026-12-09T04:56:09Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141715: Type confusion in Bindings.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141715",
-   "published": "2026-12-09T04:56:08Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141716: Memory corruption in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141716",
-   "published": "2026-12-09T04:56:07Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141711: Use after free in Navigation.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141711",
-   "published": "2026-12-09T04:56:07Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141714: Use after free in FedCM.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-   "published": "2026-12-09T04:56:06Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141701: Use after free in Chromoting.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-   "published": "2026-12-09T04:56:05Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141705: Use after free in Selection.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141705",
-   "published": "2026-12-09T04:56:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141703: Use after free in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141703",
-   "published": "2026-12-09T04:56:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141704: Out of bounds read in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141704",
-   "published": "2026-12-09T04:56:03Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141706: Information leak in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141706",
-   "published": "2026-12-09T04:56:02Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141709: Use after free in Inline.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141709",
-   "published": "2026-12-09T04:56:01Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141700: Use after free in Linux Toolkit Theming.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141700",
-   "published": "2026-12-09T04:56:00Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141708: Use after free in Encrypted.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141708",
-   "published": "2026-12-09T04:56:00Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141707: Use after free in Blink AI.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141707",
-   "published": "2026-12-09T04:55:59Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141692: Out of bounds write in ANGLE.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141692",
-   "published": "2026-12-09T04:55:58Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141695: Out of bounds read in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141695",
-   "published": "2026-12-09T04:55:57Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141690: Use after free in Editing.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141690",
-   "published": "2026-12-09T04:55:57Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141693: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141693",
-   "published": "2026-12-09T04:55:56Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141694: Incorrect authorization in WebUI.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141694",
-   "published": "2026-12-09T04:55:54Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141697: Type confusion in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141697",
-   "published": "2026-12-09T04:55:54Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141696: Missing authorization in V8.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141696",
-   "published": "2026-12-09T04:55:53Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141698: Use after free in Track.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141698",
-   "published": "2026-12-09T04:55:52Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141699: Uninitialized resource in Skia.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141699",
-   "published": "2026-12-09T04:55:52Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141681: Concurrent execution using shared resource with improper synchronization in Loader.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141681",
-   "published": "2026-12-09T04:55:51Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141680: Incorrect authorization in SiteIsolation.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141680",
-   "published": "2026-12-09T04:55:50Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141683: Use after free in Canvas.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
-   "published": "2026-12-09T04:55:49Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141685: Use after free in Input.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
-   "published": "2026-12-09T04:55:49Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141686: Buffer overflow in Chromecast.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141686",
-   "published": "2026-12-09T04:55:48Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141682: Type confusion in Sources.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141682",
-   "published": "2026-12-09T04:55:47Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141687: Use after free in SVG.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-   "published": "2026-12-09T04:55:46Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141689: Buffer overflow in IndexedDB.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141689",
-   "published": "2026-12-09T04:55:45Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-141684: Use after free in DOM.",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141684",
-   "published": "2026-12-09T04:55:45Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "ADV990001 Latest Servicing Stack Updates",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV990001",
-   "published": "2026-12-09T04:55:44Z",
-   "summary": "Advisory updated to announce new versions of Servicing Stack Updates are available. Please see the FAQ for details.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145700 Microsoft Intune Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145700",
-   "published": "2026-12-09T04:55:43Z",
-   "summary": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145694 Visual Studio Code Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145694",
-   "published": "2026-12-09T04:55:43Z",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Visual Studio Code allows an unauthorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124112 Azure Functions Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124112",
-   "published": "2026-12-09T04:55:42Z",
-   "summary": "Use of incorrectly-resolved name or reference in Azure Functions allows an unauthorized attacker to perform spoofing over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-144370 Windows Hyper-V Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144370",
-   "published": "2026-12-09T04:55:41Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142741 Windows DWM Core Library Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142741",
-   "published": "2026-12-09T04:55:40Z",
-   "summary": "Buffer over-read in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-144365 Windows Hyper-V Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144365",
-   "published": "2026-12-09T04:55:39Z",
-   "summary": "Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-128290 Windows Hyper-V Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128290",
-   "published": "2026-12-09T04:55:39Z",
-   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122278 Windows Hyper-V Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122278",
-   "published": "2026-12-09T04:55:38Z",
-   "summary": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-144366 Windows Hyper-V Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144366",
-   "published": "2026-12-09T04:55:37Z",
-   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-137217 Servicing Stack Updates Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137217",
-   "published": "2026-12-09T04:55:36Z",
-   "summary": "Improper link resolution before file access ('link following') in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145708 Microsoft QUIC Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145708",
-   "published": "2026-12-09T04:55:36Z",
-   "summary": "Out-of-bounds write in Microsoft QUIC allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145706 Microsoft Excel Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145706",
-   "published": "2026-12-09T04:55:35Z",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145705 HTTP.sys Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
-   "published": "2026-12-09T04:55:34Z",
-   "summary": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145704 Winlogon Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145704",
-   "published": "2026-12-09T04:55:34Z",
-   "summary": "Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145703 Content Delivery Manager Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145703",
-   "published": "2026-12-09T04:55:33Z",
-   "summary": "Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145702 Windows Storage Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145702",
-   "published": "2026-12-09T04:55:32Z",
-   "summary": "Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145701 Windows Network Connectivity Assistant Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145701",
-   "published": "2026-12-09T04:55:31Z",
-   "summary": "Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134154 Windows Remote Access API Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134154",
-   "published": "2026-12-09T04:55:31Z",
-   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access API allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122756 Windows Kernel Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122756",
-   "published": "2026-12-09T04:55:30Z",
-   "summary": "Integer underflow (wrap or wraparound) in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-127942 Microsoft Windows Search Component Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127942",
-   "published": "2026-12-09T04:55:29Z",
-   "summary": "Out-of-bounds read in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145707 Windows Push Notifications Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145707",
-   "published": "2026-12-09T04:55:28Z",
-   "summary": "Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-81970 Windows Maps Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81970",
-   "published": "2026-12-09T04:55:28Z",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-45590 Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45590",
-   "published": "2026-12-09T04:55:27Z",
-   "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-45477 Microsoft Identity manager (MIM) Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45477",
-   "published": "2026-12-09T04:55:26Z",
-   "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-45493 Microsoft Identity manager (MIM) Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45493",
-   "published": "2026-12-09T04:55:25Z",
-   "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-44816 Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-44816",
-   "published": "2026-12-09T04:55:25Z",
-   "summary": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-70002 Remote Desktop Services Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70002",
-   "published": "2026-12-09T04:55:24Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-96221 Windows Assigned Access Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96221",
-   "published": "2026-12-09T04:55:23Z",
-   "summary": "Use after free in Windows Assigned Access allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122887 Microsoft Windows Search Component Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122887",
-   "published": "2026-12-09T04:55:22Z",
-   "summary": "Out-of-bounds read in Microsoft Windows Search Component allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-125577 Windows User Manager Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125577",
-   "published": "2026-12-09T04:55:21Z",
-   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows User Manager Service allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-128268 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128268",
-   "published": "2026-12-09T04:55:20Z",
-   "summary": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-128307 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128307",
-   "published": "2026-12-09T04:55:20Z",
-   "summary": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122805 Windows Hyper-V Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122805",
-   "published": "2026-12-09T04:55:19Z",
-   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-128168 Windows Configuration Manager Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128168",
-   "published": "2026-12-09T04:55:18Z",
-   "summary": "Out-of-bounds read in Windows Configuration Manager allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122517 Microsoft Graphics Component Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122517",
-   "published": "2026-12-09T04:55:17Z",
-   "summary": "Out-of-bounds read in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-105576 Windows CNG Key Isolation Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105576",
-   "published": "2026-12-09T04:55:17Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows CNG Key Isolation Service allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-119915 Windows Input System Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119915",
-   "published": "2026-12-09T04:55:16Z",
-   "summary": "Out-of-bounds read in Windows Input System allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
-   "published": "2026-12-09T04:55:15Z",
-   "summary": "Improper verification of cryptographic signature in Remote Desktop Client allows an unauthorized attacker to perform spoofing over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145336 Remote Desktop Client Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145336",
-   "published": "2026-12-09T04:55:14Z",
-   "summary": "Improper verification of cryptographic signature in Remote Desktop Client allows an unauthorized attacker to perform spoofing over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145335 Remote Desktop Client Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145335",
-   "published": "2026-12-09T04:55:13Z",
-   "summary": "Integer overflow or wraparound in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
    "title": "CVE-2026-145332 Windows Failover Cluster Denial of Service Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145332",
    "published": "2026-12-09T04:55:12Z",
@@ -7484,1324 +6404,10 @@
   {
    "source": "Microsoft MSRC",
    "category": "advisory",
-   "title": "CVE-2026-142729 Windows Fast FAT Driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142729",
-   "published": "2026-12-09T04:53:46Z",
-   "summary": "Out-of-bounds read in Windows Fast FAT Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
    "title": "CVE-2026-142728 Windows Fast FAT Driver Elevation of Privilege Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142728",
    "published": "2026-12-09T04:53:46Z",
    "summary": "Use after free in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142727 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142727",
-   "published": "2026-12-09T04:53:45Z",
-   "summary": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142726 Active Directory Domain Services Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142726",
-   "published": "2026-12-09T04:53:44Z",
-   "summary": "Use after free in Windows Active Directory allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142725 Windows SMB Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142725",
-   "published": "2026-12-09T04:53:43Z",
-   "summary": "Out-of-bounds read in Windows SMB Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142724 Windows exFAT File System Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142724",
-   "published": "2026-12-09T04:53:43Z",
-   "summary": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142723 Windows Storage Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142723",
-   "published": "2026-12-09T04:53:42Z",
-   "summary": "Use after free in Windows Storage allows an authorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142722 Windows TPM Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142722",
-   "published": "2026-12-09T04:53:41Z",
-   "summary": "Use after free in Windows TPM allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142721 Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142721",
-   "published": "2026-12-09T04:53:40Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
-   "published": "2026-12-09T04:53:40Z",
-   "summary": "Improper access control in Windows Workstation Service allows an authorized attacker to bypass a security feature locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142719 Windows NDIS Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142719",
-   "published": "2026-12-09T04:53:39Z",
-   "summary": "An elevation of privilege vulnerability exists in the Network Driver Interface Specification (NDIS) when ndis.sys fails to check the length of a buffer prior to copying memory to it.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142718 Windows NetBIOS Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142718",
-   "published": "2026-12-09T04:53:38Z",
-   "summary": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142717 Windows Universal Disk Format File System Driver (UDFS) Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142717",
-   "published": "2026-12-09T04:53:37Z",
-   "summary": "Out-of-bounds read in Windows Universal Disk Format File System Driver (UDFS) allows an unauthorized attacker to disclose information with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142716 Windows HTTP Protocol Stack Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142716",
-   "published": "2026-12-09T04:53:37Z",
-   "summary": "Improper access control in Windows HTTP Protocol Stack allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142715 Windows Universal Disk Format File System Driver (UDFS) Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142715",
-   "published": "2026-12-09T04:53:36Z",
-   "summary": "Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an unauthorized attacker to execute code with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142714 Microsoft Cryptographic Services Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142714",
-   "published": "2026-12-09T04:53:35Z",
-   "summary": "Use after free in Windows Cryptographic Services allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142713 Microsoft Failover Cluster Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142713",
-   "published": "2026-12-09T04:53:35Z",
-   "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142712 Microsoft Failover Cluster Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142712",
-   "published": "2026-12-09T04:53:34Z",
-   "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142682 Windows Resilient File System (ReFS) Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142682",
-   "published": "2026-12-09T04:53:33Z",
-   "summary": "Use after free in Windows Resilient File System (ReFS) allows an authorized attacker to deny service locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142681 Windows Print Spooler Components Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142681",
-   "published": "2026-12-09T04:53:33Z",
-   "summary": "Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142680 Windows Private Character Editor Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142680",
-   "published": "2026-12-09T04:53:32Z",
-   "summary": "Heap-based buffer overflow in Windows Private Character Editor allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142679 Windows Print Spooler Components Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142679",
-   "published": "2026-12-09T04:53:31Z",
-   "summary": "Heap-based buffer overflow in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142678 Windows Defender Firewall Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142678",
-   "published": "2026-12-09T04:53:30Z",
-   "summary": "Double free in Windows Defender Firewall Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-142677 Windows Portable Device MTP Driver Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142677",
-   "published": "2026-12-09T04:53:30Z",
-   "summary": "Use of uninitialized resource in Windows Portable Device MTP Driver allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
-   "published": "2026-12-09T04:52:30Z",
-   "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147356: Edimax BR-6478AC goform webs setWAN stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147356",
-   "published": "2026-12-09T04:52:29Z",
-   "summary": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
-   "published": "2026-12-09T04:52:29Z",
-   "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147357: Edimax BR-6478AC POST Request formWlbasic stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147357",
-   "published": "2026-12-09T04:52:29Z",
-   "summary": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
-   "published": "2026-12-09T04:52:29Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136463: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136463",
-   "published": "2026-12-09T04:52:28Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156",
-   "published": "2026-12-09T04:52:28Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136464: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136464",
-   "published": "2026-12-09T04:52:27Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155",
-   "published": "2026-12-09T04:52:27Z",
-   "summary": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136465: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136465",
-   "published": "2026-12-09T04:52:27Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153",
-   "published": "2026-12-09T04:52:26Z",
-   "summary": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136466: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136466",
-   "published": "2026-12-09T04:52:26Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
-   "published": "2026-12-09T04:52:25Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136467: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136467",
-   "published": "2026-12-09T04:52:25Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
-   "published": "2026-12-09T04:52:25Z",
-   "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136468: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136468",
-   "published": "2026-12-09T04:52:24Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
-   "published": "2026-12-09T04:52:24Z",
-   "summary": "Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136469: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136469",
-   "published": "2026-12-09T04:52:23Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
-   "published": "2026-12-09T04:52:23Z",
-   "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-136470: HP Advance - Potential Elevation of Privilege, Denial of Service, Information Disclosure, and Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136470",
-   "published": "2026-12-09T04:52:23Z",
-   "summary": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
-   "published": "2026-12-09T04:52:22Z",
-   "summary": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-141165: Dreamweaver Desktop | Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') (CWE-78)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-141165",
-   "published": "2026-12-09T04:52:22Z",
-   "summary": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
-   "published": "2026-12-09T04:52:21Z",
-   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-141168: Dreamweaver Desktop | Improper Input Validation (CWE-20)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-141168",
-   "published": "2026-12-09T04:52:21Z",
-   "summary": "Dreamweaver Desktop is affected by an Improper Input Validation vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
-   "published": "2026-12-09T04:52:21Z",
-   "summary": "Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-141475: Dreamweaver Desktop | Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') (CWE-78)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-141475",
-   "published": "2026-12-09T04:52:20Z",
-   "summary": "Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the context of the…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363",
-   "published": "2026-12-09T04:52:20Z",
-   "summary": "Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147358: Edimax BR-6478AC POST Request formiNICbasic stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147358",
-   "published": "2026-12-09T04:52:20Z",
-   "summary": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362",
-   "published": "2026-12-09T04:52:19Z",
-   "summary": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147359: Edimax BR-6208AC POST Request formDNSProxyrules stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147359",
-   "published": "2026-12-09T04:52:19Z",
-   "summary": "A vulnerability was detected in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
-   "published": "2026-12-09T04:52:19Z",
-   "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "published": "2026-12-09T04:52:19Z",
-   "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147360: Edimax BR-6208AC POST Request formDNSProxyrules stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147360",
-   "published": "2026-12-09T04:52:18Z",
-   "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
-   "published": "2026-12-09T04:52:18Z",
-   "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-77631: SQLite MCP Server: SQL injection in create_table allows execution of arbitrary SQL statements",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-77631",
-   "published": "2026-12-09T04:52:17Z",
-   "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the createtable tool passed user-supplied SQL to validateCreateTableQuery,…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
-   "published": "2026-12-09T04:52:17Z",
-   "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-132874: Adobe Experience Manager Forms JEE | Server-Side Request Forgery (SSRF) (CWE-918)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-132874",
-   "published": "2026-12-09T04:52:17Z",
-   "summary": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
-   "published": "2026-12-09T04:52:16Z",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-138263",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138263",
-   "published": "2026-12-09T04:52:16Z",
-   "summary": "Plesk for Windows up to 18.0.82.5 allows an authenticated hosting user to gain elevated privileges on the server.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147847: Palmr through 3.3.2-beta Missing Authentication on /app Configuration Routes",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147847",
-   "published": "2026-12-09T04:52:15Z",
-   "summary": "Palmr through 3.3.2-beta contains a missing authentication vulnerability in the adminPreValidation hook that skips JWT verification when one or fewer user accounts exist. Unauthenticated attackers can call GET…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
-   "published": "2026-12-09T04:52:15Z",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147672: Kerberos.io Agent before 3.14.4 Improper TLS Certificate Validation via InsecureSkipVerify",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147672",
-   "published": "2026-12-09T04:52:15Z",
-   "summary": "Kerberos.io Agent before 3.14.4 contains an improper certificate validation vulnerability that allows network attackers to intercept traffic by exploiting InsecureSkipVerify set to true in S3, Kerberos Vault,…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
-   "published": "2026-12-09T04:52:15Z",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Krebs on Security",
-   "category": "blog",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "published": "2026-12-09T04:52:15Z",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
-   "published": "2026-12-09T04:52:14Z",
-   "summary": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147665: Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147665",
-   "published": "2026-12-09T04:52:14Z",
-   "summary": "Hickory DNS hickory-net 0.26.0-beta.1 before 0.26.4 and hickory-proto through 0.26.0-alpha.1 contain a DNSSEC validation bypass because DNSKEY records are not checked to share the name of the DS record they are…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "New macOS malware hides remote access behind virtual display",
-   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "published": "2026-12-09T04:52:14Z",
-   "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
-   "published": "2026-12-09T04:52:13Z",
-   "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "published": "2026-12-09T04:52:13Z",
-   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147660: Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via Cache Hash Collision",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147660",
-   "published": "2026-12-09T04:52:13Z",
-   "summary": "Hickory DNS from 0.26.0-beta.1 before 0.26.4 contains a DNSSEC validation bypass vulnerability because its validation cache keys entries using only a 64-bit hash value. Attackers can construct RRsets with colliding…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
-   "published": "2026-12-09T04:52:12Z",
-   "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147653: Froxlor 2.0.24 before 2.3.17 Argument Injection via httpgroup Settings in Root Cron",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147653",
-   "published": "2026-12-09T04:52:12Z",
-   "summary": "Froxlor from 2.0.24 before 2.3.17 contains an argument injection vulnerability that allows admins with changeserversettings permission to escalate to root by storing unvalidated httpgroup settings. Attackers can set…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "published": "2026-12-09T04:52:12Z",
-   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that…",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147652: Froxlor 2.2.0 before 2.3.17 PHP Code Injection via Installer MySQL Password",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147652",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated attackers can…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "critical": false
-  },
-  {
-   "source": "Microsoft Security",
-   "category": "advisory",
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "In this article",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-   "published": "2026-12-09T04:52:11Z",
-   "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147650: Froxlor 2.1.0 before 2.3.17 Privilege Escalation via Symlink Chain in makeCorrectDir",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147650",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "Froxlor 2.1.0 before 2.3.17 contains a link-following vulnerability in FileDir::makeCorrectDir(), which resolves only one level of symbolic links, so a two-hop symlink chain bypasses customer home directory…",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-   "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "Time to update that Linux kernel again - unless you’re okay with leaving a vulnerability unpatched that could let an attacker hijack TCP traffic, that is. The vulnerability is cataloged as CVE-2026-143532, with a…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147482: ABUS Secvest Integrated Web Server stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147482",
-   "published": "2026-12-09T04:52:10Z",
-   "summary": "A security vulnerability has been detected in ABUS Secvest up to 3.01.31. Affected is an unknown function of the component Integrated Web Server. The manipulation leads to stack-based buffer overflow. The attack may…",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-   "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "Microsoft’s final Patch Tuesday of the year won’t bring any holiday cheer to patch managers with yet another month of bugs topping the 1,000 mark, two zero-days under attack – one with no permanent fix – and two…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-   "critical": false
-  },
-  {
-   "source": "Graham Cluley",
-   "category": "blog",
-   "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
-   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-147484: Finsys Dockhand Stack Compose Update Endpoint stacks.ts saveStackComposeFile path traversal",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147484",
-   "published": "2026-12-09T04:52:09Z",
-   "summary": "A vulnerability has been found in Finsys Dockhand up to 1.0.54. This affects the function saveStackComposeFile of the file src/lib/server/stacks.ts of the component Stack Compose Update Endpoint. Such manipulation of…",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "published": "2026-12-09T04:52:08Z",
-   "summary": "LibreOffice, a well-regarded FOSS productivity suite, has seen its popularity and donations surge as digital sovereignty gains momentum. \"The slow but steady growth in downloads and donations, which had been ongoing…",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "AI may have become dangerously radioactive, Microsoft president warns",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-   "published": "2026-12-09T04:52:08Z",
-   "summary": "Microsoft president Brad Smith has warned that “AI is veering off course” and proposed regulations that will fall heavily on frontier AI labs and the software giant’s rivals. Smith’s thesis is simple: AI is evading…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "published": "2026-12-09T04:52:08Z",
-   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2025-71481: Shinobi before commit faf94ed6 Superuser Authentication Bypass via Password Hash",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2025-71481",
-   "published": "2026-12-09T04:52:08Z",
-   "summary": "Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-   "published": "2026-12-09T04:52:08Z",
-   "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-144747: Comparisons with a nil parameter match null and missing fields in mongodb_ecto",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-144747",
-   "published": "2026-12-09T04:52:07Z",
-   "summary": "Incorrect Comparison vulnerability in elixir-mongo mongodbecto allows an unauthenticated remote attacker to reach records whose field is null or missing by omitting a value, or sending null, where the application…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare blog",
-   "category": "blog",
-   "title": "Making sites using Cloudflare easier to find",
-   "url": "https://blog.cloudflare.com/ai-discovery/",
-   "published": "2026-12-09T04:52:06Z",
-   "summary": "In October, we [shared early results](https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/) from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network,…",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-   "published": "2026-12-08T18:51:24Z",
-   "summary": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122917 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122917",
-   "published": "2026-12-08T18:51:23Z",
-   "summary": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122915 Windows NFC Class Extension Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122915",
-   "published": "2026-12-08T18:51:22Z",
-   "summary": "Heap-based buffer overflow in Windows NFC Class Extension allows an authorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134091 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134091",
-   "published": "2026-12-08T18:50:19Z",
-   "summary": "Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134090 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134090",
-   "published": "2026-12-08T18:50:18Z",
-   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134089 SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134089",
-   "published": "2026-12-08T18:50:18Z",
-   "summary": "Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134088 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134088",
-   "published": "2026-12-08T18:50:17Z",
-   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134087 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134087",
-   "published": "2026-12-08T18:50:16Z",
-   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134085 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134085",
-   "published": "2026-12-08T18:50:16Z",
-   "summary": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134084 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134084",
-   "published": "2026-12-08T18:50:15Z",
-   "summary": "Reliance on untrusted inputs in a security decision in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134083 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134083",
-   "published": "2026-12-08T18:50:14Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134082 Azure SQL Managed Instance Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134082",
-   "published": "2026-12-08T18:50:13Z",
-   "summary": "Authentication bypass by spoofing in Azure SQL Managed Instance allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134081 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134081",
-   "published": "2026-12-08T18:50:13Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134080 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134080",
-   "published": "2026-12-08T18:50:12Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134079 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134079",
-   "published": "2026-12-08T18:50:11Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134078 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134078",
-   "published": "2026-12-08T18:50:11Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134077 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134077",
-   "published": "2026-12-08T18:50:10Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134076 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134076",
-   "published": "2026-12-08T18:50:09Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134075 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134075",
-   "published": "2026-12-08T18:50:08Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134074 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134074",
-   "published": "2026-12-08T18:50:08Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134073 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134073",
-   "published": "2026-12-08T18:50:07Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134072 Microsoft SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134072",
-   "published": "2026-12-08T18:50:06Z",
-   "summary": "Improper access control in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-134071 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134071",
-   "published": "2026-12-08T18:50:06Z",
-   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133395 SQL Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133395",
-   "published": "2026-12-08T18:50:05Z",
-   "summary": "Unchecked input for loop condition in SQL Server allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133394 SQL Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133394",
-   "published": "2026-12-08T18:50:04Z",
-   "summary": "Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133393 SQL Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133393",
-   "published": "2026-12-08T18:50:04Z",
-   "summary": "Access of resource using incompatible type ('type confusion') in SQL Server allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133392 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133392",
-   "published": "2026-12-08T18:50:03Z",
-   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133391 SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133391",
-   "published": "2026-12-08T18:50:02Z",
-   "summary": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133390 SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133390",
-   "published": "2026-12-08T18:50:02Z",
-   "summary": "Improper resolution of path equivalence in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133389 SQL Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133389",
-   "published": "2026-12-08T18:50:01Z",
-   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133388 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133388",
-   "published": "2026-12-08T18:50:01Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133387 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133387",
-   "published": "2026-12-08T18:50:00Z",
-   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133386 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133386",
-   "published": "2026-12-08T18:49:59Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133385 SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133385",
-   "published": "2026-12-08T18:49:59Z",
-   "summary": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133384 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133384",
-   "published": "2026-12-08T18:49:58Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133383 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133383",
-   "published": "2026-12-08T18:49:57Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133382 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133382",
-   "published": "2026-12-08T18:49:57Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133381 SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133381",
-   "published": "2026-12-08T18:49:56Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133380 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133380",
-   "published": "2026-12-08T18:49:55Z",
-   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133379 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133379",
-   "published": "2026-12-08T18:49:55Z",
-   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133378 SQL Server Tampering Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133378",
-   "published": "2026-12-08T18:49:54Z",
-   "summary": "Improper neutralization of special elements in output used by a downstream component ('injection') in SQL Server allows an authorized attacker to perform tampering over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133377 SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133377",
-   "published": "2026-12-08T18:49:54Z",
-   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-133375 Microsoft Office Excel Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133375",
-   "published": "2026-12-08T18:49:53Z",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
    "critical": false
   }
  ]
