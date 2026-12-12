@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T00:14:15Z",
+ "generated": "2026-12-12T00:32:26Z",
  "stars": 76,
  "counts": {
-  "last_24h": 62,
-  "critical": 19,
-  "advisories": 697,
-  "status": 8
+  "last_24h": 168,
+  "critical": 46,
+  "advisories": 655,
+  "status": 17
  },
  "providers": [
   {
    "name": "Cloudflare",
-   "notices": 6
+   "notices": 13
   },
   {
    "name": "Google Cloud",
@@ -26,7 +26,7 @@
   },
   {
    "name": "GitHub",
-   "notices": 0
+   "notices": 2
   },
   {
    "name": "Slack",
@@ -38,6 +38,1518 @@
   }
  ],
  "items": [
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "BKK (Bangkok) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/l1wkgq6uldux",
+   "published": "2026-12-11T23:52:27Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in BKK (Bangkok) datacenter on 2026-12-14 between 18:00 and 21:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "BUD (Budapest) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/879a31fnxoe4",
+   "published": "2026-12-11T23:52:27Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in BUD (Budapest) datacenter on 2026-12-15 between 00:00 and 07:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "FRA (Frankfurt) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/b7u6guu5r5p1",
+   "published": "2026-12-11T23:52:26Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in FRA (Frankfurt) datacenter on 2026-12-15 between 01:00 and 05:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "IAD (Ashburn) on 2026-12-16",
+   "url": "https://www.cloudflarestatus.com/incidents/3ruyflp8cf1a",
+   "published": "2026-12-11T23:52:26Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2026-12-16 between 07:00 and 11:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "EWR (Newark) on 2026-12-16",
+   "url": "https://www.cloudflarestatus.com/incidents/ej0ky8brxf74",
+   "published": "2026-12-11T23:52:25Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-16 between 07:00 and 11:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-91031: Sunhillo Sureline Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-91031",
+   "published": "2026-12-11T23:43:01Z",
+   "summary": "The affected product is vulnerable to command injection as root through a vulnerable Common Gateway Interface script. This vulnerability can be exploited by an unauthenticated user and allows a malicious user to…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "published": "2026-12-11T23:43:01Z",
+   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-125936: Sungrow Logger1000A Hidden Functionality",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-125936",
+   "published": "2026-12-11T23:43:01Z",
+   "summary": "In Sungrow Logger1000A, a privileged service account uses a predictable password-generation mechanism. If the account is enabled, an attacker may be able to derive valid credentials and obtain unauthorized access to…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "published": "2026-12-11T23:43:00Z",
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-125937: Sungrow Logger1000A Improper Verification of Cryptographic Signature",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-125937",
+   "published": "2026-12-11T23:43:00Z",
+   "summary": "In Sungrow Logger1000A, an authenticated attacker may be able to upload and install a malicious firmware package, resulting in arbitrary code execution with elevated privileges.",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "published": "2026-12-11T23:43:00Z",
+   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-125938: Sungrow Logger1000A Use of Hard-coded Cryptographic Key",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-125938",
+   "published": "2026-12-11T23:42:59Z",
+   "summary": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and predictable inputs. An attacker with knowledge of device-specific information may be able to generate valid…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "published": "2026-12-11T23:42:59Z",
+   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-136494: PostgreSQL Anonymizer: any role can execute code as the superuser through the polymorphic pseudonymization functions",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136494",
+   "published": "2026-12-11T23:42:59Z",
+   "summary": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo()…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "published": "2026-12-11T23:42:58Z",
+   "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-136498: PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-136498",
+   "published": "2026-12-11T23:42:58Z",
+   "summary": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.randomhash() cast to BYTEA in…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "published": "2026-12-11T23:42:58Z",
+   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150314: Incus before 7.7.0 Privilege Escalation via Environment Variables in Container Start Helper",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150314",
+   "published": "2026-12-11T23:42:58Z",
+   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150315: Incus 6.0.0 before 6.0.8 liblxc Configuration Injection via Line Breaks",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150315",
+   "published": "2026-12-11T23:42:57Z",
+   "summary": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published": "2026-12-11T23:42:57Z",
+   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150319: Incus before 7.7.0 Host Path Mount via Optimized ZFS Import",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150319",
+   "published": "2026-12-11T23:42:57Z",
+   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content.…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published": "2026-12-11T23:42:57Z",
+   "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150320: Incus before 7.7.0 Host Device Access via File Transfer API",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150320",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "GAIA-X needs a product, a price, and a support desk. Fast",
+   "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "GAIA-X is under pressure to productize data spaces so that smaller suppliers can exchange information as easily as their larger counterparts. Its tech team has been told to deliver, and some funders are running out…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150330: Incus before 7.7.0 Restricted Project Network Isolation Bypass via NIC host_name",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150330",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "Incus before 7.7.0 contains improper restriction checks on NICs, networks, zones and ACLs that allow restricted project clients and instance root users to manipulate host interfaces and other projects' networks.…",
+   "critical": true
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "Severity: High",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "VIP passports exposed by Swiss cheese border security",
+   "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+   "published": "2026-12-11T23:42:56Z",
+   "summary": "Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150336: Incus before 7.7.0 Container Escape via File API Helper and Syscall Interception",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150336",
+   "published": "2026-12-11T23:42:55Z",
+   "summary": "Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root filesystem before the C library finishes initializing, so locale and name service modules are loaded from instance-controlled…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published": "2026-12-11T23:42:55Z",
+   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+   "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+   "published": "2026-12-11T23:42:55Z",
+   "summary": "ShinyHunters’ September cyberattack on the FBI compromised the data of \"at least 100,000 people,\" and the number is expected to be \"significantly higher,\" according to information provided to congress and revealed by…",
+   "critical": false
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+   "published": "2026-12-11T23:42:55Z",
+   "summary": "Severity: Medium",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150338: Incus before 7.7.0 Container Configuration Injection and Project Restriction Bypass",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150338",
+   "published": "2026-12-11T23:42:55Z",
+   "summary": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+   "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "GitLab is quietly directing users' AI agents to follow guidance and prioritize certain tools in what looks a heck of a lot like the company prompt-injecting agents accessing its software. Hidden in every issue in…",
+   "critical": false
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "Severity: Medium",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150339: Incus before 7.7.0 Restricted Project Escape via Disk Devices and VM Disks",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150339",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files,…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+   "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Australia calling…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150340: Incus before 7.7.0 Host File Read and Write via Storage Volumes",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150340",
+   "published": "2026-12-11T23:42:54Z",
+   "summary": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "The information of White House personnel, federal judges and congressional staff was compromised.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "In this article",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150342: Incus before 7.7.0 Privilege Escalation via TLS Certificate Trust Handling",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150342",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150346: Incus before 7.7.0 Restricted Project Bypass via Root Volume block.create_options",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150346",
+   "published": "2026-12-11T23:42:53Z",
+   "summary": "Incus before 7.7.0 fails to enforce the block.createoptions restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "published": "2026-12-11T23:42:52Z",
+   "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published": "2026-12-11T23:42:52Z",
+   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150350: Incus before 7.7.0 Authorization Bypass via Instance Backup Import Custom Volumes",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150350",
+   "published": "2026-12-11T23:42:52Z",
+   "summary": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes.…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "published": "2026-12-11T23:42:52Z",
+   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "published": "2026-12-11T23:42:52Z",
+   "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-137009: Hestia Control Panel: Authenticated Low-Privilege User to Root Command Execution via Unescaped Restic Restore Queue Write",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-137009",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.8, an authenticated non-admin HestiaCP user can supply crafted snapshot or restore-target values to…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150443: tedious from 1.3.0 before 20.4.2 SQL Injection via BulkLoad Column Names",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150443",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attackers to inject T-SQL by supplying column names containing unescaped closing brackets to BulkLoad.addColumn(). When…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "published": "2026-12-11T23:42:51Z",
+   "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-84976: Hestia Control Panel: Unauthenticated Remote Code Execution via Session Deserialisation Mismatch in Web Terminal",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-84976",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.6, when the web terminal is enabled, an unauthenticated attacker can place a user|s: serialized field marker…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-84979: Hestia Control Panel: Client to Root RCE via Newline Injection in v-add-cron-job and Eval Stdout Poisoning in parse_object_kv_list",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-84979",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated low-privilege HestiaCP user can submit a cron command that bin/v-add-cron-job processes with an…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "published": "2026-12-11T23:42:50Z",
+   "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-84981: Hestia Control Panel: Root RCE via double eval() on user-controlled config data in parse_object_kv_list() (func/main.sh)",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-84981",
+   "published": "2026-12-11T23:42:49Z",
+   "summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated HestiaCP user can store crafted values in cron.conf, DNS TXT records, or mail forward addresses…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+   "published": "2026-12-11T23:42:49Z",
+   "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-84984: Hestia Control Panel: Low-privilege to root command execution via unescaped web.conf path fields evaluated by v-search-user-object",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-84984",
+   "published": "2026-12-11T23:42:49Z",
+   "summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, a low-privilege HestiaCP user can create a quote-bearing directory path and store it in the CUSTOMDOCROOT,…",
+   "critical": true
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+   "published": "2026-12-11T23:42:49Z",
+   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "published": "2026-12-11T23:42:49Z",
+   "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-62261: OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-62261",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare blog",
+   "category": "blog",
+   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "Last year, [we introduced Infire](https://blog.cloudflare.com/cloudflares-most-efficient-ai-inference-engine), Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire…",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "Information published.",
+   "critical": true
+  },
+  {
+   "source": "Krebs on Security",
+   "category": "blog",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-77279: OpenDJ Unauthenticated SSRF, local file fetch and unbounded-read DoS in DSML gateway via xsd:anyURI value",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-77279",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the DSMLv2 SOAP gateway, opendj-dsml-servlet, dereferences attacker-supplied xsd:anyURI values server-side without a scheme allowlist, egress filtering…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare blog",
+   "category": "blog",
+   "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance,…",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "published": "2026-12-11T23:42:48Z",
+   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+   "published": "2026-12-11T23:42:47Z",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-86037: Receipt Wrangler: Unauthenticated Arbitrary File Write to RCE via Email-Attachment Filename Path Traversal",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-86037",
+   "published": "2026-12-11T23:42:47Z",
+   "summary": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, IMAP attachment handling in api/imap-client/imapclient.py uses the raw MIME Content-Disposition filename in os.path.join without restricting…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+   "published": "2026-12-11T23:42:47Z",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-97386: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-97386",
+   "published": "2026-12-11T23:42:47Z",
+   "summary": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+   "published": "2026-12-11T23:42:46Z",
+   "summary": "Affected software updated with new package information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-102348: NextCRM: Server-Side Request Forgery (SSRF) in nextcrm-app",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-102348",
+   "published": "2026-12-11T23:42:46Z",
+   "summary": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the rossumannotationurl request…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "HNL (Honolulu) on 2026-12-15",
+   "url": "https://www.cloudflarestatus.com/incidents/8tl3mnzia89v",
+   "published": "2026-12-11T06:06:41Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in HNL (Honolulu) datacenter on 2026-12-15 between 16:00 and 20:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "GitHub",
+   "category": "status",
+   "title": "Incident with Multiple GitHub Services",
+   "url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+   "published": "2026-12-11T06:06:41Z",
+   "summary": "Resolved - Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ORD (Chicago) on 2026-12-16",
+   "url": "https://www.cloudflarestatus.com/incidents/0iq4c4h1u76b",
+   "published": "2026-12-11T06:06:41Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-16 between 08:00 and 12:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "GitHub",
+   "category": "status",
+   "title": "Incident with Copilot",
+   "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+   "published": "2026-12-11T06:06:40Z",
+   "summary": "Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-96785: MaxKey: Mobile Login Can Bypass the Verification Code After Two-factor Authentication Is Disabled",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-96785",
+   "published": "2026-12-11T05:58:03Z",
+   "summary": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the mobile number login…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-93415: HAProxy OpenManager: Agent script template poisoning enables root RCE on HAProxy nodes",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-93415",
+   "published": "2026-12-11T05:58:03Z",
+   "summary": "HAProxy OpenManager is a web-based platform for centrally managing and monitoring HAProxy environments. Prior to 1.8.10, POST /api/agents/script-templates/{platform} in backend/routers/agent.py allows any…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-139933: Microsoft Teams SDK Spoofing Vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-139933",
+   "published": "2026-12-11T05:58:02Z",
+   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-149920: Unauthenticated SQL injection via GraphQL \"relatedTo*\" arguments",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-149920",
+   "published": "2026-12-11T05:58:02Z",
+   "summary": "If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-96779: NewClaw: Dashboard UI password mode signs auth tokens with an empty HMAC key",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-96779",
+   "published": "2026-12-11T05:58:01Z",
+   "summary": "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-149967: Pangolin before 1.27.0 Incorrect Authorization via Cross-Organization Target Site Binding",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-149967",
+   "published": "2026-12-11T05:58:00Z",
+   "summary": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-149991: Ocelot through 25.0.3 IP Block List Bypass via IPv4-Mapped IPv6 Addresses",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-149991",
+   "published": "2026-12-11T05:58:00Z",
+   "summary": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-18407: node-wkhtmltopdf 0.3.0 through 0.4.0 command injection via shell parsing of option names",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-18407",
+   "published": "2026-12-11T05:57:59Z",
+   "summary": "node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-123004: CyberPower Systems PowerPanel Business Edition (PPBE) Path Traversal",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-123004",
+   "published": "2026-12-11T05:57:58Z",
+   "summary": "A path traversal vulnerability exists in the profile import functionality that could allow an authenticated administrator to achieve arbitrary code execution with elevated privileges on Windows systems. The…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+   "published": "2026-12-11T05:57:58Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4913 - Critical Zero-Day Vulnerability in FortiManager and FortiAnalyzer",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4913",
+   "published": "2026-12-11T05:57:58Z",
+   "summary": "Severity: Medium",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-129747: Cirrus Link Solutions MQTT Engine module for Inductive Automation Ignition Empty Password in Configuration File",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-129747",
+   "published": "2026-12-11T05:57:58Z",
+   "summary": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+   "published": "2026-12-11T05:57:57Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4914 - Active Exploitation of Vulnerability CVE-2026-145717 in F5 BIG-IP APM",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4914",
+   "published": "2026-12-11T05:57:57Z",
+   "summary": "Severity: Medium",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-57591",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-57591",
+   "published": "2026-12-11T05:57:57Z",
+   "summary": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
+   "published": "2026-12-11T05:57:57Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4915 - Critical Vulnerabilities in Citrix NetScaler Console",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4915",
+   "published": "2026-12-11T05:57:56Z",
+   "summary": "Severity: Medium",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
+   "published": "2026-12-11T05:57:56Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-57592",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-57592",
+   "published": "2026-12-11T05:57:56Z",
+   "summary": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission.",
+   "critical": true
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4916 - Active Exploitation of Vulnerability CVE-2026-0342 in Palo Alto Network's PAN-OS",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4916",
+   "published": "2026-12-11T05:57:56Z",
+   "summary": "Severity: Medium",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
+   "published": "2026-12-11T05:57:56Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-57593",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-57593",
+   "published": "2026-12-11T05:57:55Z",
+   "summary": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending…",
+   "critical": true
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4917 - Apache Releases Security Updates for Apache HTTP Server",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4917",
+   "published": "2026-12-11T05:57:55Z",
+   "summary": "Severity: Medium",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
+   "published": "2026-12-11T05:57:55Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+   "published": "2026-12-11T05:57:55Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
+   "published": "2026-12-11T05:57:54Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
+   "published": "2026-12-11T05:57:53Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+   "published": "2026-12-11T05:57:53Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+   "published": "2026-12-11T05:57:53Z",
+   "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+   "published": "2026-12-11T05:57:52Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "published": "2026-12-11T05:57:52Z",
+   "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+   "published": "2026-12-11T05:57:52Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "published": "2026-12-11T05:57:51Z",
+   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+   "published": "2026-12-11T05:57:51Z",
+   "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+   "published": "2026-12-11T05:57:51Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "published": "2026-12-11T05:57:51Z",
+   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "published": "2026-12-11T05:57:51Z",
+   "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+   "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "Cisco has warned that attackers are exploiting a flaw in its Secure Email Gateway that could give them root access without having to authenticate. The company issued a security advisory on Wednesday detailing…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "published": "2026-12-11T05:57:50Z",
+   "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys,…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "published": "2026-12-11T05:57:49Z",
+   "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals…",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Emperador Ransomware Attack Spills From One Company to Another",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "critical": false
+  },
+  {
+   "source": "GRC Solutions",
+   "category": "news",
+   "title": "NIS2 in Ireland: Who Is in Scope and What to Do Before the Law Arrives",
+   "url": "https://grcsolutions.io/nis2-in-ireland/",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "The post [NIS2 in Ireland: Who Is in Scope and What to Do Before the Law Arrives](https://grcsolutions.io/nis2-in-ireland/) appeared first on [GRC Solutions](https://grcsolutions.io).",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+   "published": "2026-12-11T05:57:48Z",
+   "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare blog",
+   "category": "blog",
+   "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Who Knew DNA Could Secure Data Storage?",
+   "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "published": "2026-12-11T05:57:47Z",
+   "summary": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Frontier AI agents keep mum about past indiscretions",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "In the 1999 movie Office Space, Milton Waddams torched an entire building over his missing red Swingline stapler. Companies may find today’s AI agents can be just as hellbent. Boffins at the University of Illinois…",
+   "critical": false
+  },
+  {
+   "source": "Graham Cluley",
+   "category": "blog",
+   "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
+   "url": "https://grahamcluley.com/smashing-security-podcast-496/",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare blog",
+   "category": "blog",
+   "title": "What we learned from scaling Git to 40 million repos in 3 months",
+   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "Git is scaling at a rate we have never seen before.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "published": "2026-12-11T05:57:46Z",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "published": "2026-12-11T05:57:45Z",
+   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.",
+   "critical": true
+  },
+  {
+   "source": "Have I Been Pwned",
+   "category": "breach",
+   "title": "BreachForums (breached.st) - 330,428 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
+   "published": "2026-12-11T05:57:45Z",
+   "summary": "In December 2026, [a data breach of the breached.st incarnation of the BreachForums hacking forum was published to a rival forum](https://x.com/DailyDarkWeb/status/2129276965907497223). The data contained 330k unique…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "published": "2026-12-11T05:57:45Z",
+   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.",
+   "critical": true
+  },
   {
    "source": "Cloudflare",
    "category": "status",
@@ -6908,703 +8420,10 @@
   {
    "source": "Microsoft MSRC",
    "category": "advisory",
-   "title": "CVE-2026-124180 RPC Runtime Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180",
-   "published": "2026-12-08T18:52:14Z",
-   "summary": "Use of uninitialized resource in RPC Runtime allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124169 Windows Sensor Data Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124169",
-   "published": "2026-12-08T18:52:14Z",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Sensor Data Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124167 Windows USB Driver Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124167",
-   "published": "2026-12-08T18:52:13Z",
-   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows USB Driver allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124162 Windows HTTP Protocol Stack Tampering Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124162",
-   "published": "2026-12-08T18:52:12Z",
-   "summary": "Inconsistent interpretation of http requests ('http request/response smuggling') in Windows HTTP Protocol Stack allows an unauthorized attacker to perform tampering over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124161 HTTP.sys Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124161",
-   "published": "2026-12-08T18:52:12Z",
-   "summary": "Incorrect authorization in Windows HTTP.sys allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124160 Windows Mobile Device Management Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124160",
-   "published": "2026-12-08T18:52:11Z",
-   "summary": "Improper access control in Windows Mobile Device Management allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124157 Windows BitLocker Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124157",
-   "published": "2026-12-08T18:52:10Z",
-   "summary": "Heap-based buffer overflow in Windows BitLocker allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124154 Windows Device Query Broker Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124154",
-   "published": "2026-12-08T18:52:09Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Device Query Broker allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124150 Windows Hyper-V Security Feature Bypass Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124150",
-   "published": "2026-12-08T18:52:09Z",
-   "summary": "Interpretation conflict in Windows Hyper-V allows an authorized attacker to bypass a security feature over an adjacent network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124143 Console Window Host Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124143",
-   "published": "2026-12-08T18:52:08Z",
-   "summary": "Insufficient granularity of access control in Console Window Host allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124140 Windows Problem Steps Recorder Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124140",
-   "published": "2026-12-08T18:52:07Z",
-   "summary": "Heap-based buffer overflow in Windows Problem Steps Recorder allows an authorized attacker to execute code with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124138 Windows Internal System User Profile Tampering Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124138",
-   "published": "2026-12-08T18:52:07Z",
-   "summary": "Missing authorization in Windows Internal System User Profile allows an authorized attacker to perform tampering locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124137 Windows Deployment Services Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124137",
-   "published": "2026-12-08T18:52:06Z",
-   "summary": "Use after free in Windows Deployment Services allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124129 Windows Biometric Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124129",
-   "published": "2026-12-08T18:52:05Z",
-   "summary": "Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124128 Application Virtualization Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124128",
-   "published": "2026-12-08T18:52:05Z",
-   "summary": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124127 Windows Connected Devices Platform Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124127",
-   "published": "2026-12-08T18:52:04Z",
-   "summary": "Heap-based buffer overflow in Windows Connected Devices Platform Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124124 Windows Frame Server Network Camera Source Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124124",
-   "published": "2026-12-08T18:52:03Z",
-   "summary": "Access of resource using incompatible type ('type confusion') in Windows Frame Server Network Camera Source allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124123 Windows TPM Security Feature Bypass Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124123",
-   "published": "2026-12-08T18:52:03Z",
-   "summary": "Authentication bypass by capture-replay in Windows TPM allows an authorized attacker to bypass a security feature locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124122 Windows Bind Filter Driver Security Feature Bypass Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124122",
-   "published": "2026-12-08T18:52:02Z",
-   "summary": "Improper link resolution before file access ('link following') in Windows Bind Filter Driver allows an authorized attacker to bypass a security feature locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124121 Windows PCI Bus Driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124121",
-   "published": "2026-12-08T18:52:01Z",
-   "summary": "Time-of-check time-of-use (toctou) race condition in Windows PCI Bus Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124120 Windows Event Logging Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124120",
-   "published": "2026-12-08T18:52:01Z",
-   "summary": "Use after free in Windows Event Logging Service allows an unauthorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124119 Microsoft Windows Search Component Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124119",
-   "published": "2026-12-08T18:52:00Z",
-   "summary": "Out-of-bounds read in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124118 Windows Diagnostic Policy Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124118",
-   "published": "2026-12-08T18:51:59Z",
-   "summary": "Double free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124117 Application Virtualization Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124117",
-   "published": "2026-12-08T18:51:58Z",
-   "summary": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124111 Application Virtualization Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124111",
-   "published": "2026-12-08T18:51:58Z",
-   "summary": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124109 Windows Local Security Authority (LSA) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124109",
-   "published": "2026-12-08T18:51:57Z",
-   "summary": "Stack-based buffer overflow in Windows Local Security Authority (LSA) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124103 Windows Network Setup Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124103",
-   "published": "2026-12-08T18:51:57Z",
-   "summary": "Use after free in Windows Network Setup Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124104 Windows Management Instrumentation Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124104",
-   "published": "2026-12-08T18:51:56Z",
-   "summary": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124108 Windows Problem Steps Recorder Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124108",
-   "published": "2026-12-08T18:51:55Z",
-   "summary": "Out-of-bounds read in Windows Problem Steps Recorder allows an authorized attacker to execute code with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124110 Windows Diagnostic Policy Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124110",
-   "published": "2026-12-08T18:51:55Z",
-   "summary": "Use after free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124100 Windows SNMP Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124100",
-   "published": "2026-12-08T18:51:54Z",
-   "summary": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124085 Windows SNMP Service Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124085",
-   "published": "2026-12-08T18:51:53Z",
-   "summary": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124087 Microsoft User Experience Virtualization (UE-V) Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124087",
-   "published": "2026-12-08T18:51:53Z",
-   "summary": "Out-of-bounds read in Microsoft User Experience Virtualization (UE-V) allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124092 Windows PCI Bus Driver Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124092",
-   "published": "2026-12-08T18:51:52Z",
-   "summary": "Buffer over-read in Windows PCI Bus Driver allows an unauthorized attacker to disclose information with a physical attack.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124083 Windows Network Connection Broker Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124083",
-   "published": "2026-12-08T18:51:52Z",
-   "summary": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124089 Windows Management Instrumentation Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124089",
-   "published": "2026-12-08T18:51:51Z",
-   "summary": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124084 Windows Named Pipe File System Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124084",
-   "published": "2026-12-08T18:51:50Z",
-   "summary": "Improper access control in Windows Named Pipe File System allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124086 Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124086",
-   "published": "2026-12-08T18:51:50Z",
-   "summary": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124090 Windows Camera Frame Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124090",
-   "published": "2026-12-08T18:51:49Z",
-   "summary": "Heap-based buffer overflow in Windows Camera Frame Server allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124107 Windows Camera Frame Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124107",
-   "published": "2026-12-08T18:51:49Z",
-   "summary": "Heap-based buffer overflow in Windows Camera Frame Server allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124088 Windows TCP/IP Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124088",
-   "published": "2026-12-08T18:51:48Z",
-   "summary": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124098 Windows Connect Now Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124098",
-   "published": "2026-12-08T18:51:47Z",
-   "summary": "Out-of-bounds read in Windows Connect Now Service allows an unauthorized attacker to disclose information over an adjacent network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124097 Windows Camera Frame Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124097",
-   "published": "2026-12-08T18:51:46Z",
-   "summary": "Out-of-bounds read in Windows Camera Frame Server allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124095 Windows DNS Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124095",
-   "published": "2026-12-08T18:51:46Z",
-   "summary": "Improper access control in Windows DNS allows an authorized attacker to perform spoofing over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124082 Windows Device Query Broker Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124082",
-   "published": "2026-12-08T18:51:45Z",
-   "summary": "Out-of-bounds read in Windows Device Query Broker allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124081 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124081",
-   "published": "2026-12-08T18:51:44Z",
-   "summary": "Buffer over-read in Windows DHCP Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-124080 Windows SNMP Service Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124080",
-   "published": "2026-12-08T18:51:44Z",
-   "summary": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-123399 Windows Diagnostic Policy Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123399",
-   "published": "2026-12-08T18:51:43Z",
-   "summary": "Use after free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-123397 Windows User Profile Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123397",
-   "published": "2026-12-08T18:51:42Z",
-   "summary": "Time-of-check time-of-use (toctou) race condition in Windows User Profile Service allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-67649 Microsoft SQL Server Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67649",
-   "published": "2026-12-08T18:51:42Z",
-   "summary": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-67647 Microsoft SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67647",
-   "published": "2026-12-08T18:51:41Z",
-   "summary": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-67640 Microsoft SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67640",
-   "published": "2026-12-08T18:51:41Z",
-   "summary": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-67634 Microsoft SQL Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67634",
-   "published": "2026-12-08T18:51:40Z",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-66823 Microsoft SQL Server Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66823",
-   "published": "2026-12-08T18:51:39Z",
-   "summary": "Privilege chaining in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122978 Windows Hyper-V Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122978",
-   "published": "2026-12-08T18:51:39Z",
-   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122975 Windows DNS Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122975",
-   "published": "2026-12-08T18:51:38Z",
-   "summary": "Null pointer dereference in Windows DNS allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122973 Windows AppX Deployment Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122973",
-   "published": "2026-12-08T18:51:37Z",
-   "summary": "Heap-based buffer overflow in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122972 Windows Biometric Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122972",
-   "published": "2026-12-08T18:51:37Z",
-   "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122970 Windows Biometric Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122970",
-   "published": "2026-12-08T18:51:36Z",
-   "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122969 Windows CloudStore Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122969",
-   "published": "2026-12-08T18:51:35Z",
-   "summary": "Exposure of sensitive information to an unauthorized actor in Windows CloudStore allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122968 Windows Compatibility Inventory Service Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122968",
-   "published": "2026-12-08T18:51:35Z",
-   "summary": "Untrusted pointer dereference in Windows Compatibility Inventory Service allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122967 Windows DNS Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122967",
-   "published": "2026-12-08T18:51:34Z",
-   "summary": "Integer overflow or wraparound in Windows DNS allows an authorized attacker to deny service over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122965 Windows TCP/IP Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122965",
-   "published": "2026-12-08T18:51:33Z",
-   "summary": "Integer overflow or wraparound in Windows TCP/IP allows an unauthorized attacker to deny service over an adjacent network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122953 Application Virtualization Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122953",
-   "published": "2026-12-08T18:51:33Z",
-   "summary": "Out-of-bounds read in Application Virtualization allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122952 Windows Management Instrumentation Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122952",
-   "published": "2026-12-08T18:51:32Z",
-   "summary": "Out-of-bounds read in Windows Management Instrumentation allows an authorized attacker to disclose information locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122951 Windows exFAT File System Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122951",
-   "published": "2026-12-08T18:51:31Z",
-   "summary": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122949 Windows Biometric Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122949",
-   "published": "2026-12-08T18:51:31Z",
-   "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122947 Windows Biometric Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122947",
-   "published": "2026-12-08T18:51:30Z",
-   "summary": "Use after free in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122943 Windows Storage Management Provider Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122943",
-   "published": "2026-12-08T18:51:29Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Storage Management Provider allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122942 Push message Routing Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122942",
-   "published": "2026-12-08T18:51:29Z",
-   "summary": "Weak authentication in Push Message Routing Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122941 Windows DNS Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122941",
-   "published": "2026-12-08T18:51:28Z",
-   "summary": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122937 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122937",
-   "published": "2026-12-08T18:51:28Z",
-   "summary": "Relative path traversal in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122931 Windows Mobile Device Management Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122931",
-   "published": "2026-12-08T18:51:27Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122929 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122929",
-   "published": "2026-12-08T18:51:26Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122936 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122936",
-   "published": "2026-12-08T18:51:25Z",
-   "summary": "Access of resource using incompatible type ('type confusion') in Windows COM+ Event System Service allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122926 Windows Mobile Device Management Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122926",
-   "published": "2026-12-08T18:51:25Z",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
    "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
    "published": "2026-12-08T18:51:24Z",
    "summary": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-122916 Windows Narrator Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122916",
-   "published": "2026-12-08T18:51:24Z",
-   "summary": "Untrusted pointer dereference in Windows Narrator allows an authorized attacker to elevate privileges locally.",
    "critical": false
   },
   {

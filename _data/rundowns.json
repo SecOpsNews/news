@@ -1,5 +1,206 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-12-am",
+  "generated": "2026-12-12T00:32:26Z",
+  "title": "SecOps rundown, Sat 12 Dec morning: 46 critical, 655 advisories",
+  "counts": {
+   "last_24h": 168,
+   "critical": 46,
+   "advisories": 655,
+   "status": 17
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 13
+   },
+   {
+    "name": "GitHub",
+    "notices": 2
+   },
+   {
+    "name": "Slack",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 46,
+   "items": [
+    {
+     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+     "source": "BleepingComputer",
+     "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
+    },
+    {
+     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+     "source": "BleepingComputer",
+     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…"
+    },
+    {
+     "title": "Unpatched critical orjson Python library flaws allow code execution",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+     "source": "BleepingComputer",
+     "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…"
+    },
+    {
+     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+     "source": "The Hacker News",
+     "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 655,
+   "items": [
+    {
+     "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 108,
+   "items": [
+    {
+     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Microsoft confirms Windows Hello issues after December updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+     "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "FL Studio tells users 'please update' to fix code execution flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Czech government shuts down IT systems to contain cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "GAIA-X needs a product, a price, and a support desk. Fast",
+     "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+     "source": "The Register"
+    },
+    {
+     "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+     "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "VIP passports exposed by Swiss cheese border security",
+     "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+     "source": "The Register"
+    },
+    {
+     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 13,
+   "items": [
+    {
+     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+     "source": "Krebs on Security"
+    },
+    {
+     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+     "url": "https://blog.cloudflare.com/pq-your-domain/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Incident with Multiple GitHub Services",
+     "url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+     "source": "GitHub"
+    },
+    {
+     "title": "Incident with Copilot",
+     "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+     "source": "GitHub"
+    },
+    {
+     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
+     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+     "source": "Slack"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-11-am",
   "generated": "2026-12-11T00:14:15Z",
   "title": "SecOps rundown, Fri 11 Dec morning: 19 critical, 697 advisories",
@@ -2243,188 +2444,6 @@
   "outages": {
    "total": 0,
    "items": []
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-27-pm",
-  "generated": "2026-11-27T17:28:54Z",
-  "title": "SecOps rundown, Fri 27 Nov afternoon: 18 critical, 4 advisories",
-  "counts": {
-   "last_24h": 79,
-   "critical": 18,
-   "advisories": 4,
-   "status": 21
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 18
-   },
-   {
-    "name": "GitHub",
-    "notices": 3
-   }
-  ],
-  "critical": {
-   "total": 18,
-   "items": [
-    {
-     "title": "Drupal warns of new site takeover flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]"
-    },
-    {
-     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-     "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-     "source": "The Hacker News",
-     "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution."
-    },
-    {
-     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-     "source": "The Hacker News",
-     "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday."
-    },
-    {
-     "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-     "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-     "source": "The Register",
-     "summary": "India’s free e-government platform has a critical SQL injection flaw that thousands of organizations must patch to protect up to two billion citizens. The platform is called the Digital Infrastructure for Governance…"
-    },
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign."
-    },
-    {
-     "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-     "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 4,
-   "items": [
-    {
-     "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CC-4905 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4905",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4904",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 66,
-   "items": [
-    {
-     "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-     "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "SAP confirms security incident after suspicious GitHub activity",
-     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft removes WSUS server role in Windows Server 2028",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "British social security system techies yank services offline following 'cyber incident'",
-     "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
-     "source": "The Register"
-    },
-    {
-     "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Hex Package Manager Warns of Potential Data Breach",
-     "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "100,000 Potentially Impacted by Colorado Data Breach",
-     "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-     "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-     "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 3,
-   "items": [
-    {
-     "title": "New York bans AI chatbot toys – but not in time for Christmas",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Smashing Security podcast #494: The Russian accused of spying on Palantir from Starbucks",
-     "url": "https://grahamcluley.com/smashing-security-podcast-494/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Introducing Search for Agents",
-     "url": "https://blog.cloudflare.com/search-for-agents/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 3,
-   "items": [
-    {
-     "title": "LFS degradation for some customers",
-     "url": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
-     "source": "GitHub"
-    },
-    {
-     "title": "MAI Code 2 Degredation",
-     "url": "https://www.githubstatus.com/incidents/189rrqcfhc75",
-     "source": "GitHub"
-    },
-    {
-     "title": "Investigating degraded experiences across GitHub products",
-     "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-     "source": "GitHub"
-    }
-   ]
   }
  }
 ]
