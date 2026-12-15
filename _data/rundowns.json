@@ -1,5 +1,192 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-15-am",
+  "generated": "2026-12-15T03:40:54Z",
+  "title": "SecOps rundown, Tue 15 Dec morning: 18 critical, 30 advisories",
+  "counts": {
+   "last_24h": 51,
+   "critical": 18,
+   "advisories": 30,
+   "status": 20
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 19
+   },
+   {
+    "name": "Azure",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 18,
+   "items": [
+    {
+     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+     "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+     "source": "The Hacker News",
+     "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…"
+    },
+    {
+     "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+     "source": "The Hacker News",
+     "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…"
+    },
+    {
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+     "source": "The Hacker News",
+     "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information…"
+    },
+    {
+     "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+     "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+     "source": "SecurityWeek",
+     "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution."
+    },
+    {
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "source": "Microsoft Security",
+     "summary": "In this article"
+    },
+    {
+     "title": "CC-4913 - Critical Zero-Day Vulnerability in FortiManager and FortiAnalyzer",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4913",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 30,
+   "items": [
+    {
+     "title": "Fnatic - 269,727 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Fnatic",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CC-4913 - Critical Zero-Day Vulnerability in FortiManager and FortiAnalyzer",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4913",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 57,
+   "items": [
+    {
+     "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+     "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+     "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+     "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Five European Airlines Disclose Customer Data Breaches",
+     "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+     "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+     "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+     "source": "SecurityWeek"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 6,
+   "items": [
+    {
+     "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Detecting SilabRAT / SnappyClient C2 Traffic",
+     "url": "https://www.netresec.com/?page=Blog&month=2026-12&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+     "source": "NETRESEC"
+    },
+    {
+     "title": "Programmable Flow Protection is now generally available",
+     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "url": "https://azure.status.microsoft/en-us/status/",
+     "source": "Azure"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-13-pm",
   "generated": "2026-12-13T22:52:33Z",
   "title": "SecOps rundown, Sun 13 Dec afternoon: 45 critical, 213 advisories",
@@ -2436,136 +2623,6 @@
      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
      "source": "Cloudflare blog"
     },
-    {
-     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-     "url": "https://www.troyhunt.com/weekly-update-532/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Incident with Actions",
-     "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-11-30-pm",
-  "generated": "2026-11-30T20:16:29Z",
-  "title": "SecOps rundown, Mon 30 Nov afternoon: 3 critical, 2 advisories",
-  "counts": {
-   "last_24h": 35,
-   "critical": 3,
-   "advisories": 2,
-   "status": 1
-  },
-  "providers": [
-   {
-    "name": "GitHub",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 3,
-   "items": [
-    {
-     "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-     "source": "The Hacker News",
-     "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted…"
-    },
-    {
-     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-     "source": "The Hacker News",
-     "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem…"
-    },
-    {
-     "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-     "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-     "source": "SecurityWeek",
-     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Decathlon - 137,535 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/Decathlon",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "Defending against ARTEX with Microsoft Perception",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-     "source": "Microsoft Security"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 13,
-   "items": [
-    {
-     "title": "Shadow AI: Why You Cannot Govern What You Cannot See",
-     "url": "https://grcsolutions.io/shadow-ai-why-you-cannot-govern-what-you-cannot-see/",
-     "source": "IT Governance"
-    },
-    {
-     "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-     "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Boston Scientific Data Breach Exposes 177,000 People",
-     "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "easyDNS data breach exposes customer personal info, AWS keys",
-     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "RuneScape dev discloses breach, warns players to change passwords",
-     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Com group leader gets 14.5 years for blackmailing young girls",
-     "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-     "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 1,
-   "items": [
     {
      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
      "url": "https://www.troyhunt.com/weekly-update-532/",
