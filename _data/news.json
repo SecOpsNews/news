@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T02:57:28Z",
+ "generated": "2026-12-16T17:58:40Z",
  "stars": 76,
  "counts": {
-  "last_24h": 85,
-  "critical": 13,
-  "advisories": 5,
-  "status": 22
+  "last_24h": 145,
+  "critical": 14,
+  "advisories": 93,
+  "status": 24
  },
  "providers": [
   {
    "name": "Cloudflare",
-   "notices": 21
+   "notices": 23
   },
   {
    "name": "Google Cloud",
@@ -38,6 +38,1311 @@
   }
  ],
  "items": [
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "FOR (Fortaleza) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/27fimg5gsehl",
+   "published": "2026-12-16T07:08:09Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "BEL (Belém) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/ipcubswcvlwd",
+   "published": "2026-12-16T07:08:08Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "CNF (Belo Horizonte) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/7dhrv6mgxn15",
+   "published": "2026-12-16T07:08:07Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "NQZ (Astana) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/bimtvl4tqnmy",
+   "published": "2026-12-16T07:08:07Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "ADB (Izmir) on 2026-12-14",
+   "url": "https://www.cloudflarestatus.com/incidents/2xmjq7ky9zbz",
+   "published": "2026-12-16T07:08:06Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "AI Gateway Meta models returning 503 errors",
+   "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+   "published": "2026-12-16T07:08:06Z",
+   "summary": "Resolved - This incident has been resolved.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "LHR (London) on 2026-12-16",
+   "url": "https://www.cloudflarestatus.com/incidents/mktyk7nq8fk2",
+   "published": "2026-12-16T07:08:05Z",
+   "summary": "Completed - The scheduled maintenance has been completed.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "DME (Moscow) on 2026-12-16",
+   "url": "https://www.cloudflarestatus.com/incidents/wrbc2p0sf9a0",
+   "published": "2026-12-16T07:08:05Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in DME (Moscow) datacenter between 2026-12-16 23:00 and 2026-12-17 06:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148088: Improper output encoding in WebUI in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148088",
+   "published": "2026-12-16T07:03:10Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148052: Use after free in MediaStream in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
+   "published": "2026-12-16T07:03:10Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148026: Incorrect authorization in Cache in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
+   "published": "2026-12-16T07:03:09Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148024: Security issue in CacheStorage in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
+   "published": "2026-12-16T07:03:09Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147984: Out of bounds read in CSS in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
+   "published": "2026-12-16T07:03:08Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147966: Use after free in DOM in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966",
+   "published": "2026-12-16T07:03:07Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147931: Buffer overflow in Fonts in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931",
+   "published": "2026-12-16T07:03:07Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147930: Missing authorization in ReaderMode in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147930",
+   "published": "2026-12-16T07:03:06Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147903: Use of released resource in Skia in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147903",
+   "published": "2026-12-16T07:03:06Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147890: Use after free in USB in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147890",
+   "published": "2026-12-16T07:03:05Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148062: Missing authorization in Extensions in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
+   "published": "2026-12-16T07:03:04Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-41086 Windows Admin Center in Azure Portal Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41086",
+   "published": "2026-12-16T07:03:04Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-50424 Windows Domain Controller Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50424",
+   "published": "2026-12-16T07:03:03Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-63532 Microsoft Office Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-63532",
+   "published": "2026-12-16T07:03:03Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
+   "published": "2026-12-16T07:03:02Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-72953 Windows USB Driver Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72953",
+   "published": "2026-12-16T07:03:01Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-78517 Microsoft Office Word Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78517",
+   "published": "2026-12-16T07:03:01Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+   "published": "2026-12-16T07:03:00Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-97798 Windows Error Reporting Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97798",
+   "published": "2026-12-16T07:03:00Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-103577 Microsoft QUIC Security Feature Bypass Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-103577",
+   "published": "2026-12-16T07:02:59Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-100220 Windows Media Video Decoder Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-100220",
+   "published": "2026-12-16T07:02:58Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+   "published": "2026-12-16T07:02:58Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-96234 .NET Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96234",
+   "published": "2026-12-16T07:02:57Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-96225 .NET Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96225",
+   "published": "2026-12-16T07:02:57Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+   "published": "2026-12-16T07:02:56Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-69798 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69798",
+   "published": "2026-12-16T07:02:55Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
+   "published": "2026-12-16T07:02:55Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-83870 Windows Aggregated Data Platform Service Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83870",
+   "published": "2026-12-16T07:02:54Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-83794 Windows Portable Device MTP Driver Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83794",
+   "published": "2026-12-16T07:02:54Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-70199 Windows Kernel Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70199",
+   "published": "2026-12-16T07:02:53Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-85918 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85918",
+   "published": "2026-12-16T07:02:52Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-83760 Microsoft Bluetooth Driver Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83760",
+   "published": "2026-12-16T07:02:52Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-108447 Microsoft Office Word Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108447",
+   "published": "2026-12-16T07:02:51Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-121680 Windows NTLM Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680",
+   "published": "2026-12-16T07:02:51Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-121674 PowerShell Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121674",
+   "published": "2026-12-16T07:02:50Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-121669 PowerShell Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121669",
+   "published": "2026-12-16T07:02:49Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-123391 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123391",
+   "published": "2026-12-16T07:02:49Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-119975 Visual Studio Code Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119975",
+   "published": "2026-12-16T07:02:48Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-122658 HTTP.sys Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122658",
+   "published": "2026-12-16T07:02:47Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-130288 Microsoft Office Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130288",
+   "published": "2026-12-16T07:02:47Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-130184 Microsoft Office SharePoint Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130184",
+   "published": "2026-12-16T07:02:46Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-126507 Windows Hyper-V Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126507",
+   "published": "2026-12-16T07:02:45Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148125: Race condition in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148125",
+   "published": "2026-12-16T07:02:45Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148124: Use after free in WebRTC in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148124",
+   "published": "2026-12-16T07:02:44Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148123: Improper certificate validation in HTTP2 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148123",
+   "published": "2026-12-16T07:02:44Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148121: Use after free in Permissions in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148121",
+   "published": "2026-12-16T07:02:43Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148119: Missing authorization in Chromecast in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148119",
+   "published": "2026-12-16T07:02:42Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148118: UI misrepresentation in Browser in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148118",
+   "published": "2026-12-16T07:02:42Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148117: Use after free in Ruby in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148117",
+   "published": "2026-12-16T07:02:41Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148116: Uninitialized resource in ANGLE in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148116",
+   "published": "2026-12-16T07:02:41Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148115: Buffer overflow in Turbolev in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148115",
+   "published": "2026-12-16T07:02:40Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148114: Use after free in Contextual Tasks in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148114",
+   "published": "2026-12-16T07:02:39Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148112: Uninitialized resource in ANGLE in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148112",
+   "published": "2026-12-16T07:02:39Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148111: UI misrepresentation in Payments in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148111",
+   "published": "2026-12-16T07:02:38Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148110: Improper input validation in ContentSecurityPolicy in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148110",
+   "published": "2026-12-16T07:02:38Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148109: Inappropriate implementation in Navigation in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148109",
+   "published": "2026-12-16T07:02:37Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148108: Uninitialized resource in GPU in Google Chrome on on Windows",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148108",
+   "published": "2026-12-16T07:02:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-148107: Use after free in DOM in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148107",
+   "published": "2026-12-16T07:02:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
+   "published": "2026-12-16T07:01:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127470",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127470",
+   "published": "2026-12-16T07:01:36Z",
+   "summary": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "[NotCVE-2026-0021] Freshermeat Release Tracking Worker SSRF Allows Authenticated Users to Reach Internal Hosts and Capture GitHub Credentials",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/20",
+   "published": "2026-12-16T07:01:36Z",
+   "summary": "Posted by advisories on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
+   "published": "2026-12-16T07:01:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127505",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127505",
+   "published": "2026-12-16T07:01:35Z",
+   "summary": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/21",
+   "published": "2026-12-16T07:01:35Z",
+   "summary": "Posted by KC Chambers via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
+   "published": "2026-12-16T07:01:35Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Backdoor.Win32.Agent.amt / Port Bounce Scan",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/22",
+   "published": "2026-12-16T07:01:35Z",
+   "summary": "Posted by malvuln on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127506",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127506",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Backdoor.Win32.BotNet.dv (ZeuS) / Cleartext Communications",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/23",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "Posted by malvuln on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "AJ Bell admits intruder accessed customer account information",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "The UK's cybersecurity advent calendar has served up another investment platform breach, with AJ Bell admitting an intruder gained access to customer account information. In an email sent to customers, seen by The…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127507",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127507",
+   "published": "2026-12-16T07:01:34Z",
+   "summary": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-1 iOS 27.3 and iPadOS 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/24",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127566",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127566",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security). Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and 26.01.0.0.0.…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "Sainsbury's has warned customers that intruders may have accessed personal information through its Christmas Food to Order website, days after rival Tesco disclosed a breach affecting its rapid delivery service.…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Krebs on Security",
+   "category": "blog",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published": "2026-12-16T07:01:33Z",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127581",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127581",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Apple delays Watch features that overheard more than wearers bargained for",
+   "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Apple has delayed the public release of two Apple Watch features that listen to conversations and generate transcripts or summaries following privacy complaints and scrutiny from US state authorities. Siri Recap and…",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/26",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141875: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+   "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the…",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-5 macOS Sequoia 15.8.4",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/27",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127583",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127583",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141830: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
+   "published": "2026-12-16T07:01:32Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+   "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+   "published": "2026-12-16T07:01:31Z",
+   "summary": "If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer…",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-4 macOS Tahoe 26.7.4",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/28",
+   "published": "2026-12-16T07:01:31Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
+   "published": "2026-12-16T07:01:31Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-140311: CISA Malcolm Cross-site Scripting",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-140311",
+   "published": "2026-12-16T07:01:31Z",
+   "summary": "An authenticated user with upload access submits an HTML file containing an inline script through FilePond’s process step and receives a transfer ID in the response. They then direct a target, such as another…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET…",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-6 tvOS 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/29",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141765: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-152952: mcp-atlassian before 0.24.1 SSRF via Confluence download_attachment attachment_id",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-152952",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachmentid to confluencedownloadattachment. Attackers…",
+   "critical": true
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141752: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
+   "published": "2026-12-16T07:01:30Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-7 watchOS 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/30",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-152979: mcp-atlassian 0.22.0 before 0.23.1 Authentication Bypass via SSE Transport",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-152979",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141724: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-8 visionOS 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/31",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "published": "2026-12-16T07:01:29Z",
+   "summary": "Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-135648: User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-135648",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-9 Safari 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/32",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141717: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.",
+   "critical": false
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen…",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141683: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "APPLE-SA-12-14-2026-10 Xcode 27.3",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/33",
+   "published": "2026-12-16T07:01:28Z",
+   "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-145201: VikAppointments Services Booking Calendar <= 1.2.24 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'media.dropupload' and 'configuration.mailpreview' AJAX Tasks",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-145201",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.24 via the getTemplate function. This is due to missing capability…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Some RIPE Atlas location reports have been off the map for years",
+   "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an…",
+   "critical": false
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-141685: Use after free",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC\tCursor Library",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/34",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "Posted by Ron E on Dec 15",
+   "critical": false
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "published": "2026-12-16T07:01:27Z",
+   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
+   "critical": false
+  },
+  {
+   "source": "GRC Solutions",
+   "category": "news",
+   "title": "The Cyber Security and Resilience Bill: What to Prepare",
+   "url": "https://grcsolutions.io/the-cyber-security-and-resilience-bill/",
+   "published": "2026-12-16T07:01:26Z",
+   "summary": "The post [The Cyber Security and Resilience Bill: What to Prepare](https://grcsolutions.io/the-cyber-security-and-resilience-bill/) appeared first on [GRC Solutions](https://grcsolutions.io).",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "published": "2026-12-16T07:01:26Z",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
+   "published": "2026-12-16T07:01:26Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Troy Hunt",
+   "category": "blog",
+   "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+   "url": "https://www.troyhunt.com/weekly-update-534/",
+   "published": "2026-12-16T07:01:26Z",
+   "summary": "[Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches SecureYourSite](https://report-uri.com/?src=troyhunt.com)",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "published": "2026-12-16T07:01:26Z",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "critical": false
+  },
+  {
+   "source": "Troy Hunt",
+   "category": "blog",
+   "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "published": "2026-12-16T07:01:25Z",
+   "summary": "[Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches SecureYourSite](https://report-uri.com/?src=troyhunt.com)",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "published": "2026-12-16T07:01:25Z",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "critical": false
+  },
   {
    "source": "Cloudflare",
    "category": "status",
@@ -1452,246 +2757,12 @@
    "critical": true
   },
   {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "ATL (Atlanta) on 2026-12-14",
-   "url": "https://www.cloudflarestatus.com/incidents/n77ke3saybis",
-   "published": "2026-12-12T15:01:58Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-14 between 07:00 and 11:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "ORD (Chicago) on 2026-12-14",
-   "url": "https://www.cloudflarestatus.com/incidents/d43ptcts3jsh",
-   "published": "2026-12-12T15:01:57Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-14 between 08:00 and 12:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "IAD (Ashburn) on 2026-12-15",
-   "url": "https://www.cloudflarestatus.com/incidents/b96wa9kb4raf",
-   "published": "2026-12-12T15:01:57Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2026-12-15 between 07:00 and 11:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "EWR (Newark) on 2026-12-15",
-   "url": "https://www.cloudflarestatus.com/incidents/s3id1yck0kps",
-   "published": "2026-12-12T15:01:56Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-15 between 07:00 and 14:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "ATL (Atlanta) on 2026-12-15",
-   "url": "https://www.cloudflarestatus.com/incidents/8zdlc71qitxl",
-   "published": "2026-12-12T15:01:55Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-15 between 07:00 and 11:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "ORD (Chicago) on 2026-12-15",
-   "url": "https://www.cloudflarestatus.com/incidents/bbelc1n1mcmx",
-   "published": "2026-12-12T15:01:55Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-15 between 08:00 and 12:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-143989: WordPress OpenID Connect Generic Client plugin < 3.11.7 - Privilege Escalation vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143989",
-   "published": "2026-12-12T14:54:16Z",
-   "summary": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-56105: Iocharger firmware before 20261027 OS Command Injection via OCPP DataTransfer",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-56105",
-   "published": "2026-12-12T14:54:15Z",
-   "summary": "Iocharger firmware before 20261027 contains an OS command injection vulnerability that allows a malicious OCPP backend to execute root commands via vendor-specific DataTransfer requests. Attackers who redirect the…",
-   "critical": true
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-   "published": "2026-12-12T14:54:15Z",
-   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-121840: Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-121840",
-   "published": "2026-12-12T14:54:15Z",
-   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-121844: Quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-121844",
-   "published": "2026-12-12T14:54:14Z",
-   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150331: Incus before 7.7.0 Information Disclosure via GET /1.0 and Exports",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150331",
-   "published": "2026-12-12T14:54:14Z",
-   "summary": "Incus before 7.7.0 contains an information disclosure vulnerability that allows lower-privileged clients to read credentials and other projects' details through API responses, exported files and host artifacts.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150514: Wollomatic socket-proxy 1.8.0 before 1.13.0 Bind Mount Restriction Bypass via -allowbindmountfrom",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150514",
-   "published": "2026-12-12T14:54:13Z",
-   "summary": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2025-8387: Zombify <= 1.7.5 - Unauthenticated Arbitrary File Upload",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2025-8387",
-   "published": "2026-12-12T14:54:12Z",
-   "summary": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zfcreateFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150421: WAVLINK WL-WN570HA1-B/WL-WN570HA2 Login protocol.csp missing authentication",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150421",
-   "published": "2026-12-12T14:54:12Z",
-   "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 MV260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150684: Incus before 7.7.0 Privilege Escalation via core.trust_ca_certificates CA Mode",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150684",
-   "published": "2026-12-12T14:54:11Z",
-   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trustcacertificates is enabled. Attackers can delete or re-key their…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150683: Incus before 7.7.0 Authentication Bypass via Cluster Forwarded Requestor Headers",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150683",
-   "published": "2026-12-12T14:54:11Z",
-   "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded- headers on forwarded cluster requests.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150682: Incus 7.3.0 before 7.7.0 Authorization Bypass via Certificate Renewal Race",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150682",
-   "published": "2026-12-12T14:54:10Z",
-   "summary": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft Security",
-   "category": "advisory",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "published": "2026-12-12T14:54:10Z",
-   "summary": "In this article",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "published": "2026-12-12T14:54:10Z",
-   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C source code sent by its operators in memory on an infected machine,…",
-   "critical": false
-  },
-  {
    "source": "Cloudflare Radar",
    "category": "cve",
    "title": "CVE-2026-150681: Incus before 7.7.0 Project Restriction Bypass via Profile Rename Race",
    "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150681",
    "published": "2026-12-12T14:54:10Z",
    "summary": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race.…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "published": "2026-12-12T14:54:09Z",
-   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft Security",
-   "category": "advisory",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-   "published": "2026-12-12T14:54:09Z",
-   "summary": "In this article",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150675: Better Auth Electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 2FA Bypass",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150675",
-   "published": "2026-12-12T14:54:09Z",
-   "summary": "@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "published": "2026-12-12T14:54:09Z",
-   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "published": "2026-12-12T14:54:08Z",
-   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150649: Letta through 0.16.8 Default PostgreSQL Superuser Credentials Exposed via compose.yaml",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150649",
-   "published": "2026-12-12T14:54:08Z",
-   "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the lettadb PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can…",
    "critical": true
   }
  ]

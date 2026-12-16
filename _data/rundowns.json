@@ -1,5 +1,192 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-16-pm",
+  "generated": "2026-12-16T17:58:40Z",
+  "title": "SecOps rundown, Wed 16 Dec afternoon: 14 critical, 93 advisories",
+  "counts": {
+   "last_24h": 145,
+   "critical": 14,
+   "advisories": 93,
+   "status": 24
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 23
+   },
+   {
+    "name": "Azure",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 14,
+   "items": [
+    {
+     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "source": "The Hacker News",
+     "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber."
+    },
+    {
+     "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+     "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+     "source": "The Register",
+     "summary": "An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing…"
+    },
+    {
+     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+     "source": "BleepingComputer",
+     "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure…"
+    },
+    {
+     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+     "source": "BleepingComputer",
+     "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
+    },
+    {
+     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+     "source": "The Hacker News",
+     "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much."
+    },
+    {
+     "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+     "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+     "source": "SecurityWeek",
+     "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 93,
+   "items": [
+    {
+     "title": "Chromium CVE-2026-148088: Improper output encoding in WebUI in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148088",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-148052: Use after free in MediaStream in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-148026: Incorrect authorization in Cache in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-148024: Security issue in CacheStorage in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-147984: Out of bounds read in CSS in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-147966: Use after free in DOM in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 75,
+   "items": [
+    {
+     "title": "AJ Bell admits intruder accessed customer account information",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+     "source": "The Register"
+    },
+    {
+     "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+     "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+     "source": "The Register"
+    },
+    {
+     "title": "Apple delays Watch features that overheard more than wearers bargained for",
+     "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+     "source": "The Register"
+    },
+    {
+     "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+     "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+     "source": "The Register"
+    },
+    {
+     "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+     "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+     "source": "The Register"
+    },
+    {
+     "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+     "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+     "source": "The Register"
+    },
+    {
+     "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+     "source": "The Register"
+    },
+    {
+     "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+     "source": "SecurityWeek"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 7,
+   "items": [
+    {
+     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+     "source": "Krebs on Security"
+    },
+    {
+     "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+     "url": "https://www.troyhunt.com/weekly-update-534/",
+     "source": "Troy Hunt"
+    },
+    {
+     "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+     "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+     "source": "Troy Hunt"
+    },
+    {
+     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "url": "https://azure.status.microsoft/en-us/status/",
+     "source": "Azure"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-16-am",
   "generated": "2026-12-16T02:57:28Z",
   "title": "SecOps rundown, Wed 16 Dec morning: 13 critical, 5 advisories",
@@ -2425,207 +2612,6 @@
      "title": "Lawmakers Probe Data Security at ID Verification Firms",
      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
      "source": "Krebs on Security"
-    }
-   ]
-  },
-  "outages": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Elevated latency and timeouts on Events API",
-     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
-     "source": "1Password"
-    },
-    {
-     "title": "Temporary degradation of Copilot Connectors (Preview)",
-     "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
-     "source": "GitHub"
-    },
-    {
-     "title": "Intermittent Issues with Release Downloads",
-     "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-03-am",
-  "generated": "2026-12-03T09:04:57Z",
-  "title": "SecOps rundown, Thu 3 Dec morning: 12 critical, 25 advisories",
-  "counts": {
-   "last_24h": 90,
-   "critical": 12,
-   "advisories": 25,
-   "status": 16
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 12
-   },
-   {
-    "name": "GitHub",
-    "notices": 3
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 12,
-   "items": [
-    {
-     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-     "source": "The Hacker News",
-     "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution."
-    },
-    {
-     "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-     "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-     "source": "The Hacker News",
-     "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them."
-    },
-    {
-     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-     "source": "SecurityWeek",
-     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution."
-    },
-    {
-     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks."
-    },
-    {
-     "title": "miniBB 3.7.2 `X-Forwarded-For` SQL Injection\tVulnerability(CRITICAL)",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
-     "source": "Full Disclosure",
-     "summary": "Posted by Khashayar Fereidani on Dec 01"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 25,
-   "items": [
-    {
-     "title": "Threat actors use AI-assisted framework to target Linux systems",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "ARTE - 576,724 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/ARTE",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "BreachForums (2026) - 711,462 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "LifeStance - 1,683,676 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/LifeStance",
-     "source": "Have I Been Pwned"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 98,
-   "items": [
-    {
-     "title": "Google upgrades Android security and scam protection features",
-     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "FBI warns of scammers impersonating European venture capitalists",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "HPE warns of hardcoded credentials in Networking COP platform",
-     "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "pCloud confirms hackers accessed encrypted password vaults",
-     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-     "source": "Krebs on Security"
-    },
-    {
-     "title": "Varlock is joining Cloudflare",
-     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Post-quantum cryptography is still safe",
-     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-     "url": "https://www.troyhunt.com/weekly-update-532/",
-     "source": "Troy Hunt"
     }
    ]
   },
