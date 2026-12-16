@@ -1,5 +1,187 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-16-am",
+  "generated": "2026-12-16T02:57:28Z",
+  "title": "SecOps rundown, Wed 16 Dec morning: 13 critical, 5 advisories",
+  "counts": {
+   "last_24h": 85,
+   "critical": 13,
+   "advisories": 5,
+   "status": 22
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 21
+   },
+   {
+    "name": "Azure",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 13,
+   "items": [
+    {
+     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+     "source": "BleepingComputer",
+     "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure…"
+    },
+    {
+     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+     "source": "BleepingComputer",
+     "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
+    },
+    {
+     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+     "source": "The Hacker News",
+     "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much."
+    },
+    {
+     "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+     "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+     "source": "SecurityWeek",
+     "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government."
+    },
+    {
+     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+     "source": "The Hacker News",
+     "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…"
+    },
+    {
+     "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+     "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+     "source": "SecurityWeek",
+     "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 5,
+   "items": [
+    {
+     "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Fnatic - 269,727 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Fnatic",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+     "source": "Microsoft Security"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 50,
+   "items": [
+    {
+     "title": "Backup is now a security control: Building the 2027 MSP stack",
+     "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Official Windows Mailbird installer compromised to push malware",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Barnes & Noble discloses data breach exposing customer info",
+     "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+     "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+     "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+     "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+     "source": "The Register"
+    },
+    {
+     "title": "DORA Compliance for Irish Credit Unions: What 2027 Asks of You and How to Prepare",
+     "url": "https://grcsolutions.io/dora-compliance-for-irish-credit-unions/",
+     "source": "GRC Solutions"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Detecting SilabRAT / SnappyClient C2 Traffic",
+     "url": "https://www.netresec.com/?page=Blog&month=2026-12&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
+     "source": "NETRESEC"
+    },
+    {
+     "title": "Programmable Flow Protection is now generally available",
+     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "url": "https://azure.status.microsoft/en-us/status/",
+     "source": "Azure"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-15-am",
   "generated": "2026-12-15T03:40:54Z",
   "title": "SecOps rundown, Tue 15 Dec morning: 18 critical, 30 advisories",
@@ -2463,179 +2645,6 @@
     {
      "title": "Intermittent Issues with Release Downloads",
      "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-02-am",
-  "generated": "2026-12-02T04:31:34Z",
-  "title": "SecOps rundown, Wed 2 Dec morning: 10 critical, 20 advisories",
-  "counts": {
-   "last_24h": 80,
-   "critical": 10,
-   "advisories": 20,
-   "status": 1
-  },
-  "providers": [
-   {
-    "name": "GitHub",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 10,
-   "items": [
-    {
-     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-     "source": "SecurityWeek",
-     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution."
-    },
-    {
-     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks."
-    },
-    {
-     "title": "miniBB 3.7.2 `X-Forwarded-For` SQL Injection\tVulnerability(CRITICAL)",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
-     "source": "Full Disclosure",
-     "summary": "Posted by Khashayar Fereidani on Dec 01"
-    },
-    {
-     "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-     "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-     "source": "The Register",
-     "summary": "Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking…"
-    },
-    {
-     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-     "source": "The Hacker News",
-     "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login."
-    },
-    {
-     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-     "source": "BleepingComputer",
-     "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 20,
-   "items": [
-    {
-     "title": "Kilo server runs repo-supplied plugin/MCP code on project load;\tCWE-829, CVSS 7.8",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/0",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "0day Rubbish batch 19 - 7 advisories (2 unauthenticated) in closed-source products",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/1",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "Follow-Up: Incomplete Remediation of CVE-2020-8166 and CSRF Isolation Weaknesses in Ruby on Rails",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/2",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "Android Setup Wizard pre-provisioned state escape (Pixel, Samsung, Motorola, others), unpatched, vendor Won't Fix",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/3",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting\tVulnerability",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/4",
-     "source": "Full Disclosure"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 68,
-   "items": [
-    {
-     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-     "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-     "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-     "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-     "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-     "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Post-quantum cryptography is still safe",
-     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-     "url": "https://www.troyhunt.com/weekly-update-532/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Incident with Actions",
-     "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
      "source": "GitHub"
     }
    ]
