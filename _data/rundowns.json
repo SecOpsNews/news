@@ -1,5 +1,192 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-17-pm",
+  "generated": "2026-12-17T14:23:51Z",
+  "title": "SecOps rundown, Thu 17 Dec afternoon: 25 critical, 120 advisories",
+  "counts": {
+   "last_24h": 182,
+   "critical": 25,
+   "advisories": 120,
+   "status": 43
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 42
+   },
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 25,
+   "items": [
+    {
+     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "source": "The Hacker News",
+     "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild."
+    },
+    {
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "source": "The Hacker News",
+     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday."
+    },
+    {
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "source": "The Hacker News",
+     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday."
+    },
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…"
+    },
+    {
+     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+     "source": "BleepingComputer",
+     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+    },
+    {
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+     "source": "SecurityWeek",
+     "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 120,
+   "items": [
+    {
+     "title": "TTPnt / Windows Adversary Behavior,\tDetection & Evasion Framework",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/35",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC\tFILEDSN Processing",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/36",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Diagnostic String Formatting",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/37",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Configuration File Path Processing",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/38",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC ODBCINSTUI Environment Variable Processing",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/40",
+     "source": "Full Disclosure"
+    },
+    {
+     "title": "unixODBC 2.3.15pre Heap-Based Buffer Overflow in NNTP XHDR\tResponse Processing",
+     "url": "https://seclists.org/fulldisclosure/2026/Dec/41",
+     "source": "Full Disclosure"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 86,
+   "items": [
+    {
+     "title": "Redis recovering after attackers creamed creds, boosted backups",
+     "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+     "source": "The Register"
+    },
+    {
+     "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+     "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Resy dining reservation service taken offline after security incident",
+     "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Hostelworld data breach exposes guest bookings, contact details",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+     "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+     "source": "Dark Reading"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 8,
+   "items": [
+    {
+     "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+     "url": "https://grahamcluley.com/smashing-security-podcast-497/",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+     "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "A year in milliseconds: 2026 Radar Year in Review",
+     "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Disruption with some GitHub services due to Docker outage",
+     "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-16-pm",
   "generated": "2026-12-16T17:58:40Z",
   "title": "SecOps rundown, Wed 16 Dec afternoon: 14 critical, 93 advisories",
@@ -2386,207 +2573,6 @@
      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
      "source": "The Register"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 5,
-   "items": [
-    {
-     "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
-     "url": "https://grahamcluley.com/smashing-security-podcast-495/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-     "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-     "url": "https://blog.cloudflare.com/project-quantum-leap/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-     "source": "Krebs on Security"
-    }
-   ]
-  },
-  "outages": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Elevated latency and timeouts on Events API",
-     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
-     "source": "1Password"
-    },
-    {
-     "title": "Temporary degradation of Copilot Connectors (Preview)",
-     "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
-     "source": "GitHub"
-    },
-    {
-     "title": "Intermittent Issues with Release Downloads",
-     "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-04-am",
-  "generated": "2026-12-04T08:38:40Z",
-  "title": "SecOps rundown, Fri 4 Dec morning: 17 critical, 27 advisories",
-  "counts": {
-   "last_24h": 85,
-   "critical": 17,
-   "advisories": 27,
-   "status": 21
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 17
-   },
-   {
-    "name": "GitHub",
-    "notices": 3
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 17,
-   "items": [
-    {
-     "title": "UK tells public services to stop paying the ransomware racket",
-     "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-     "source": "The Register",
-     "summary": "The UK government will ban public sector bodies and critical national infrastructure operators from paying ransomware demands in an effort to cut off criminals' income. Security minister Dan Jarvis confirmed the news…"
-    },
-    {
-     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-     "source": "The Hacker News",
-     "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents."
-    },
-    {
-     "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-     "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-     "source": "SecurityWeek",
-     "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information."
-    },
-    {
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-     "source": "The Hacker News",
-     "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server."
-    },
-    {
-     "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-     "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-     "source": "SecurityWeek",
-     "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data."
-    },
-    {
-     "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-     "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-     "source": "SecurityWeek",
-     "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 27,
-   "items": [
-    {
-     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "What’s new in Microsoft Security: December 2026",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4908 - Active Exploitation of Vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4908",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "Threat actors use AI-assisted framework to target Linux systems",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 100,
-   "items": [
-    {
-     "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
-     "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
-     "source": "The Register"
-    },
-    {
-     "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-     "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-     "source": "The Register"
-    },
-    {
-     "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-     "source": "The Register"
-    },
-    {
-     "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-     "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-     "source": "The Register"
-    },
-    {
-     "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-     "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-     "source": "The Register"
-    },
-    {
-     "title": "Socket polishes RubyGems to make packages nearly flawless",
-     "url": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-     "source": "The Register"
-    },
-    {
-     "title": "Nvidia ransomed again, crew claims execs didn’t care",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-     "source": "The Register"
-    },
-    {
-     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-     "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-     "source": "The Hacker News"
     }
    ]
   },
