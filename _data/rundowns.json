@@ -1,5 +1,197 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-18-pm",
+  "generated": "2026-12-18T13:55:38Z",
+  "title": "SecOps rundown, Fri 18 Dec afternoon: 34 critical, 135 advisories",
+  "counts": {
+   "last_24h": 186,
+   "critical": 34,
+   "advisories": 135,
+   "status": 47
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 45
+   },
+   {
+    "name": "GitHub",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 34,
+   "items": [
+    {
+     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "source": "The Hacker News",
+     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute…"
+    },
+    {
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "source": "The Hacker News",
+     "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild."
+    },
+    {
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "source": "The Hacker News",
+     "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance."
+    },
+    {
+     "title": "Three critical VMware vulns allow attackers to execute code on the host",
+     "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+     "source": "The Register",
+     "summary": "VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in…"
+    },
+    {
+     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+     "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+     "source": "SecurityWeek",
+     "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws."
+    },
+    {
+     "title": "Oracle squashes critical database bug that's been lurking since 2002",
+     "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+     "source": "The Register",
+     "summary": "Oracle has patched a critical flaw dating back to the Windows XP era that could let attackers remotely execute code without a database username or password. Security researchers at Xint this week disclosed details of…"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 135,
+   "items": [
+    {
+     "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 103,
+   "items": [
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "1password links November security breach to fake job interview",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Inception joins the ARTEX hacking party",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+     "source": "The Register"
+    },
+    {
+     "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+     "source": "The Register"
+    },
+    {
+     "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+     "source": "The Register"
+    },
+    {
+     "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+     "source": "The Register"
+    },
+    {
+     "title": "Imagine a social network without the surveillance",
+     "url": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+     "source": "The Register"
+    },
+    {
+     "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+     "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+     "source": "The Register"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 8,
+   "items": [
+    {
+     "title": "How My Internet Spaceship Got Pwned",
+     "url": "https://scotthelme.co.uk/how-my-internet-spaceship-got-pwned/",
+     "source": "Scott Helme"
+    },
+    {
+     "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+     "url": "https://grahamcluley.com/smashing-security-podcast-497/",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+     "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Incident with GitHub Services",
+     "url": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+     "source": "GitHub"
+    },
+    {
+     "title": "Disruption with some GitHub services due to Docker outage",
+     "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-17-pm",
   "generated": "2026-12-17T14:23:51Z",
   "title": "SecOps rundown, Thu 17 Dec afternoon: 25 critical, 120 advisories",
@@ -2417,207 +2609,6 @@
      "title": "Elevated latency and timeouts on Events API",
      "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
      "source": "1Password"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-04-pm",
-  "generated": "2026-12-04T22:01:19Z",
-  "title": "SecOps rundown, Fri 4 Dec afternoon: 28 critical, 27 advisories",
-  "counts": {
-   "last_24h": 110,
-   "critical": 28,
-   "advisories": 27,
-   "status": 35
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 31
-   },
-   {
-    "name": "GitHub",
-    "notices": 3
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 28,
-   "items": [
-    {
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-     "source": "BleepingComputer",
-     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
-    },
-    {
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-     "source": "BleepingComputer",
-     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
-    },
-    {
-     "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-     "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-     "source": "SecurityWeek",
-     "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw."
-    },
-    {
-     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-     "source": "BleepingComputer",
-     "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
-    },
-    {
-     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure."
-    },
-    {
-     "title": "Hackers now exploiting critical Veeam flaws patched in August",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-     "source": "BleepingComputer",
-     "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 27,
-   "items": [
-    {
-     "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "What’s new in Microsoft Security: December 2026",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-     "source": "Microsoft Security"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 125,
-   "items": [
-    {
-     "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-     "source": "The Register"
-    },
-    {
-     "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-     "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-     "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
-     "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-     "source": "The Register"
-    },
-    {
-     "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-     "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-     "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-     "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-     "source": "The Register"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 5,
-   "items": [
-    {
-     "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
-     "url": "https://grahamcluley.com/smashing-security-podcast-495/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-     "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-     "url": "https://blog.cloudflare.com/project-quantum-leap/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-     "source": "Krebs on Security"
-    }
-   ]
-  },
-  "outages": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Elevated latency and timeouts on Events API",
-     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
-     "source": "1Password"
-    },
-    {
-     "title": "Temporary degradation of Copilot Connectors (Preview)",
-     "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
-     "source": "GitHub"
-    },
-    {
-     "title": "Intermittent Issues with Release Downloads",
-     "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-     "source": "GitHub"
     }
    ]
   }
