@@ -1,12 +1,12 @@
 [
  {
   "id": "secopsnews-rundown-2026-12-18-pm",
-  "generated": "2026-12-18T13:55:38Z",
-  "title": "SecOps rundown, Fri 18 Dec afternoon: 34 critical, 135 advisories",
+  "generated": "2026-12-18T18:57:34Z",
+  "title": "SecOps rundown, Fri 18 Dec afternoon: 41 critical, 96 advisories",
   "counts": {
-   "last_24h": 186,
-   "critical": 34,
-   "advisories": 135,
+   "last_24h": 204,
+   "critical": 41,
+   "advisories": 96,
    "status": 47
   },
   "providers": [
@@ -20,49 +20,64 @@
    }
   ],
   "critical": {
-   "total": 34,
+   "total": 41,
    "items": [
     {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-     "source": "The Hacker News",
-     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute…"
+     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+     "source": "NHS Digital",
+     "summary": "Severity: High"
     },
     {
-     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-     "source": "The Hacker News",
-     "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild."
+     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
     },
     {
-     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-     "source": "The Hacker News",
-     "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance."
+     "title": "CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
     },
     {
-     "title": "Three critical VMware vulns allow attackers to execute code on the host",
-     "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-     "source": "The Register",
-     "summary": "VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in…"
-    },
-    {
-     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-     "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
      "source": "SecurityWeek",
-     "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws."
+     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files."
     },
     {
-     "title": "Oracle squashes critical database bug that's been lurking since 2002",
-     "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-     "source": "The Register",
-     "summary": "Oracle has patched a critical flaw dating back to the Windows XP era that could let attackers remotely execute code without a database username or password. Security researchers at Xint this week disclosed details of…"
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access."
+    },
+    {
+     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
     }
    ]
   },
   "advisories": {
-   "total": 135,
+   "total": 96,
    "items": [
+    {
+     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
+     "source": "NHS Digital"
+    },
     {
      "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
@@ -77,81 +92,66 @@
      "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
      "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
-     "source": "Microsoft MSRC"
     }
    ]
   },
   "headlines": {
-   "total": 103,
+   "total": 99,
    "items": [
     {
-     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-     "source": "The Hacker News"
+     "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+     "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+     "source": "Dark Reading"
     },
     {
-     "title": "1password links November security breach to fake job interview",
+     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+     "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "1Password links November security breach to fake job interview",
      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
      "source": "BleepingComputer"
     },
     {
-     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-     "source": "The Hacker News"
+     "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+     "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+     "source": "SecurityWeek"
     },
     {
-     "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-     "source": "Dark Reading"
+     "title": "Microsoft Security Scan Triggered Major Azure Outage",
+     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+     "source": "SecurityWeek"
     },
     {
-     "title": "Inception joins the ARTEX hacking party",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-     "source": "The Register"
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "source": "BleepingComputer"
     },
     {
-     "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-     "source": "The Register"
+     "title": "Fake Job Interview Led to 1Password Data Breach",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "source": "SecurityWeek"
     },
     {
-     "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-     "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
-     "source": "The Register"
-    },
-    {
-     "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-     "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-     "source": "The Register"
-    },
-    {
-     "title": "Imagine a social network without the surveillance",
-     "url": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
-     "source": "The Register"
-    },
-    {
-     "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-     "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+     "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+     "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
      "source": "The Register"
     }
    ]
   },
   "blogs": {
-   "total": 8,
+   "total": 7,
    "items": [
     {
      "title": "How My Internet Spaceship Got Pwned",
