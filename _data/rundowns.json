@@ -1,5 +1,187 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-19-pm",
+  "generated": "2026-12-19T13:16:08Z",
+  "title": "SecOps rundown, Sat 19 Dec afternoon: 28 critical, 94 advisories",
+  "counts": {
+   "last_24h": 204,
+   "critical": 28,
+   "advisories": 94,
+   "status": 22
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 21
+   },
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 28,
+   "items": [
+    {
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+     "source": "The Hacker News",
+     "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday."
+    },
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…"
+    },
+    {
+     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+     "source": "NHS Digital",
+     "summary": "Severity: High"
+    },
+    {
+     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "source": "SecurityWeek",
+     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 94,
+   "items": [
+    {
+     "title": "Chromium CVE-2026-153148: Use after free in DOM in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153148",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-153147: Type confusion in V8 in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153147",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-153146: Out of bounds write in ANGLE in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153146",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-153145: Concurrent execution using shared resource with improper synchronization in Canvas in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153145",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-153131: Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153131",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-153130: Use after free in Paint in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153130",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 65,
+   "items": [
+    {
+     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "FreshBooks takes accounting platform offline after security threat",
+     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Side-channel attack could leak 1Password vault data to any site",
+     "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+     "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+     "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+     "source": "The Register"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Observing BGP during an RPKI outage",
+     "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "How My Internet Spaceship Got Pwned",
+     "url": "https://scotthelme.co.uk/how-my-internet-spaceship-got-pwned/",
+     "source": "Scott Helme"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Incident with GitHub services",
+     "url": "https://www.githubstatus.com/incidents/clgx3d626whl",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-18-pm",
   "generated": "2026-12-18T18:57:34Z",
   "title": "SecOps rundown, Fri 18 Dec afternoon: 41 critical, 96 advisories",
@@ -2424,193 +2606,6 @@
   "outages": {
    "total": 0,
    "items": []
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-05-pm",
-  "generated": "2026-12-05T16:23:53Z",
-  "title": "SecOps rundown, Sat 5 Dec afternoon: 22 critical, 10 advisories",
-  "counts": {
-   "last_24h": 99,
-   "critical": 22,
-   "advisories": 10,
-   "status": 34
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 33
-   },
-   {
-    "name": "1Password",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 22,
-   "items": [
-    {
-     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known…"
-    },
-    {
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-     "source": "BleepingComputer",
-     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
-    },
-    {
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-     "source": "BleepingComputer",
-     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
-    },
-    {
-     "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-     "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-     "source": "SecurityWeek",
-     "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw."
-    },
-    {
-     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-     "source": "BleepingComputer",
-     "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
-    },
-    {
-     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 10,
-   "items": [
-    {
-     "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 87,
-   "items": [
-    {
-     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "The State of Cybersecurity in the Age of AI",
-     "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-     "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Attackers batter open source medical record system a day after bugs disclosed",
-     "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-     "source": "The Register"
-    },
-    {
-     "title": "G.SKILL website hacked to distribute malware in software downloads",
-     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-     "source": "The Register"
-    },
-    {
-     "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-     "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-     "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
-     "url": "https://grahamcluley.com/smashing-security-podcast-495/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-     "url": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-     "url": "https://blog.cloudflare.com/project-quantum-leap/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Elevated latency and timeouts on Events API",
-     "url": "https://1password.statuspage.io/incidents/yxqxn0xztgc1",
-     "source": "1Password"
-    }
-   ]
   }
  }
 ]
