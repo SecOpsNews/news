@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T13:16:08Z",
+ "generated": "2026-12-19T18:28:08Z",
  "stars": 76,
  "counts": {
-  "last_24h": 204,
-  "critical": 28,
-  "advisories": 94,
+  "last_24h": 174,
+  "critical": 29,
+  "advisories": 106,
   "status": 22
  },
  "providers": [
@@ -38,6 +38,726 @@
   }
  ],
  "items": [
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153155: Missing authorization in Core in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153155",
+   "published": "2026-12-19T14:18:51Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153138: Use after free in Loader in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153138",
+   "published": "2026-12-19T14:18:51Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153137: Use after free in Preload in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153137",
+   "published": "2026-12-19T14:18:50Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153154: Use after free in Browser in Google Chrome on on Windows",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153154",
+   "published": "2026-12-19T14:18:50Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153153: Use after free in Sessions in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153153",
+   "published": "2026-12-19T14:18:49Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153136: Uninitialized resource in Skia in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153136",
+   "published": "2026-12-19T14:18:48Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153152: Use after free in Views in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153152",
+   "published": "2026-12-19T14:18:48Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153135: Improper privilege management in Workers in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153135",
+   "published": "2026-12-19T14:18:47Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153133: Integer overflow in Workers in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153133",
+   "published": "2026-12-19T14:18:47Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153151: Use after free in DOM in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153151",
+   "published": "2026-12-19T14:18:46Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153132: Use after free in MediaStream in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153132",
+   "published": "2026-12-19T14:18:46Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153150: Use after free in Preload in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153150",
+   "published": "2026-12-19T14:18:45Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153296: Use after free in Navigation in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153296",
+   "published": "2026-12-19T14:18:45Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153292: Use after free in Canvas in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153292",
+   "published": "2026-12-19T14:18:44Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153295: Type confusion in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153295",
+   "published": "2026-12-19T14:18:44Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153290: Uninitialized resource in Dawn in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153290",
+   "published": "2026-12-19T14:18:43Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153297: Buffer overflow in Tint in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153297",
+   "published": "2026-12-19T14:18:43Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153291",
+   "published": "2026-12-19T14:18:42Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153289: Out of bounds write in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153289",
+   "published": "2026-12-19T14:18:42Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153301: Type confusion in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153301",
+   "published": "2026-12-19T14:18:41Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153294: Memory corruption in ShapeDetection in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153294",
+   "published": "2026-12-19T14:18:41Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153293: Incomplete cleanup in GuestView in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153293",
+   "published": "2026-12-19T14:18:40Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153288: Improper state validation in History in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
+   "published": "2026-12-19T14:18:40Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153123: Use after free in WebAppInstalls in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153123",
+   "published": "2026-12-19T14:18:39Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153122: Use after free in Scroll in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153122",
+   "published": "2026-12-19T14:18:39Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153121: Improper input validation in WebView in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153121",
+   "published": "2026-12-19T14:18:38Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153120: Use after free in Downloads in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
+   "published": "2026-12-19T14:18:38Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153119: Use after free in Navigation in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
+   "published": "2026-12-19T14:18:37Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153244: Buffer overflow in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
+   "published": "2026-12-19T14:18:37Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153243: Use after free in Permissions in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243",
+   "published": "2026-12-19T14:18:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153242: Use after free in Layout in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153242",
+   "published": "2026-12-19T14:18:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153240: Incomplete cleanup in Simple in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
+   "published": "2026-12-19T14:18:36Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153239: Buffer overflow in Device in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153239",
+   "published": "2026-12-19T14:18:35Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153238: Use after free in Paint in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153238",
+   "published": "2026-12-19T14:18:35Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153236: Use after free in Safebrowsing in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153236",
+   "published": "2026-12-19T14:18:34Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153235: Use after free in DOM in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153235",
+   "published": "2026-12-19T14:18:34Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153234: Out of bounds read in Video in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153234",
+   "published": "2026-12-19T14:18:33Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-153053: Improper authorization and certificate validation in authentication and access control in LXD",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153053",
+   "published": "2026-12-19T14:18:33Z",
+   "summary": "Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
+   "published": "2026-12-19T14:18:33Z",
+   "summary": "Information published.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-153054: Path traversal and symlink following in instance and volume imports in LXD",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153054",
+   "published": "2026-12-19T14:18:32Z",
+   "summary": "Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153232: Buffer overflow in Tint in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232",
+   "published": "2026-12-19T14:18:32Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-153056: Improper authorization and race conditions in restricted projects in LXD",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153056",
+   "published": "2026-12-19T14:18:32Z",
+   "summary": "Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153231: Type confusion in XML in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+   "published": "2026-12-19T14:18:32Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155114",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155114",
+   "published": "2026-12-19T14:18:31Z",
+   "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
+   "published": "2026-12-19T14:18:31Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155221: Code execution via compilation of bundled Java sources in Amazon Deep Java Library",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155221",
+   "published": "2026-12-19T14:18:31Z",
+   "summary": "Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
+   "published": "2026-12-19T14:18:31Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128891: IBM Netezza Appliance Use of Externally-Controlled Format String",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128891",
+   "published": "2026-12-19T14:18:31Z",
+   "summary": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
+   "published": "2026-12-19T14:18:30Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-144287: Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-144287",
+   "published": "2026-12-19T14:18:30Z",
+   "summary": "Use after free in the TCP listen handler in Amazon FreeRTOS-Plus-TCP from V4.2.0 before V4.4.3 might allow remote unauthenticated actor to crash the device or corrupt heap memory via a TCP connection request received…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
+   "published": "2026-12-19T14:18:30Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155706",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155706",
+   "published": "2026-12-19T14:18:30Z",
+   "summary": "A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
+   "published": "2026-12-19T14:18:29Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155908: Agenta before 0.133.2 Default Credentials via AGENTA_AUTH_KEY replace-me Fallback",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155908",
+   "published": "2026-12-19T14:18:29Z",
+   "summary": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTAAUTHKEY is unset or left as 'replace-me'. Attackers can…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
+   "published": "2026-12-19T14:18:29Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155911: LinkPi ENC1 builds 20231130 through 20260930 Unauthenticated RCE via /link/relay.php",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155911",
+   "published": "2026-12-19T14:18:29Z",
+   "summary": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary LinkCtx class methods via the JSON url…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
+   "published": "2026-12-19T14:18:28Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155912: LinkPi ENC1 builds 20260731 through 20260930 Unauthenticated OS Command Injection via upgrade.php",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155912",
+   "published": "2026-12-19T14:18:28Z",
+   "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
+   "published": "2026-12-19T14:18:28Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155920: llama.cpp b12658 through b13467 Out-of-Bounds Read/Write via ggml-rpc Zero-Stride Tensor",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155920",
+   "published": "2026-12-19T14:18:28Z",
+   "summary": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserializetensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors.…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
+   "published": "2026-12-19T14:18:27Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-108370: Security Vulnerability identified in IBM TRIRIGA - Unauthenticated Java Deserialization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-108370",
+   "published": "2026-12-19T14:18:27Z",
+   "summary": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
+   "published": "2026-12-19T14:18:27Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-86036: Weechat relay: authentication bypass with the \"plain\" password hash algorithm (missing switch case in relay_auth_password_hash)",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-86036",
+   "published": "2026-12-19T14:18:27Z",
+   "summary": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
+   "published": "2026-12-19T14:18:26Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-127465",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127465",
+   "published": "2026-12-19T14:18:26Z",
+   "summary": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+   "published": "2026-12-19T14:18:26Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-150035: cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150035",
+   "published": "2026-12-19T14:18:26Z",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
+   "published": "2026-12-19T14:18:25Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-153059: cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153059",
+   "published": "2026-12-19T14:18:25Z",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its…",
+   "critical": true
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
+   "published": "2026-12-19T14:18:25Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-153060: cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153060",
+   "published": "2026-12-19T14:18:25Z",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace. On management clusters…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "published": "2026-12-19T14:18:25Z",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-18088: IBM Financial Transaction Manager (FTM) Cross-Site Scripting",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-18088",
+   "published": "2026-12-19T14:18:24Z",
+   "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "published": "2026-12-19T14:18:24Z",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155382: Tapflow: Unauthenticated path traversal in the relay's static file handler exposes the JWT secret and database",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155382",
+   "published": "2026-12-19T14:18:24Z",
+   "summary": "Tapflow is a self-hosted platform for streaming iOS and Android simulators. In versions up to and including 0.26.1, the relay's serveStatic handler joins an unnormalized request path to the dashboard directory…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "published": "2026-12-19T14:18:24Z",
+   "summary": "The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-155756",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155756",
+   "published": "2026-12-19T14:18:23Z",
+   "summary": "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-152009: Budibase: Authenticated RCE as root via unsandboxed require() of datasource plugin (incomplete fix of GHSA-gwr2-pgg3-p7xp)",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-152009",
+   "published": "2026-12-19T14:18:23Z",
+   "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-156015: Wallos before 5.11.3 Information Disclosure via Directly Accessible SQLite Database",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-156015",
+   "published": "2026-12-19T14:18:22Z",
+   "summary": "Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers…",
+   "critical": true
+  },
   {
    "source": "Microsoft MSRC",
    "category": "advisory",
@@ -588,15 +1308,6 @@
    "critical": false
   },
   {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
-   "published": "2026-12-19T08:03:09Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
    "source": "Cloudflare Radar",
    "category": "cve",
    "title": "CVE-2026-153050: Improper authorization in network device and NIC handling in LXD",
@@ -604,24 +1315,6 @@
    "published": "2026-12-19T08:03:09Z",
    "summary": "Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network…",
    "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-   "published": "2026-12-19T08:03:08Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
-   "published": "2026-12-19T08:03:08Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
   },
   {
    "source": "Cloudflare Radar",
@@ -633,132 +1326,6 @@
    "critical": true
   },
   {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
-   "published": "2026-12-19T08:03:07Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-153053: Improper authorization and certificate validation in authentication and access control in LXD",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153053",
-   "published": "2026-12-19T08:03:07Z",
-   "summary": "Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-   "published": "2026-12-19T08:03:07Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-153054: Path traversal and symlink following in instance and volume imports in LXD",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153054",
-   "published": "2026-12-19T08:03:07Z",
-   "summary": "Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-   "published": "2026-12-19T08:03:06Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-153056: Improper authorization and race conditions in restricted projects in LXD",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153056",
-   "published": "2026-12-19T08:03:06Z",
-   "summary": "Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-   "published": "2026-12-19T08:03:06Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155114",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155114",
-   "published": "2026-12-19T08:03:06Z",
-   "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-   "published": "2026-12-19T08:03:05Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155756",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155756",
-   "published": "2026-12-19T08:03:05Z",
-   "summary": "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-   "published": "2026-12-19T08:03:05Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-   "published": "2026-12-19T08:03:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-   "published": "2026-12-19T08:03:04Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-   "published": "2026-12-19T08:03:03Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
    "source": "Cloudflare Radar",
    "category": "cve",
    "title": "CVE-2026-155597: ZITADEL 4.15.2 before 4.20.8 Privilege Escalation via Service User ID Collision",
@@ -766,15 +1333,6 @@
    "published": "2026-12-19T01:24:25Z",
    "summary": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing…",
    "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153296: Use after free in Navigation in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153296",
-   "published": "2026-12-19T01:24:25Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
   },
   {
    "source": "Cloudflare Radar",
@@ -786,426 +1344,12 @@
    "critical": true
   },
   {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153292: Use after free in Canvas in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153292",
-   "published": "2026-12-19T01:24:24Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155221: Code execution via compilation of bundled Java sources in Amazon Deep Java Library",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155221",
-   "published": "2026-12-19T01:24:24Z",
-   "summary": "Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153295: Type confusion in V8 in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153295",
-   "published": "2026-12-19T01:24:23Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-128891: IBM Netezza Appliance Use of Externally-Controlled Format String",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128891",
-   "published": "2026-12-19T01:24:23Z",
-   "summary": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153290: Uninitialized resource in Dawn in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153290",
-   "published": "2026-12-19T01:24:23Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-144287: Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-144287",
-   "published": "2026-12-19T01:24:23Z",
-   "summary": "Use after free in the TCP listen handler in Amazon FreeRTOS-Plus-TCP from V4.2.0 before V4.4.3 might allow remote unauthenticated actor to crash the device or corrupt heap memory via a TCP connection request received…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153297: Buffer overflow in Tint in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153297",
-   "published": "2026-12-19T01:24:22Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155706",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155706",
-   "published": "2026-12-19T01:24:22Z",
-   "summary": "A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153291",
-   "published": "2026-12-19T01:24:22Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155908: Agenta before 0.133.2 Default Credentials via AGENTA_AUTH_KEY replace-me Fallback",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155908",
-   "published": "2026-12-19T01:24:21Z",
-   "summary": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTAAUTHKEY is unset or left as 'replace-me'. Attackers can…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153289: Out of bounds write in V8 in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153289",
-   "published": "2026-12-19T01:24:21Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155911: LinkPi ENC1 builds 20231130 through 20260930 Unauthenticated RCE via /link/relay.php",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155911",
-   "published": "2026-12-19T01:24:21Z",
-   "summary": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary LinkCtx class methods via the JSON url…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153301: Type confusion in V8 in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153301",
-   "published": "2026-12-19T01:24:20Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153294: Memory corruption in ShapeDetection in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153294",
-   "published": "2026-12-19T01:24:20Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155912: LinkPi ENC1 builds 20260731 through 20260930 Unauthenticated OS Command Injection via upgrade.php",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155912",
-   "published": "2026-12-19T01:24:20Z",
-   "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153293: Incomplete cleanup in GuestView in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153293",
-   "published": "2026-12-19T01:24:19Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155920: llama.cpp b12658 through b13467 Out-of-Bounds Read/Write via ggml-rpc Zero-Stride Tensor",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155920",
-   "published": "2026-12-19T01:24:19Z",
-   "summary": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserializetensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors.…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153288: Improper state validation in History in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153288",
-   "published": "2026-12-19T01:24:19Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-152009: Budibase: Authenticated RCE as root via unsandboxed require() of datasource plugin (incomplete fix of GHSA-gwr2-pgg3-p7xp)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-152009",
-   "published": "2026-12-19T01:24:19Z",
-   "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153123: Use after free in WebAppInstalls in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153123",
-   "published": "2026-12-19T01:24:18Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-108370: Security Vulnerability identified in IBM TRIRIGA - Unauthenticated Java Deserialization",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-108370",
-   "published": "2026-12-19T01:24:18Z",
-   "summary": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153122: Use after free in Scroll in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153122",
-   "published": "2026-12-19T01:24:18Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-86036: Weechat relay: authentication bypass with the \"plain\" password hash algorithm (missing switch case in relay_auth_password_hash)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-86036",
-   "published": "2026-12-19T01:24:18Z",
-   "summary": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153121: Improper input validation in WebView in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153121",
-   "published": "2026-12-19T01:24:17Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-127465",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-127465",
-   "published": "2026-12-19T01:24:17Z",
-   "summary": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153120: Use after free in Downloads in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153120",
-   "published": "2026-12-19T01:24:17Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153119: Use after free in Navigation in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153119",
-   "published": "2026-12-19T01:24:16Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-150035: cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-150035",
-   "published": "2026-12-19T01:24:16Z",
-   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153244: Buffer overflow in V8 in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153244",
-   "published": "2026-12-19T01:24:16Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-153059: cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153059",
-   "published": "2026-12-19T01:24:16Z",
-   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153243: Use after free in Permissions in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153243",
-   "published": "2026-12-19T01:24:15Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-153060: cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153060",
-   "published": "2026-12-19T01:24:15Z",
-   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace. On management clusters…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153242: Use after free in Layout in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153242",
-   "published": "2026-12-19T01:24:15Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-18088: IBM Financial Transaction Manager (FTM) Cross-Site Scripting",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-18088",
-   "published": "2026-12-19T01:24:14Z",
-   "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153240: Incomplete cleanup in Simple in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
-   "published": "2026-12-19T01:24:14Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-155382: Tapflow: Unauthenticated path traversal in the relay's static file handler exposes the JWT secret and database",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-155382",
-   "published": "2026-12-19T01:24:14Z",
-   "summary": "Tapflow is a self-hosted platform for streaming iOS and Android simulators. In versions up to and including 0.26.1, the relay's serveStatic handler joins an unnormalized request path to the dashboard directory…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153239: Buffer overflow in Device in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153239",
-   "published": "2026-12-19T01:24:14Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153238: Use after free in Paint in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153238",
-   "published": "2026-12-19T01:24:13Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153236: Use after free in Safebrowsing in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153236",
-   "published": "2026-12-19T01:24:12Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
    "source": "Dark Reading",
    "category": "news",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
    "published": "2026-12-19T01:24:12Z",
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153235: Use after free in DOM in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153235",
-   "published": "2026-12-19T01:24:12Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153234: Out of bounds read in Video in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153234",
-   "published": "2026-12-19T01:24:11Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
-   "published": "2026-12-19T01:24:11Z",
-   "summary": "Information published.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153232: Buffer overflow in Tint in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232",
-   "published": "2026-12-19T01:24:10Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153231: Type confusion in XML in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
-   "published": "2026-12-19T01:24:10Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
-   "published": "2026-12-19T01:24:09Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
-   "published": "2026-12-19T01:24:08Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
    "critical": false
   },
   {

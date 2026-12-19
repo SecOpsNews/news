@@ -1,12 +1,12 @@
 [
  {
   "id": "secopsnews-rundown-2026-12-19-pm",
-  "generated": "2026-12-19T13:16:08Z",
-  "title": "SecOps rundown, Sat 19 Dec afternoon: 28 critical, 94 advisories",
+  "generated": "2026-12-19T18:28:08Z",
+  "title": "SecOps rundown, Sat 19 Dec afternoon: 29 critical, 106 advisories",
   "counts": {
-   "last_24h": 204,
-   "critical": 28,
-   "advisories": 94,
+   "last_24h": 174,
+   "critical": 29,
+   "advisories": 106,
    "status": 22
   },
   "providers": [
@@ -20,8 +20,14 @@
    }
   ],
   "critical": {
-   "total": 28,
+   "total": 29,
    "items": [
+    {
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
+    },
     {
      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -51,53 +57,57 @@
      "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
      "source": "NHS Digital",
      "summary": "Severity: Medium"
-    },
-    {
-     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-     "source": "SecurityWeek",
-     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files."
     }
    ]
   },
   "advisories": {
-   "total": 94,
+   "total": 106,
    "items": [
     {
-     "title": "Chromium CVE-2026-153148: Use after free in DOM in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153148",
+     "title": "Chromium CVE-2026-153155: Missing authorization in Core in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153155",
      "source": "Microsoft MSRC"
     },
     {
-     "title": "Chromium CVE-2026-153147: Type confusion in V8 in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153147",
+     "title": "Chromium CVE-2026-153138: Use after free in Loader in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153138",
      "source": "Microsoft MSRC"
     },
     {
-     "title": "Chromium CVE-2026-153146: Out of bounds write in ANGLE in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153146",
+     "title": "Chromium CVE-2026-153137: Use after free in Preload in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153137",
      "source": "Microsoft MSRC"
     },
     {
-     "title": "Chromium CVE-2026-153145: Concurrent execution using shared resource with improper synchronization in Canvas in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153145",
+     "title": "Chromium CVE-2026-153154: Use after free in Browser in Google Chrome on on Windows",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153154",
      "source": "Microsoft MSRC"
     },
     {
-     "title": "Chromium CVE-2026-153131: Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153131",
+     "title": "Chromium CVE-2026-153153: Use after free in Sessions in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153153",
      "source": "Microsoft MSRC"
     },
     {
-     "title": "Chromium CVE-2026-153130: Use after free in Paint in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153130",
+     "title": "Chromium CVE-2026-153136: Uninitialized resource in Skia in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153136",
      "source": "Microsoft MSRC"
     }
    ]
   },
   "headlines": {
-   "total": 65,
+   "total": 67,
    "items": [
+    {
+     "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+     "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Never-before-seen cyberweapon used in US water system attacks",
+     "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+     "source": "The Register"
+    },
     {
      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
@@ -137,16 +147,6 @@
      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
      "source": "Dark Reading"
-    },
-    {
-     "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-     "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-     "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-     "source": "The Register"
     }
    ]
   },
