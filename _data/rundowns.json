@@ -1,18 +1,18 @@
 [
  {
   "id": "secopsnews-rundown-2026-12-20-pm",
-  "generated": "2026-12-20T13:22:27Z",
-  "title": "SecOps rundown, Sun 20 Dec afternoon: 13 critical, 96 advisories",
+  "generated": "2026-12-20T18:25:56Z",
+  "title": "SecOps rundown, Sun 20 Dec afternoon: 4 critical, 93 advisories",
   "counts": {
-   "last_24h": 122,
-   "critical": 13,
-   "advisories": 96,
-   "status": 8
+   "last_24h": 49,
+   "critical": 4,
+   "advisories": 93,
+   "status": 6
   },
   "providers": [
    {
     "name": "Cloudflare",
-    "notices": 7
+    "notices": 5
    },
    {
     "name": "GitHub",
@@ -20,7 +20,7 @@
    }
   ],
   "critical": {
-   "total": 13,
+   "total": 4,
    "items": [
     {
      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -45,23 +45,11 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
      "source": "The Hacker News",
      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…"
-    },
-    {
-     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
-     "source": "NHS Digital",
-     "summary": "Severity: High"
-    },
-    {
-     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
     }
    ]
   },
   "advisories": {
-   "total": 96,
+   "total": 93,
    "items": [
     {
      "title": "Nestlé - 1,048,287 breached accounts",
@@ -96,7 +84,7 @@
    ]
   },
   "headlines": {
-   "total": 34,
+   "total": 15,
    "items": [
     {
      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
