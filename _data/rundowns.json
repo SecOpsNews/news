@@ -1,5 +1,155 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-21-pm",
+  "generated": "2026-12-21T16:53:35Z",
+  "title": "SecOps rundown, Mon 21 Dec afternoon: 4 critical, 91 advisories",
+  "counts": {
+   "last_24h": 114,
+   "critical": 4,
+   "advisories": 91,
+   "status": 9
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 9
+   }
+  ],
+  "critical": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+     "source": "BleepingComputer",
+     "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords…"
+    },
+    {
+     "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+     "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+     "source": "SecurityWeek",
+     "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days."
+    },
+    {
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
+    },
+    {
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+     "source": "The Hacker News",
+     "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 91,
+   "items": [
+    {
+     "title": "Nestlé - 1,048,287 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Nestle",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "Chromium CVE-2026-148081: Incorrect authorization in Paint in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148081",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-148009: Incorrect authorization in Paint in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148009",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-147986: Information leak in Paint in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147986",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 30,
+   "items": [
+    {
+     "title": "European railway operator Eurostar discloses data breach",
+     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Nestlé data breach exposed information of 1 million accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+     "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Coinbase data breach exposes customer KYC verification information",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Your Post-Quantum Migration Needs Five Deadlines",
+     "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+     "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Introducing global rate limiting",
+     "url": "https://blog.cloudflare.com/global-rate-limiting/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-20-pm",
   "generated": "2026-12-20T18:25:56Z",
   "title": "SecOps rundown, Sun 20 Dec afternoon: 4 critical, 93 advisories",
@@ -2447,168 +2597,6 @@
      "source": "GitHub"
     }
    ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-07-pm",
-  "generated": "2026-12-07T20:47:31Z",
-  "title": "SecOps rundown, Mon 7 Dec afternoon: 12 critical, 26 advisories",
-  "counts": {
-   "last_24h": 67,
-   "critical": 12,
-   "advisories": 26,
-   "status": 4
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 4
-   }
-  ],
-  "critical": {
-   "total": 12,
-   "items": [
-    {
-     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-     "source": "SecurityWeek",
-     "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf."
-    },
-    {
-     "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-     "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server."
-    },
-    {
-     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-     "source": "SecurityWeek",
-     "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges."
-    },
-    {
-     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-     "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-     "source": "The Hacker News",
-     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions."
-    },
-    {
-     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-     "source": "The Hacker News",
-     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday."
-    },
-    {
-     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 26,
-   "items": [
-    {
-     "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "DoorDash (2026) - 273,905,108 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "CC-4909 - Active Exploitation of Vulnerability in Microsoft Exchange Server (CVE-2026-145693)",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4909",
-     "source": "NHS Digital"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 30,
-   "items": [
-    {
-     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-     "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "US Power Giant NRG Reveals Customer Data Theft",
-     "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-     "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-     "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-     "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-     "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "NRG Energy discloses data breach exposing customer information",
-     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
-     "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
-     "source": "The Register"
-    },
-    {
-     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-     "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
-     "source": "Graham Cluley"
-    }
-   ]
-  },
-  "outages": {
-   "total": 0,
-   "items": []
   }
  }
 ]
