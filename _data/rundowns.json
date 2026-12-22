@@ -1,5 +1,144 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-22-pm",
+  "generated": "2026-12-22T15:01:37Z",
+  "title": "SecOps rundown, Tue 22 Dec afternoon: 3 critical, 3 advisories",
+  "counts": {
+   "last_24h": 164,
+   "critical": 3,
+   "advisories": 3,
+   "status": 19
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 19
+   }
+  ],
+  "critical": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "source": "The Hacker News",
+     "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks."
+    },
+    {
+     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+     "source": "BleepingComputer",
+     "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords…"
+    },
+    {
+     "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+     "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+     "source": "SecurityWeek",
+     "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Nestlé - 1,048,287 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Nestle",
+     "source": "Have I Been Pwned"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 39,
+   "items": [
+    {
+     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+     "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+     "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "LastPass warns of new phishing attacks targeting master passwords",
+     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+     "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+     "source": "Krebs on Security"
+    },
+    {
+     "title": "Weekly Update 535: Live From Oslo With Stefán",
+     "url": "https://www.troyhunt.com/weekly-update-535/",
+     "source": "Troy Hunt"
+    },
+    {
+     "title": "Introducing global rate limiting",
+     "url": "https://blog.cloudflare.com/global-rate-limiting/",
+     "source": "Cloudflare blog"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-21-pm",
   "generated": "2026-12-21T16:53:35Z",
   "title": "SecOps rundown, Mon 21 Dec afternoon: 4 critical, 91 advisories",
@@ -2418,183 +2557,6 @@
      "title": "Notice: Hybrid Post-Quantum Encryption Updates",
      "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
      "source": "Slack"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-08-pm",
-  "generated": "2026-12-08T19:33:11Z",
-  "title": "SecOps rundown, Tue 8 Dec afternoon: 21 critical, 368 advisories",
-  "counts": {
-   "last_24h": 453,
-   "critical": 21,
-   "advisories": 368,
-   "status": 3
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 2
-   },
-   {
-    "name": "GitHub",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 21,
-   "items": [
-    {
-     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-     "source": "The Hacker News",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…"
-    },
-    {
-     "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-     "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-     "source": "SecurityWeek",
-     "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities."
-    },
-    {
-     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-     "source": "BleepingComputer",
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]"
-    },
-    {
-     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-     "source": "BleepingComputer",
-     "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain…"
-    },
-    {
-     "title": "Vast.ai: 276-entry assessment, 17 Critical returned as P4 or Duplicate, no fix confirmed on day 46",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/17",
-     "source": "Full Disclosure",
-     "summary": "Posted by security on Dec 07"
-    },
-    {
-     "title": "CC-4910 - TeamViewer Releases Updates Addressing Critical Vulnerability Chain",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4910",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 368,
-   "items": [
-    {
-     "title": "CVE-2026-124180 RPC Runtime Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124169 Windows Sensor Data Service Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124169",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124167 Windows USB Driver Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124167",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124162 Windows HTTP Protocol Stack Tampering Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124162",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124161 HTTP.sys Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124161",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-124160 Windows Mobile Device Management Information Disclosure Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124160",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 64,
-   "items": [
-    {
-     "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-     "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-     "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-     "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-     "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-     "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-     "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-     "source": "The Hacker News"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Weekly Update 533: The LifeStance Breach",
-     "url": "https://www.troyhunt.com/weekly-update-533/",
-     "source": "Troy Hunt"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Disruption with GitHub Actions",
-     "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-     "source": "GitHub"
     }
    ]
   }
