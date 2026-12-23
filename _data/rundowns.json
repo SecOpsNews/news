@@ -1,5 +1,192 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-23-pm",
+  "generated": "2026-12-23T14:55:19Z",
+  "title": "SecOps rundown, Wed 23 Dec afternoon: 10 critical, 60 advisories",
+  "counts": {
+   "last_24h": 218,
+   "critical": 10,
+   "advisories": 60,
+   "status": 26
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 25
+   },
+   {
+    "name": "GitHub",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 10,
+   "items": [
+    {
+     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+     "source": "Microsoft Security",
+     "summary": "In this article"
+    },
+    {
+     "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
+    },
+    {
+     "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived."
+    },
+    {
+     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+     "source": "SecurityWeek",
+     "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances."
+    },
+    {
+     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+     "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+     "source": "Dark Reading",
+     "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
+    },
+    {
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "source": "The Hacker News",
+     "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 60,
+   "items": [
+    {
+     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 72,
+   "items": [
+    {
+     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+     "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+     "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Financial services giant Voya discloses data breach affecting advisors",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "If someone you love is freaking out about AI, have them read this article",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+     "source": "The Register"
+    },
+    {
+     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 7,
+   "items": [
+    {
+     "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "How we built UDP flood protection for Cloudflare Realtime",
+     "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Introducing Autonomous WAF: The attack is in the pattern",
+     "url": "https://blog.cloudflare.com/autonomous-waf/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
+     "source": "Graham Cluley"
+    }
+   ]
+  },
+  "outages": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Missing Code Scanning/Quality runs on some PRs",
+     "url": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-22-pm",
   "generated": "2026-12-22T15:01:37Z",
   "title": "SecOps rundown, Tue 22 Dec afternoon: 3 critical, 3 advisories",
@@ -2350,198 +2537,6 @@
      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
      "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
-     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
-     "source": "Slack"
-    },
-    {
-     "title": "Notice: Hybrid Post-Quantum Encryption Updates",
-     "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-     "source": "Slack"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-09-pm",
-  "generated": "2026-12-09T22:28:55Z",
-  "title": "SecOps rundown, Wed 9 Dec afternoon: 11 critical, 703 advisories",
-  "counts": {
-   "last_24h": 709,
-   "critical": 11,
-   "advisories": 703,
-   "status": 5
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 3
-   },
-   {
-    "name": "Slack",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 11,
-   "items": [
-    {
-     "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-     "source": "The Register",
-     "summary": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its…"
-    },
-    {
-     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-     "source": "The Hacker News",
-     "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit."
-    },
-    {
-     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-     "source": "The Hacker News",
-     "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have…"
-    },
-    {
-     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-     "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-     "source": "The Hacker News",
-     "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network."
-    },
-    {
-     "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-     "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-     "source": "BleepingComputer",
-     "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
-    },
-    {
-     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-     "source": "The Hacker News",
-     "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 703,
-   "items": [
-    {
-     "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CC-4911 - Active Exploitation of Critical Microsoft .NET Framework Vulnerability (NemesIIS)",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4911",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4912 - Microsoft Releases December 2026 Security Updates",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4912",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-122879 Windows DNS Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122879",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-122878 Windows Biometric Service Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122878",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 45,
-   "items": [
-    {
-     "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-     "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-     "source": "The Register"
-    },
-    {
-     "title": "UK plans new powers to keep suspected hackers on a tight leash",
-     "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
-     "source": "The Register"
-    },
-    {
-     "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
-     "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-     "source": "The Register"
-    },
-    {
-     "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-     "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
-     "source": "The Register"
-    },
-    {
-     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft fixes boot issues caused by recent Windows updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-     "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-     "source": "SecurityWeek"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 6,
-   "items": [
-    {
-     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-     "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-     "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-     "source": "Krebs on Security"
     }
    ]
   },
