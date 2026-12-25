@@ -1,5 +1,182 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-25-pm",
+  "generated": "2026-12-25T14:48:33Z",
+  "title": "SecOps rundown, Fri 25 Dec afternoon: 12 critical, 13 advisories",
+  "counts": {
+   "last_24h": 43,
+   "critical": 12,
+   "advisories": 13,
+   "status": 7
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 7
+   }
+  ],
+  "critical": {
+   "total": 12,
+   "items": [
+    {
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information."
+    },
+    {
+     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+     "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+     "source": "Dark Reading",
+     "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+    },
+    {
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+     "source": "The Hacker News",
+     "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned."
+    },
+    {
+     "title": "MongoDB warns of critical flaw enabling admin password resets",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+     "source": "BleepingComputer",
+     "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
+    },
+    {
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    },
+    {
+     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 13,
+   "items": [
+    {
+     "title": "CCIJP - 84,944 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/CCIJP",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "CC-4929 - Microsoft Releases Security Advisory Addressing Vulnerability in SMB",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "Stanley Black & Decker - 4,571,203 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+     "source": "Have I Been Pwned"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 47,
+   "items": [
+    {
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+     "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+     "source": "The Register"
+    },
+    {
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+     "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+     "source": "The Register"
+    },
+    {
+     "title": "Healthcare Gets New AI-Focused Playbooks",
+     "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+     "source": "Dark Reading"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "source": "Cloudflare blog"
+    },
+    {
+     "title": "Smashing Security podcast #498: Christmas special 2026",
+     "url": "https://grahamcluley.com/smashing-security-podcast-498/",
+     "source": "Graham Cluley"
+    },
+    {
+     "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
+     "source": "Graham Cluley"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-24-pm",
   "generated": "2026-12-24T14:52:38Z",
   "title": "SecOps rundown, Thu 24 Dec afternoon: 12 critical, 62 advisories",
@@ -2306,207 +2483,6 @@
   },
   "blogs": {
    "total": 10,
-   "items": [
-    {
-     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-     "source": "Krebs on Security"
-    },
-    {
-     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-     "url": "https://blog.cloudflare.com/pq-your-domain/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Incident with Multiple GitHub Services",
-     "url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
-     "source": "GitHub"
-    },
-    {
-     "title": "Incident with Copilot",
-     "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
-     "source": "GitHub"
-    },
-    {
-     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
-     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
-     "source": "Slack"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-12-am",
-  "generated": "2026-12-12T00:32:26Z",
-  "title": "SecOps rundown, Sat 12 Dec morning: 46 critical, 655 advisories",
-  "counts": {
-   "last_24h": 168,
-   "critical": 46,
-   "advisories": 655,
-   "status": 17
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 13
-   },
-   {
-    "name": "GitHub",
-    "notices": 2
-   },
-   {
-    "name": "Slack",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 46,
-   "items": [
-    {
-     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-     "source": "BleepingComputer",
-     "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
-    },
-    {
-     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-     "source": "BleepingComputer",
-     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…"
-    },
-    {
-     "title": "Unpatched critical orjson Python library flaws allow code execution",
-     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-     "source": "BleepingComputer",
-     "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…"
-    },
-    {
-     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-     "source": "The Hacker News",
-     "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 655,
-   "items": [
-    {
-     "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 108,
-   "items": [
-    {
-     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft confirms Windows Hello issues after December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-     "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "FL Studio tells users 'please update' to fix code execution flaw",
-     "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Czech government shuts down IT systems to contain cyberattack",
-     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "GAIA-X needs a product, a price, and a support desk. Fast",
-     "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-     "source": "The Register"
-    },
-    {
-     "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-     "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "VIP passports exposed by Swiss cheese border security",
-     "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-     "source": "The Register"
-    },
-    {
-     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 13,
    "items": [
     {
      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
