@@ -1,5 +1,147 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-26-pm",
+  "generated": "2026-12-26T14:12:34Z",
+  "title": "SecOps rundown, Sat 26 Dec afternoon: 6 critical, 2 advisories",
+  "counts": {
+   "last_24h": 27,
+   "critical": 6,
+   "advisories": 2,
+   "status": 4
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 4
+   }
+  ],
+  "critical": {
+   "total": 6,
+   "items": [
+    {
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "source": "The Hacker News",
+     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page."
+    },
+    {
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information."
+    },
+    {
+     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+     "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+     "source": "Dark Reading",
+     "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+    },
+    {
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+     "source": "The Hacker News",
+     "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned."
+    },
+    {
+     "title": "MongoDB warns of critical flaw enabling admin password resets",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+     "source": "BleepingComputer",
+     "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
+    },
+    {
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 2,
+   "items": [
+    {
+     "title": "CCIJP - 84,944 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/CCIJP",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "CC-4929 - Microsoft Releases Security Advisory Addressing Vulnerability in SMB",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929",
+     "source": "NHS Digital"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 32,
+   "items": [
+    {
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
+     "source": "Graham Cluley"
+    }
+   ]
+  },
+  "outages": {
+   "total": 0,
+   "items": []
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-25-pm",
   "generated": "2026-12-25T14:48:33Z",
   "title": "SecOps rundown, Fri 25 Dec afternoon: 12 critical, 13 advisories",
@@ -2322,207 +2464,6 @@
      "title": "Incident with Copilot",
      "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
      "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-12-pm",
-  "generated": "2026-12-12T23:08:00Z",
-  "title": "SecOps rundown, Sat 12 Dec afternoon: 45 critical, 412 advisories",
-  "counts": {
-   "last_24h": 114,
-   "critical": 45,
-   "advisories": 412,
-   "status": 23
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 19
-   },
-   {
-    "name": "GitHub",
-    "notices": 2
-   },
-   {
-    "name": "Slack",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 45,
-   "items": [
-    {
-     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-     "source": "Microsoft Security",
-     "summary": "In this article"
-    },
-    {
-     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-     "source": "BleepingComputer",
-     "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
-    },
-    {
-     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-     "source": "BleepingComputer",
-     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…"
-    },
-    {
-     "title": "Unpatched critical orjson Python library flaws allow code execution",
-     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-     "source": "BleepingComputer",
-     "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…"
-    },
-    {
-     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 412,
-   "items": [
-    {
-     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-     "source": "Microsoft Security"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 98,
-   "items": [
-    {
-     "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-     "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-     "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft confirms Windows Hello issues after December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-     "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-     "source": "BleepingComputer"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 10,
-   "items": [
-    {
-     "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-     "source": "Krebs on Security"
-    },
-    {
-     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-     "url": "https://blog.cloudflare.com/pq-your-domain/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Incident with Multiple GitHub Services",
-     "url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
-     "source": "GitHub"
-    },
-    {
-     "title": "Incident with Copilot",
-     "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
-     "source": "GitHub"
-    },
-    {
-     "title": "Incident: Audit log events delayed in the Audit Logs UI and API",
-     "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
-     "source": "Slack"
     }
    ]
   }
