@@ -1,18 +1,18 @@
 [
  {
   "id": "secopsnews-rundown-2026-12-26-pm",
-  "generated": "2026-12-26T14:12:34Z",
+  "generated": "2026-12-26T18:53:39Z",
   "title": "SecOps rundown, Sat 26 Dec afternoon: 6 critical, 2 advisories",
   "counts": {
-   "last_24h": 27,
+   "last_24h": 33,
    "critical": 6,
    "advisories": 2,
-   "status": 4
+   "status": 2
   },
   "providers": [
    {
     "name": "Cloudflare",
-    "notices": 4
+    "notices": 2
    }
   ],
   "critical": {
@@ -75,6 +75,21 @@
    "total": 32,
    "items": [
     {
+     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+     "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "source": "BleepingComputer"
+    },
+    {
      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
      "source": "The Hacker News"
@@ -108,21 +123,6 @@
      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
      "source": "BleepingComputer"
-    },
-    {
-     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-     "source": "The Hacker News"
     }
    ]
   },
