@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-27T14:36:33Z",
+ "generated": "2026-12-28T17:52:27Z",
  "stars": 76,
  "counts": {
-  "last_24h": 16,
-  "critical": 1,
-  "advisories": 0,
+  "last_24h": 38,
+  "critical": 2,
+  "advisories": 8,
   "status": 1
  },
  "providers": [
@@ -38,6 +38,438 @@
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published": "2026-12-28T06:54:26Z",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160325: Easypanel tRPC Procedures services.wordpress.installPlugin os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160325",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160464: GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160464",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/79",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "Posted by Jan Hüber via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160465: GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 DNS Set api os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160465",
+   "published": "2026-12-28T06:54:25Z",
+   "summary": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published": "2026-12-28T06:54:24Z",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.",
+   "critical": false
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/80",
+   "published": "2026-12-28T06:54:24Z",
+   "summary": "Posted by Jan Hüber via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160639: Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160639",
+   "published": "2026-12-28T06:54:24Z",
+   "summary": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant…",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published": "2026-12-28T06:54:24Z",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/81",
+   "published": "2026-12-28T06:54:24Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-138599",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138599",
+   "published": "2026-12-28T06:54:23Z",
+   "summary": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/82",
+   "published": "2026-12-28T06:54:23Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160651: sshpiper before 1.6.4 Authentication Bypass via kubernetes and yaml Plugin TestPassword",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160651",
+   "published": "2026-12-28T06:54:23Z",
+   "summary": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorizedkeys. Unauthenticated…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/83",
+   "published": "2026-12-28T06:54:23Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160657: Papercut SMTP 8.0.0 before 8.1.1 Unauthenticated RCE via Rules API",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160657",
+   "published": "2026-12-28T06:54:22Z",
+   "summary": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/84",
+   "published": "2026-12-28T06:54:22Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160675: Magic before 24.5.19 Account Takeover via change-password Endpoint",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160675",
+   "published": "2026-12-28T06:54:22Z",
+   "summary": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/85",
+   "published": "2026-12-28T06:54:22Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160487: TRENDnet TEW-632BRP HNAP httpd httpd_main authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160487",
+   "published": "2026-12-28T06:54:21Z",
+   "summary": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpdmain of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization.…",
+   "critical": true
+  },
+  {
+   "source": "Full Disclosure",
+   "category": "advisory",
+   "title": "Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock",
+   "url": "https://seclists.org/fulldisclosure/2026/Dec/86",
+   "published": "2026-12-28T06:54:21Z",
+   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160690",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160690",
+   "published": "2026-12-28T06:54:21Z",
+   "summary": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote…",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published": "2026-12-28T06:54:21Z",
+   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160691",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160691",
+   "published": "2026-12-28T06:54:20Z",
+   "summary": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUBTOKEN, as proof of the repository owner's identity when the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160692",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160692",
+   "published": "2026-12-28T06:54:20Z",
+   "summary": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-157206",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157206",
+   "published": "2026-12-28T06:54:20Z",
+   "summary": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160694",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160694",
+   "published": "2026-12-28T06:54:19Z",
+   "summary": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160697",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160697",
+   "published": "2026-12-28T06:54:19Z",
+   "summary": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160603: Mercury MAX1500G dms os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160603",
+   "published": "2026-12-28T06:54:18Z",
+   "summary": "A vulnerability was detected in Mercury MAX1500G 1.01.0.3Build20240624Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160196: OrchestratorInc agent-orchestrator Terminal Mux WebSocket terminal_mux.go terminalMuxHandler authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160196",
+   "published": "2026-12-27T22:26:21Z",
+   "summary": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminalmux.go of the component Terminal Mux WebSocket.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160242: GoYourLife GOLiFE CARE X BLE Firmware out-of-bounds write",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160242",
+   "published": "2026-12-27T22:26:21Z",
+   "summary": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160307: Easypanel Container Shell containerShell authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160307",
+   "published": "2026-12-27T22:26:20Z",
+   "summary": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160308: Easypanel tRPC Endpoint projects.getDockerContainers authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160308",
+   "published": "2026-12-27T22:26:20Z",
+   "summary": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160309: Easypanel serviceLogs WebSocket Endpoint os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160309",
+   "published": "2026-12-27T22:26:19Z",
+   "summary": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160310: Easypanel Source Code Upload API Endpoint upload-code path traversal",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160310",
+   "published": "2026-12-27T22:26:19Z",
+   "summary": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160317: Tektronix Series DPO SetSFPAdapterInfo daemon os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160317",
+   "published": "2026-12-27T22:26:18Z",
+   "summary": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160320: QiYou iYouInstaller Kernel-Mode Driver JYWinRing0.sys sub_140001754 access control",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160320",
+   "published": "2026-12-27T22:26:18Z",
+   "summary": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "published": "2026-12-27T16:59:47Z",
+   "summary": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft,…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160176: D-Link DCS-6501LH aoni_ipc mydlink_set_hostname os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160176",
+   "published": "2026-12-27T16:59:36Z",
+   "summary": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlinksethostname of the component aoniipc. Performing a manipulation results in os command injection. It is possible to initiate the…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published": "2026-12-27T16:59:36Z",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160180: Linksys E5600 mod_session improper authentication",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160180",
+   "published": "2026-12-27T16:59:36Z",
+   "summary": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component modsession. Such manipulation leads to improper authentication. The attack may be…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160551: SadFile through 2.0 Authentication Bypass via islogin() Execution After Redirect",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160551",
+   "published": "2026-12-27T16:59:35Z",
+   "summary": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published": "2026-12-27T16:59:35Z",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160555: brook-web through 1.1 Unauthenticated OS Command Injection via /api/addport",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160555",
+   "published": "2026-12-27T16:59:35Z",
+   "summary": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160556: omxremote through 0.2.0 Path Traversal via file Parameter in /remove",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160556",
+   "published": "2026-12-27T16:59:34Z",
+   "summary": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160567: OpenCOOP opencode-plugin before 1.15.0 Missing Authentication via MCP Transport",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160567",
+   "published": "2026-12-27T16:59:34Z",
+   "summary": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160185: HestiaCP v-change-web-domain-ftp-path os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160185",
+   "published": "2026-12-27T16:59:33Z",
+   "summary": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftppath causes os command…",
+   "critical": true
+  },
   {
    "source": "Cloudflare",
    "category": "status",
@@ -343,132 +775,6 @@
    "published": "2026-12-26T02:24:45Z",
    "summary": "jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any…",
    "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "published": "2026-12-25T21:21:56Z",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "published": "2026-12-25T21:21:55Z",
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "published": "2026-12-25T21:21:55Z",
-   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "published": "2026-12-25T15:48:43Z",
-   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-143802: Vestel Smart Life API: Authorization Bypass Through User-Writable Cognito Attribute (custom:record_id)",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-143802",
-   "published": "2026-12-25T15:48:32Z",
-   "summary": "Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "published": "2026-12-25T15:48:32Z",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "published": "2026-12-25T15:48:31Z",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "published": "2026-12-25T15:48:31Z",
-   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "published": "2026-12-25T15:48:30Z",
-   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in…",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159629: ccsds CFDP module 0.4.0 through 1.0.8 Path Traversal via FilesystemBasedFilestore constructTarget",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159629",
-   "published": "2026-12-25T06:23:34Z",
-   "summary": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159640: Dokploy 0.28.0 before 0.31.0 OS Command Injection via Patch filePath",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159640",
-   "published": "2026-12-25T06:23:33Z",
-   "summary": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-113346",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-113346",
-   "published": "2026-12-25T06:23:33Z",
-   "summary": "Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "published": "2026-12-25T06:23:22Z",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "published": "2026-12-25T06:23:21Z",
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over…",
-   "critical": false
   }
  ]
 }
