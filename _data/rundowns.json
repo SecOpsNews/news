@@ -1,5 +1,181 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-29-pm",
+  "generated": "2026-12-29T15:48:23Z",
+  "title": "SecOps rundown, Tue 29 Dec afternoon: 11 critical, 86 advisories",
+  "counts": {
+   "last_24h": 179,
+   "critical": 11,
+   "advisories": 86,
+   "status": 9
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 6
+   },
+   {
+    "name": "AWS",
+    "notices": 3
+   }
+  ],
+  "critical": {
+   "total": 11,
+   "items": [
+    {
+     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+     "source": "The Hacker News",
+     "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in."
+    },
+    {
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "source": "SecurityWeek",
+     "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution."
+    },
+    {
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "source": "SecurityWeek",
+     "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments."
+    },
+    {
+     "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…"
+    },
+    {
+     "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+     "source": "The Hacker News",
+     "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild."
+    },
+    {
+     "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+     "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+     "source": "The Register",
+     "summary": "Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication…"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 86,
+   "items": [
+    {
+     "title": "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 38,
+   "items": [
+    {
+     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+     "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+     "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+     "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Citrix discloses breach, urges customers to rotate credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+     "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 0,
+   "items": []
+  },
+  "outages": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "url": "https://status.aws.amazon.com/",
+     "source": "AWS"
+    },
+    {
+     "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "url": "https://status.aws.amazon.com/",
+     "source": "AWS"
+    },
+    {
+     "title": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "url": "https://status.aws.amazon.com/",
+     "source": "AWS"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-28-pm",
   "generated": "2026-12-28T17:52:27Z",
   "title": "SecOps rundown, Mon 28 Dec afternoon: 2 critical, 8 advisories",
@@ -2106,188 +2282,6 @@
     {
      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Azure Storage experiencing issues across multiple regions",
-     "url": "https://azure.status.microsoft/en-us/status/",
-     "source": "Azure"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-16-am",
-  "generated": "2026-12-16T02:57:28Z",
-  "title": "SecOps rundown, Wed 16 Dec morning: 13 critical, 5 advisories",
-  "counts": {
-   "last_24h": 85,
-   "critical": 13,
-   "advisories": 5,
-   "status": 22
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 21
-   },
-   {
-    "name": "Azure",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 13,
-   "items": [
-    {
-     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-     "source": "BleepingComputer",
-     "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure…"
-    },
-    {
-     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-     "source": "BleepingComputer",
-     "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
-    },
-    {
-     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-     "source": "The Hacker News",
-     "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much."
-    },
-    {
-     "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-     "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-     "source": "SecurityWeek",
-     "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government."
-    },
-    {
-     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-     "source": "The Hacker News",
-     "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…"
-    },
-    {
-     "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-     "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-     "source": "SecurityWeek",
-     "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 5,
-   "items": [
-    {
-     "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Fnatic - 269,727 breached accounts",
-     "url": "https://haveibeenpwned.com/Breach/Fnatic",
-     "source": "Have I Been Pwned"
-    },
-    {
-     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-     "source": "Microsoft Security"
-    },
-    {
-     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-     "source": "Microsoft Security"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 50,
-   "items": [
-    {
-     "title": "Backup is now a security control: Building the 2027 MSP stack",
-     "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Official Windows Mailbird installer compromised to push malware",
-     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Barnes & Noble discloses data breach exposing customer info",
-     "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-     "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-     "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
-     "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-     "source": "The Register"
-    },
-    {
-     "title": "DORA Compliance for Irish Credit Unions: What 2027 Asks of You and How to Prepare",
-     "url": "https://grcsolutions.io/dora-compliance-for-irish-credit-unions/",
-     "source": "GRC Solutions"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 4,
-   "items": [
-    {
-     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
-     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "Detecting SilabRAT / SnappyClient C2 Traffic",
-     "url": "https://www.netresec.com/?page=Blog&month=2026-12&post=Detecting-SilabRAT-SnappyClient-C2-Traffic",
-     "source": "NETRESEC"
-    },
-    {
-     "title": "Programmable Flow Protection is now generally available",
-     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
      "source": "Cloudflare blog"
     }
    ]
