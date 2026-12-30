@@ -1,5 +1,191 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-30-pm",
+  "generated": "2026-12-30T15:14:09Z",
+  "title": "SecOps rundown, Wed 30 Dec afternoon: 18 critical, 108 advisories",
+  "counts": {
+   "last_24h": 148,
+   "critical": 18,
+   "advisories": 108,
+   "status": 19
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 15
+   },
+   {
+    "name": "AWS",
+    "notices": 3
+   },
+   {
+    "name": "Slack",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 18,
+   "items": [
+    {
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited…"
+    },
+    {
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
+    },
+    {
+     "title": "CC-4930 - PaperCut Releases Security Updates Addressing Exploited Chained Vulnerabilities in MF/NG",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4930",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "CC-4931 - Actively Exploited Critical Vulnerability CVE-2026-160777 in HaloPSA",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931",
+     "source": "NHS Digital",
+     "summary": "Severity: Medium"
+    },
+    {
+     "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+     "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+     "source": "The Hacker News",
+     "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution."
+    },
+    {
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "source": "BleepingComputer",
+     "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+    }
+   ]
+  },
+  "advisories": {
+   "total": 108,
+   "items": [
+    {
+     "title": "CC-4930 - PaperCut Releases Security Updates Addressing Exploited Chained Vulnerabilities in MF/NG",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4930",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CC-4931 - Actively Exploited Critical Vulnerability CVE-2026-160777 in HaloPSA",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+     "source": "Microsoft MSRC"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 58,
+   "items": [
+    {
+     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+     "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+     "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+     "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+     "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "source": "Krebs on Security"
+    }
+   ]
+  },
+  "outages": {
+   "total": 4,
+   "items": [
+    {
+     "title": "Incident: Some users seeing outdated information in Slack",
+     "url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+     "source": "Slack"
+    },
+    {
+     "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "url": "https://status.aws.amazon.com/",
+     "source": "AWS"
+    },
+    {
+     "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "url": "https://status.aws.amazon.com/",
+     "source": "AWS"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-29-pm",
   "generated": "2026-12-29T15:48:23Z",
   "title": "SecOps rundown, Tue 29 Dec afternoon: 11 critical, 86 advisories",
@@ -2106,193 +2292,6 @@
      "title": "Disruption with some GitHub services due to Docker outage",
      "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
      "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-16-pm",
-  "generated": "2026-12-16T17:58:40Z",
-  "title": "SecOps rundown, Wed 16 Dec afternoon: 14 critical, 93 advisories",
-  "counts": {
-   "last_24h": 145,
-   "critical": 14,
-   "advisories": 93,
-   "status": 24
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 23
-   },
-   {
-    "name": "Azure",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 14,
-   "items": [
-    {
-     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-     "source": "The Hacker News",
-     "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber."
-    },
-    {
-     "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-     "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-     "source": "The Register",
-     "summary": "An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing…"
-    },
-    {
-     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-     "source": "BleepingComputer",
-     "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure…"
-    },
-    {
-     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-     "source": "BleepingComputer",
-     "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
-    },
-    {
-     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-     "source": "The Hacker News",
-     "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much."
-    },
-    {
-     "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-     "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-     "source": "SecurityWeek",
-     "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 93,
-   "items": [
-    {
-     "title": "Chromium CVE-2026-148088: Improper output encoding in WebUI in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148088",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium CVE-2026-148052: Use after free in MediaStream in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium CVE-2026-148026: Incorrect authorization in Cache in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium CVE-2026-148024: Security issue in CacheStorage in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium CVE-2026-147984: Out of bounds read in CSS in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "Chromium CVE-2026-147966: Use after free in DOM in Google Chrome",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 75,
-   "items": [
-    {
-     "title": "AJ Bell admits intruder accessed customer account information",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-     "source": "The Register"
-    },
-    {
-     "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-     "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-     "source": "The Register"
-    },
-    {
-     "title": "Apple delays Watch features that overheard more than wearers bargained for",
-     "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-     "source": "The Register"
-    },
-    {
-     "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-     "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-     "source": "The Register"
-    },
-    {
-     "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-     "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-     "source": "The Register"
-    },
-    {
-     "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-     "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-     "source": "The Register"
-    },
-    {
-     "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-     "source": "The Register"
-    },
-    {
-     "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-     "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-     "source": "SecurityWeek"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 7,
-   "items": [
-    {
-     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-     "source": "Krebs on Security"
-    },
-    {
-     "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-     "url": "https://www.troyhunt.com/weekly-update-534/",
-     "source": "Troy Hunt"
-    },
-    {
-     "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
-     "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-     "source": "Troy Hunt"
-    },
-    {
-     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
-    {
-     "title": "Azure Storage experiencing issues across multiple regions",
-     "url": "https://azure.status.microsoft/en-us/status/",
-     "source": "Azure"
     }
    ]
   }
