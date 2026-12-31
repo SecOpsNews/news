@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-30T15:14:09Z",
+ "generated": "2026-12-31T15:19:05Z",
  "stars": 76,
  "counts": {
-  "last_24h": 148,
-  "critical": 18,
-  "advisories": 108,
-  "status": 19
+  "last_24h": 145,
+  "critical": 16,
+  "advisories": 68,
+  "status": 17
  },
  "providers": [
   {
    "name": "Cloudflare",
-   "notices": 15
+   "notices": 14
   },
   {
    "name": "Google Cloud",
@@ -18,7 +18,7 @@
   },
   {
    "name": "AWS",
-   "notices": 3
+   "notices": 0
   },
   {
    "name": "Azure",
@@ -26,7 +26,7 @@
   },
   {
    "name": "GitHub",
-   "notices": 0
+   "notices": 2
   },
   {
    "name": "Slack",
@@ -38,6 +38,1311 @@
   }
  ],
  "items": [
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "HYD (Hyderabad) on 2027-01-06",
+   "url": "https://www.cloudflarestatus.com/incidents/39m1rry8sjt1",
+   "published": "2026-12-31T09:48:23Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in HYD (Hyderabad) datacenter between 2027-01-06 16:30 and 2027-01-07 18:29 UTC.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159389: WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159389",
+   "published": "2026-12-31T09:34:53Z",
+   "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer:…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159678: WordPress Podlove Podcast Publisher plugin <= 4.5.10 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159678",
+   "published": "2026-12-31T09:34:52Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress allows SQL Injection.This issue…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159725: WordPress Groundhogg plugin <= 4.14.3 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159725",
+   "published": "2026-12-31T09:34:52Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Groundhogg Groundhogg groundhogg allows SQL Injection.This issue affects Groundhogg: from n/a through 4.14.3.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159748: WordPress Locatoraid Store Locator plugin <= 3.9.77 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159748",
+   "published": "2026-12-31T09:34:51Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator:…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162121: Mercury MAC1200R ated os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162121",
+   "published": "2026-12-31T09:34:51Z",
+   "summary": "A weakness has been identified in Mercury MAC1200R 2.0150228/2.0161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162122: Universidad de Chile SUCHAI Flight Software OBC cmdOBC.c obc_system os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162122",
+   "published": "2026-12-31T09:34:50Z",
+   "summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obcsystem of the file src/system/cmdOBC.c of the component OBC Command Handler.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162399: Resource-agents: resource-agents: redis agent runs commands as root from redis info output",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162399",
+   "published": "2026-12-31T09:34:50Z",
+   "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way,…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162124: Universidad de Chile SUCHAI Flight Software cmdTM.c tm_merge_file os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162124",
+   "published": "2026-12-31T09:34:49Z",
+   "summary": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tmmergefile of the file src/system/cmdTM.c. Executing a manipulation of the argument filename can lead…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162129: Vantiva SBG10 CM Web UI credential handler libarris_web.so cmWEB_ValidCredential stack-based overflow",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162129",
+   "published": "2026-12-31T09:34:49Z",
+   "summary": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEBValidCredential in the library libarrisweb.so of the component CM Web UI credential handler. Performing a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162432: Nessie before 0.110.2 Authentication Bypass via Dot Segments in Anonymous Path Matching",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162432",
+   "published": "2026-12-31T09:34:48Z",
+   "summary": "Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162435: Pangolin before 1.29.0 Authentication Bypass via ..; Path Segments in Rules",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162435",
+   "published": "2026-12-31T09:34:48Z",
+   "summary": "Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162484: COPA-DATA zenon Path Traversal in STRATONRT.EXE",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162484",
+   "published": "2026-12-31T09:34:47Z",
+   "summary": "In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate file names supplied in file operation requests. An unauthenticated remote attacker can use directory traversal sequences…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162487: COPA-DATA zenon Default Credentials for SQL Server Instance ZENON_2022",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162487",
+   "published": "2026-12-31T09:34:47Z",
+   "summary": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-147485: Alchemy Phraseanet subdefs_service_callback Arbitrary File Write Vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-147485",
+   "published": "2026-12-31T09:34:46Z",
+   "summary": "Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated remote attacker to write arbitrary file outside the intended directory and execute arbitrary code as app user by overwriting www/api.php…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159730: WordPress AutomatorWP plugin <= 6.1.7 - PHP Object Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159730",
+   "published": "2026-12-31T09:34:46Z",
+   "summary": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159746: WordPress WP Mailster plugin <= 1.9.2.0 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159746",
+   "published": "2026-12-31T09:34:45Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159755: WordPress Salon booking system plugin <= 10.33.2 - Privilege Escalation vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159755",
+   "published": "2026-12-31T09:34:45Z",
+   "summary": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160019: WordPress Invoices for WooCommerce plugin <= 3.2.1 - PHP Object Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160019",
+   "published": "2026-12-31T09:34:44Z",
+   "summary": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-103161: Security vulnerability around SA Plan engine and Rest API have been detected in BigFix Server Automation",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-103161",
+   "published": "2026-12-31T09:34:43Z",
+   "summary": "HCL BigFix Server Automation is affected by a Cleartext Transmission of Sensitive Information vulnerability in its SA REST API, which could allow an attacker capable of monitoring network traffic to intercept data…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162178: TOTOLINK A3700R VPN Lease cstecgi.cgi getVpnAccountCfg stack-based overflow",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162178",
+   "published": "2026-12-31T09:34:43Z",
+   "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.632220220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162566: openDCIM 20.01 before 26.02 Authentication Bypass via Default LDAP Credential",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162566",
+   "published": "2026-12-31T09:34:42Z",
+   "summary": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in loginldap.php that accepts the default LDAPDebugPassword emergency credential regardless of configured authentication mode.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162574: Craftplan before 0.6.2 Privilege Escalation via role Parameter in Registration",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162574",
+   "published": "2026-12-31T09:34:42Z",
+   "summary": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162577: Youtube-dl-REST through commit 7707808 OS Command Injection via /y2b/subtitle",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162577",
+   "published": "2026-12-31T09:34:41Z",
+   "summary": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162585: Ycode before 1.45.11 Missing Authorization via Default Designer Role",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162585",
+   "published": "2026-12-31T09:34:41Z",
+   "summary": "Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160460: Langfuse Worker Remote Code Execution",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160460",
+   "published": "2026-12-31T09:34:40Z",
+   "summary": "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-71999: Robustel M1200 before 5.3.7 Unauthenticated OS Command Injection via Login Username",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-71999",
+   "published": "2026-12-31T09:34:40Z",
+   "summary": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162192: Tenda AC6 libCfm.so GetUrlValue stack-based overflow",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162192",
+   "published": "2026-12-31T09:34:39Z",
+   "summary": "A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162631: eProsima Fast DDS: Potential Remote Code Execution: stack buffer overflow in `EDPStatic::fromProperty` via a manipulated SPDP DATA(p) when Static Endpoint Discovery is enabled",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162631",
+   "published": "2026-12-31T09:34:39Z",
+   "summary": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162644: eProsima Fast DDS: Heap-Buffer-Overflow (Write) in CacheChange_t::setFragmentSize() via DATA_FRAG Reassembly Sizing",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162644",
+   "published": "2026-12-31T09:34:38Z",
+   "summary": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162663: Aralez before 0.96.2 Incorrect Authorization via Forward Auth X-Forwarded-Uri",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162663",
+   "published": "2026-12-31T09:34:37Z",
+   "summary": "Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path. Unauthenticated attackers can…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162819: BaaRai ARTEX 0.7.2 Sandbox Escape via Shared-Browser Playwright MCP Tools",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162819",
+   "published": "2026-12-31T09:34:37Z",
+   "summary": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162826: BaaRai ARTEX 0.7.2 Shared-Browser Filename Argument Guard Bypass Leading to RCE",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162826",
+   "published": "2026-12-31T09:34:36Z",
+   "summary": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2022-51038: Virto Commerce Platform 3.0.0 before 3.216.0 Authentication Bypass via Hard-coded JWT Key",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2022-51038",
+   "published": "2026-12-31T09:34:36Z",
+   "summary": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162879: Magic before 23.5.19 Unauthenticated Path Traversal via download-pdf and download-txt",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162879",
+   "published": "2026-12-31T09:34:35Z",
+   "summary": "Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162891: LibreChat before 0.9.0 Authentication Bypass via Unverified Social and OpenID Emails",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162891",
+   "published": "2026-12-31T09:34:35Z",
+   "summary": "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162896: OAuth2 Proxy 7.5.1 before 7.15.5 Authentication Bypass via Skip-Auth Path Matching",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162896",
+   "published": "2026-12-31T09:34:34Z",
+   "summary": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162910: MikoPBX 2026.1.223 before 2026.12.32 Stored XSS via SIP User-Agent",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162910",
+   "published": "2026-12-31T09:34:34Z",
+   "summary": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162911: MikoPBX 2021.1.54 before 2026.12.32 Unauthenticated Dialplan Injection via Caller Number",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162911",
+   "published": "2026-12-31T09:34:33Z",
+   "summary": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...]…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-52351",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-52351",
+   "published": "2026-12-31T09:34:33Z",
+   "summary": "ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162918",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162918",
+   "published": "2026-12-31T09:34:32Z",
+   "summary": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162920",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162920",
+   "published": "2026-12-31T09:34:32Z",
+   "summary": "Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162635: Libre Space Foundation upsat-ecss-services ADCS Power Control Telecommand power_ctrl.c power_control_api stack-based overflow",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162635",
+   "published": "2026-12-31T09:34:31Z",
+   "summary": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function powercontrolapi of the file platform/adcs/powerctrl.c of the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128800: ICP DAS U-7526M Firmware - Missing Authentication for Critical Function",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128800",
+   "published": "2026-12-31T09:34:31Z",
+   "summary": "Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128801: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128801",
+   "published": "2026-12-31T09:34:30Z",
+   "summary": "OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "published": "2026-12-31T09:34:30Z",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128802: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128802",
+   "published": "2026-12-31T09:34:29Z",
+   "summary": "OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128803: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128803",
+   "published": "2026-12-31T09:34:29Z",
+   "summary": "OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128804: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128804",
+   "published": "2026-12-31T09:34:28Z",
+   "summary": "OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128805: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128805",
+   "published": "2026-12-31T09:34:28Z",
+   "summary": "OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128806: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128806",
+   "published": "2026-12-31T09:34:27Z",
+   "summary": "OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128807: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128807",
+   "published": "2026-12-31T09:34:27Z",
+   "summary": "OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128808: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128808",
+   "published": "2026-12-31T09:34:26Z",
+   "summary": "OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128809: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128809",
+   "published": "2026-12-31T09:34:26Z",
+   "summary": "OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128810: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128810",
+   "published": "2026-12-31T09:34:25Z",
+   "summary": "OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128811: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128811",
+   "published": "2026-12-31T09:34:24Z",
+   "summary": "OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "published": "2026-12-31T09:34:24Z",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128812: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128812",
+   "published": "2026-12-31T09:34:24Z",
+   "summary": "OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T09:34:24Z",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128813: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128813",
+   "published": "2026-12-31T09:34:23Z",
+   "summary": "OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "published": "2026-12-31T09:34:23Z",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128814: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128814",
+   "published": "2026-12-31T09:34:23Z",
+   "summary": "OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "published": "2026-12-31T09:34:23Z",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128815: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128815",
+   "published": "2026-12-31T09:34:22Z",
+   "summary": "OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published": "2026-12-31T09:34:22Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-128816: ICP DAS U-7526M Firmware - OS Command Injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-128816",
+   "published": "2026-12-31T09:34:22Z",
+   "summary": "OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "critical": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published": "2026-12-31T09:34:22Z",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-152453: WordPress Product Catalog Simple plugin <= 1.9.3 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-152453",
+   "published": "2026-12-31T09:34:21Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog Simple post-type-x allows Blind SQL Injection.This issue affects Product Catalog Simple:…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162739: ICP DAS UA-2200 LAN IPv4 Static IP ArmAngstromInstructionSet.js Lan2_SetIpv4StaticIp os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162739",
+   "published": "2026-12-31T09:34:21Z",
+   "summary": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1SetIpv4StaticIp/Lan2SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162740: ICP DAS UA-5200 Web Server CGI ArmAngstromInstructionSet.js _GetWebAllLink_ os command injection",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162740",
+   "published": "2026-12-31T09:34:20Z",
+   "summary": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function GetWebAllLink of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI…",
+   "critical": true
+  },
+  {
+   "source": "The Register",
+   "category": "news",
+   "title": "Phishers created fake video conference to fool CEO into giving up his password",
+   "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+   "published": "2026-12-31T09:34:20Z",
+   "summary": "Welcome back to PWNED, where we find new and exciting ways to suffer a security breach each week. This week’s scary tale involves an elaborate phishing attempt that led someone to install malware. Our tale of digital…",
+   "critical": false
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published": "2026-12-31T09:34:19Z",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "FRA (Frankfurt) on 2027-01-05",
+   "url": "https://www.cloudflarestatus.com/incidents/rsyi40yw9q9m",
+   "published": "2026-12-31T01:16:39Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in FRA (Frankfurt) datacenter on 2027-01-05 between 02:00 and 06:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "GitHub",
+   "category": "status",
+   "title": "Run start delays for Actions runners",
+   "url": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+   "published": "2026-12-31T01:16:35Z",
+   "summary": "Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160253: Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160253",
+   "published": "2026-12-31T01:07:40Z",
+   "summary": "Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application. Mojolicious is a web framework. A partial route, the kind Mojolicious::Plugin::Mount…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160256: Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160256",
+   "published": "2026-12-31T01:07:39Z",
+   "summary": "Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host. Mojo::URL parses and generates URLs. A URL without a host is written out with its path unchanged, so the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160258: Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160258",
+   "published": "2026-12-31T01:07:39Z",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The Proxy-Authorization header generated from the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160261: Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160261",
+   "published": "2026-12-31T01:07:38Z",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A Proxy-Authorization header…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160283: Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160283",
+   "published": "2026-12-31T01:07:38Z",
+   "summary": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers. Mojo::Content is the base class for HTTP message content. A Content-Length that is not a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160288: Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160288",
+   "published": "2026-12-31T01:07:37Z",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. clientread calls itself for…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160289: Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160289",
+   "published": "2026-12-31T01:07:37Z",
+   "summary": "Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. With…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160302: Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160302",
+   "published": "2026-12-31T01:07:36Z",
+   "summary": "Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies. Mojo::Server is the base class of the Mojolicious HTTP servers. Setting…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160305: Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160305",
+   "published": "2026-12-31T01:07:36Z",
+   "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160322: Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160322",
+   "published": "2026-12-31T01:07:35Z",
+   "summary": "Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout. Mojo::IOLoop::Server is the non-blocking TCP server used by the Mojolicious HTTP servers.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160334: Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160334",
+   "published": "2026-12-31T01:07:35Z",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. Each ping…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160338: Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160338",
+   "published": "2026-12-31T01:07:34Z",
+   "summary": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160427: Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160427",
+   "published": "2026-12-31T01:07:33Z",
+   "summary": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. add compares each new cookie…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160431: Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160431",
+   "published": "2026-12-31T01:07:33Z",
+   "summary": "Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed. Mojo::Message::Request represents an HTTP request. The path of the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160432: Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160432",
+   "published": "2026-12-31T01:07:33Z",
+   "summary": "Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed. Mojo::Message::Request represents an HTTP request.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160458",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160458",
+   "published": "2026-12-31T01:07:32Z",
+   "summary": "oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-157129: WordPress Gutenverse plugin <= 4.2.6 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157129",
+   "published": "2026-12-31T01:07:31Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gutenverse allows Blind SQL Injection.This issue affects Gutenverse: from n/a through 4.2.6.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159673: WordPress Tempera theme <= 1.8.4 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159673",
+   "published": "2026-12-31T01:07:31Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera tempera allows Blind SQL Injection.This issue affects Tempera: from n/a through 1.8.4.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159675: WordPress Responsive theme <= 6.5.5 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159675",
+   "published": "2026-12-31T01:07:30Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cyberchimps Responsive responsive allows Blind SQL Injection.This issue affects Responsive: from n/a through 6.5.5.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159722: WordPress Csomagpontok és szállítási címkék WooCommerce-hez plugin <= 4.3.5 - PHP Object Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159722",
+   "published": "2026-12-31T01:07:30Z",
+   "summary": "Deserialization of Untrusted Data vulnerability in Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez hungarian-pickup-points-for-woocommerce allows Object Injection.This issue affects Csomagpontok és…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159735: WordPress DirectoryPress plugin <= 3.7.1 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159735",
+   "published": "2026-12-31T01:07:29Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Designinvento DirectoryPress directorypress allows Blind SQL Injection.This issue affects DirectoryPress: from n/a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159752: WordPress Parabola theme <= 2.4.3 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159752",
+   "published": "2026-12-31T01:07:29Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Parabola parabola allows Blind SQL Injection.This issue affects Parabola: from n/a through 2.4.3.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162355",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162355",
+   "published": "2026-12-31T01:07:28Z",
+   "summary": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162356",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162356",
+   "published": "2026-12-31T01:07:28Z",
+   "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162357",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162357",
+   "published": "2026-12-31T01:07:27Z",
+   "summary": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-157155: WordPress Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress plugin < 1.5.6 - PHP Object Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157155",
+   "published": "2026-12-31T01:07:27Z",
+   "summary": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-158502: WordPress PeproDev Ultimate Invoice plugin <= 3.2.56 - PHP Object Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-158502",
+   "published": "2026-12-31T01:07:26Z",
+   "summary": "Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Object Injection.This issue affects PeproDev Ultimate Invoice: from n/a through 3.2.56.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-158972: WordPress WordLift plugin <= 3.54.20 - Privilege Escalation vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-158972",
+   "published": "2026-12-31T01:07:26Z",
+   "summary": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-159305: WordPress JobBoardWP – Job Board Listings and Submissions plugin <= 1.3.7 - SQL Injection vulnerability",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159305",
+   "published": "2026-12-31T01:07:25Z",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ultimate Member JobBoardWP – Job Board Listings and Submissions jobboardwp allows Blind SQL Injection.This issue…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-156502: Path Traversal in ZKTeco DL-852Q28B-LP camera",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-156502",
+   "published": "2026-12-31T01:07:25Z",
+   "summary": "ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server. This…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "published": "2026-12-31T01:07:23Z",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft Security",
+   "category": "advisory",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "published": "2026-12-31T01:07:15Z",
+   "summary": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our [December 11, 2026, customer…",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "published": "2026-12-31T01:07:13Z",
+   "summary": "Added FAQ information. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Microsoft MSRC",
+   "category": "advisory",
+   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "published": "2026-12-31T01:07:12Z",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162809: BaaRai ARTEX before 0.7.3 Improper Certificate Validation in HTTPS Global Egress Proxy",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162809",
+   "published": "2026-12-31T01:07:12Z",
+   "summary": "BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162808: BaaRai ARTEX from 0.5.1 before 0.7.3 Login Rate Limit Bypass via IPv6 Rotation",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162808",
+   "published": "2026-12-31T01:07:12Z",
+   "summary": "BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare",
+   "category": "status",
+   "title": "KBP (Kyiv) on 2027-01-06",
+   "url": "https://www.cloudflarestatus.com/incidents/sstcjw28byuk",
+   "published": "2026-12-30T19:51:56Z",
+   "summary": "Scheduled - We will be performing scheduled maintenance in KBP (Kyiv) datacenter on 2027-01-06 between 01:00 and 07:00 UTC.",
+   "critical": false
+  },
+  {
+   "source": "GitHub",
+   "category": "status",
+   "title": "Delays in Actions runner group updates",
+   "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+   "published": "2026-12-30T19:51:47Z",
+   "summary": "Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-126502: Omada Controller Unsafe Reflection Remote Code Execution",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-126502",
+   "published": "2026-12-30T19:42:23Z",
+   "summary": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation.…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-161295: Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) hard-coded shared service token",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161295",
+   "published": "2026-12-30T19:42:22Z",
+   "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-61522: cohere-terrarium through 1.0.1 Sandbox Escape via Unrestricted ctypes Module",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-61522",
+   "published": "2026-12-30T19:42:22Z",
+   "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-65691: Microweber CMS before 2.0.21 Unauthenticated Arbitrary Class Method Invocation via /api Dispatcher",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-65691",
+   "published": "2026-12-30T19:42:21Z",
+   "summary": "Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-89014: DrayTek VigorAP DrayOS5 before 5.1.2 Unauthenticated OS Command Injection via pid Parameter",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-89014",
+   "published": "2026-12-30T19:42:21Z",
+   "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the jsonproc handler of the libseeds.so web-management library. The handler…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-89015: DrayTek VigorAP DrayOS5 before 5.1.2 Authentication Bypass via Empty op=552 Request",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-89015",
+   "published": "2026-12-30T19:42:20Z",
+   "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162152: HasteHealth before 0.135.1 TOTP Brute Force via totp_verification_post()",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162152",
+   "published": "2026-12-30T19:42:19Z",
+   "summary": "HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts vulnerability in totpverificationpost() that lets attackers brute-force TOTP codes. Attackers who know a user's…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162163: Meteor before 3.3.4, 3.4.3, and 3.5.4 Prototype Pollution via EJSON $escape",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162163",
+   "published": "2026-12-30T19:42:19Z",
+   "summary": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted collection ID selector check. Unauthenticated DDP…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162164: Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162164",
+   "published": "2026-12-30T19:42:18Z",
+   "summary": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162279: debug: Remote debugger cookie is not checked for some kinds of clients",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162279",
+   "published": "2026-12-30T19:42:17Z",
+   "summary": "debug provides debugging functionality for Ruby. Prior to 1.11.2, debug does not enforce a configured connection cookie for DAP and CDP clients because those protocols cannot carry the cookie. When the remote…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162280: debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162280",
+   "published": "2026-12-30T19:42:17Z",
+   "summary": "debug provides debugging functionality for Ruby. From 1.6.0 until 1.11.2, debug improperly accepts an rdbg greeting that sends cookie: - or omits the cookie option instead of requiring the configured connection…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-161531: TRENDnet TEW-673GRU httpd HNAP handler authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161531",
+   "published": "2026-12-30T19:42:16Z",
+   "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-63468: OpenAM: Remote code execution via XACML policy import",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-63468",
+   "published": "2026-12-30T19:42:16Z",
+   "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2023-54432: PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2023-54432",
+   "published": "2026-12-30T19:42:15Z",
+   "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt.…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "published": "2026-12-30T19:42:15Z",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-161538: Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161538",
+   "published": "2026-12-30T19:42:15Z",
+   "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "published": "2026-12-30T19:42:15Z",
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-161581: Mercury B360G Dms Web Management uhttpdSetPassword authorization",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161581",
+   "published": "2026-12-30T19:42:14Z",
+   "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "published": "2026-12-30T19:42:14Z",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160433: Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160433",
+   "published": "2026-12-30T19:42:14Z",
+   "summary": "Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPTNAME prefix twice from some request paths under CGI and PSGI. Mojo::Message::Request represents an HTTP request. The prefix is removed…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "published": "2026-12-30T19:42:14Z",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160434: Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160434",
+   "published": "2026-12-30T19:42:13Z",
+   "summary": "Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths. Mojolicious::Routes::Pattern renders the paths that urlfor generates from routes. Values are inserted…",
+   "critical": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "news",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "published": "2026-12-30T19:42:13Z",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "critical": false
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160435: Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160435",
+   "published": "2026-12-30T19:42:13Z",
+   "summary": "Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly. Mojo::Date parses and generates HTTP dates. parse passes the year to Time::Local, which…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160437: Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160437",
+   "published": "2026-12-30T19:42:12Z",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The host name is not…",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-160443: Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160443",
+   "published": "2026-12-30T19:42:12Z",
+   "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default…",
+   "critical": true
+  },
+  {
+   "source": "NHS Digital",
+   "category": "advisory",
+   "title": "CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service",
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4932",
+   "published": "2026-12-30T19:42:01Z",
+   "summary": "Severity: High",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "published": "2026-12-30T19:42:01Z",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+   "critical": true
+  },
+  {
+   "source": "SecurityWeek",
+   "category": "news",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "published": "2026-12-30T19:42:01Z",
+   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
+   "critical": true
+  },
+  {
+   "source": "Cloudflare Radar",
+   "category": "cve",
+   "title": "CVE-2026-162579: Dograh before 1.56.0 Unauthenticated Object Write and Delete via MinIO Bucket Policy",
+   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162579",
+   "published": "2026-12-30T19:42:01Z",
+   "summary": "Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated…",
+   "critical": true
+  },
+  {
+   "source": "Dark Reading",
+   "category": "news",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "published": "2026-12-30T19:42:00Z",
+   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "critical": false
+  },
+  {
+   "source": "The Hacker News",
+   "category": "news",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "published": "2026-12-30T19:42:00Z",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+   "critical": true
+  },
+  {
+   "source": "Have I Been Pwned",
+   "category": "breach",
+   "title": "Vail Resorts - 8,945,406 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Vail",
+   "published": "2026-12-30T19:41:59Z",
+   "summary": "In December 2026, [ski resort operator Vail Resorts confirmed a data breach](https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/). The company had…",
+   "critical": false
+  },
   {
    "source": "Cloudflare",
    "category": "status",
@@ -171,258 +1476,6 @@
    "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161499",
    "published": "2026-12-30T11:59:03Z",
    "summary": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function networktestsh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160458",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160458",
-   "published": "2026-12-30T11:59:02Z",
-   "summary": "oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-157129: WordPress Gutenverse plugin <= 4.2.6 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157129",
-   "published": "2026-12-30T11:59:02Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gutenverse allows Blind SQL Injection.This issue affects Gutenverse: from n/a through 4.2.6.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159673: WordPress Tempera theme <= 1.8.4 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159673",
-   "published": "2026-12-30T11:59:01Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera tempera allows Blind SQL Injection.This issue affects Tempera: from n/a through 1.8.4.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159675: WordPress Responsive theme <= 6.5.5 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159675",
-   "published": "2026-12-30T11:59:01Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cyberchimps Responsive responsive allows Blind SQL Injection.This issue affects Responsive: from n/a through 6.5.5.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159722: WordPress Csomagpontok és szállítási címkék WooCommerce-hez plugin <= 4.3.5 - PHP Object Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159722",
-   "published": "2026-12-30T11:59:00Z",
-   "summary": "Deserialization of Untrusted Data vulnerability in Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez hungarian-pickup-points-for-woocommerce allows Object Injection.This issue affects Csomagpontok és…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159735: WordPress DirectoryPress plugin <= 3.7.1 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159735",
-   "published": "2026-12-30T11:59:00Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Designinvento DirectoryPress directorypress allows Blind SQL Injection.This issue affects DirectoryPress: from n/a…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159752: WordPress Parabola theme <= 2.4.3 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159752",
-   "published": "2026-12-30T11:58:59Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Parabola parabola allows Blind SQL Injection.This issue affects Parabola: from n/a through 2.4.3.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162355",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162355",
-   "published": "2026-12-30T11:58:58Z",
-   "summary": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162356",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162356",
-   "published": "2026-12-30T11:58:58Z",
-   "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162357",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162357",
-   "published": "2026-12-30T11:58:57Z",
-   "summary": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-156502: Path Traversal in ZKTeco DL-852Q28B-LP camera",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-156502",
-   "published": "2026-12-30T11:58:57Z",
-   "summary": "ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server. This…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162124: Universidad de Chile SUCHAI Flight Software cmdTM.c tm_merge_file os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162124",
-   "published": "2026-12-30T11:58:56Z",
-   "summary": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tmmergefile of the file src/system/cmdTM.c. Executing a manipulation of the argument filename can lead…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-157155: WordPress Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress plugin < 1.5.6 - PHP Object Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157155",
-   "published": "2026-12-30T11:58:56Z",
-   "summary": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-158502: WordPress PeproDev Ultimate Invoice plugin <= 3.2.56 - PHP Object Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-158502",
-   "published": "2026-12-30T11:58:55Z",
-   "summary": "Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Object Injection.This issue affects PeproDev Ultimate Invoice: from n/a through 3.2.56.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-158972: WordPress WordLift plugin <= 3.54.20 - Privilege Escalation vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-158972",
-   "published": "2026-12-30T11:58:55Z",
-   "summary": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159305: WordPress JobBoardWP – Job Board Listings and Submissions plugin <= 1.3.7 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159305",
-   "published": "2026-12-30T11:58:54Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ultimate Member JobBoardWP – Job Board Listings and Submissions jobboardwp allows Blind SQL Injection.This issue…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159389: WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159389",
-   "published": "2026-12-30T11:58:54Z",
-   "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer:…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159678: WordPress Podlove Podcast Publisher plugin <= 4.5.10 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159678",
-   "published": "2026-12-30T11:58:53Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress allows SQL Injection.This issue…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159725: WordPress Groundhogg plugin <= 4.14.3 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159725",
-   "published": "2026-12-30T11:58:53Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Groundhogg Groundhogg groundhogg allows SQL Injection.This issue affects Groundhogg: from n/a through 4.14.3.",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-159748: WordPress Locatoraid Store Locator plugin <= 3.9.77 - SQL Injection vulnerability",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-159748",
-   "published": "2026-12-30T11:58:52Z",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator:…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162121: Mercury MAC1200R ated os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162121",
-   "published": "2026-12-30T11:58:52Z",
-   "summary": "A weakness has been identified in Mercury MAC1200R 2.0150228/2.0161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162122: Universidad de Chile SUCHAI Flight Software OBC cmdOBC.c obc_system os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162122",
-   "published": "2026-12-30T11:58:51Z",
-   "summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obcsystem of the file src/system/cmdOBC.c of the component OBC Command Handler.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162399: Resource-agents: resource-agents: redis agent runs commands as root from redis info output",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162399",
-   "published": "2026-12-30T11:58:51Z",
-   "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way,…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162129: Vantiva SBG10 CM Web UI credential handler libarris_web.so cmWEB_ValidCredential stack-based overflow",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162129",
-   "published": "2026-12-30T11:58:50Z",
-   "summary": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEBValidCredential in the library libarrisweb.so of the component CM Web UI credential handler. Performing a…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162435: Pangolin before 1.29.0 Authentication Bypass via ..; Path Segments in Rules",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162435",
-   "published": "2026-12-30T11:58:50Z",
-   "summary": "Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162432: Nessie before 0.110.2 Authentication Bypass via Dot Segments in Anonymous Path Matching",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162432",
-   "published": "2026-12-30T11:58:49Z",
-   "summary": "Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162484: COPA-DATA zenon Path Traversal in STRATONRT.EXE",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162484",
-   "published": "2026-12-30T11:58:49Z",
-   "summary": "In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate file names supplied in file operation requests. An unauthenticated remote attacker can use directory traversal sequences…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162487: COPA-DATA zenon Default Credentials for SQL Server Instance ZENON_2022",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162487",
-   "published": "2026-12-30T11:58:48Z",
-   "summary": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to…",
    "critical": true
   },
   {
@@ -678,105 +1731,6 @@
    "critical": true
   },
   {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-126502: Omada Controller Unsafe Reflection Remote Code Execution",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-126502",
-   "published": "2026-12-30T02:46:36Z",
-   "summary": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-161295: Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) hard-coded shared service token",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161295",
-   "published": "2026-12-30T02:46:36Z",
-   "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-61522: cohere-terrarium through 1.0.1 Sandbox Escape via Unrestricted ctypes Module",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-61522",
-   "published": "2026-12-30T02:46:35Z",
-   "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-65691: Microweber CMS before 2.0.21 Unauthenticated Arbitrary Class Method Invocation via /api Dispatcher",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-65691",
-   "published": "2026-12-30T02:46:35Z",
-   "summary": "Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-89014: DrayTek VigorAP DrayOS5 before 5.1.2 Unauthenticated OS Command Injection via pid Parameter",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-89014",
-   "published": "2026-12-30T02:46:34Z",
-   "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the jsonproc handler of the libseeds.so web-management library. The handler…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-89015: DrayTek VigorAP DrayOS5 before 5.1.2 Authentication Bypass via Empty op=552 Request",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-89015",
-   "published": "2026-12-30T02:46:34Z",
-   "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162152: HasteHealth before 0.135.1 TOTP Brute Force via totp_verification_post()",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162152",
-   "published": "2026-12-30T02:46:33Z",
-   "summary": "HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts vulnerability in totpverificationpost() that lets attackers brute-force TOTP codes. Attackers who know a user's…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162163: Meteor before 3.3.4, 3.4.3, and 3.5.4 Prototype Pollution via EJSON $escape",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162163",
-   "published": "2026-12-30T02:46:33Z",
-   "summary": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted collection ID selector check. Unauthenticated DDP…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162164: Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162164",
-   "published": "2026-12-30T02:46:32Z",
-   "summary": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162279: debug: Remote debugger cookie is not checked for some kinds of clients",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162279",
-   "published": "2026-12-30T02:46:32Z",
-   "summary": "debug provides debugging functionality for Ruby. Prior to 1.11.2, debug does not enforce a configured connection cookie for DAP and CDP clients because those protocols cannot carry the cookie. When the remote…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-162280: debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-162280",
-   "published": "2026-12-30T02:46:31Z",
-   "summary": "debug provides debugging functionality for Ruby. From 1.6.0 until 1.11.2, debug improperly accepts an rdbg greeting that sends cookie: - or omits the cookie option instead of requiring the configured connection…",
-   "critical": true
-  },
-  {
    "source": "Krebs on Security",
    "category": "blog",
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -784,51 +1738,6 @@
    "published": "2026-12-30T02:46:31Z",
    "summary": "![](https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png)",
    "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-161531: TRENDnet TEW-673GRU httpd HNAP handler authorization",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161531",
-   "published": "2026-12-30T02:46:31Z",
-   "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-63468: OpenAM: Remote code execution via XACML policy import",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-63468",
-   "published": "2026-12-30T02:46:30Z",
-   "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2023-54432: PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2023-54432",
-   "published": "2026-12-30T02:46:30Z",
-   "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt.…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-161538: Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161538",
-   "published": "2026-12-30T02:46:29Z",
-   "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-161581: Mercury B360G Dms Web Management uhttpdSetPassword authorization",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-161581",
-   "published": "2026-12-30T02:46:29Z",
-   "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads…",
-   "critical": true
   },
   {
    "source": "Cloudflare",
@@ -2043,978 +2952,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
    "published": "2026-12-29T12:45:14Z",
    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
-   "published": "2026-12-29T03:02:51Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485",
-   "published": "2026-12-29T03:02:51Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453",
-   "published": "2026-12-29T03:02:51Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451",
-   "published": "2026-12-29T03:02:50Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333",
-   "published": "2026-12-29T03:02:50Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359",
-   "published": "2026-12-29T03:02:49Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
-   "published": "2026-12-29T03:02:49Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
-   "published": "2026-12-29T03:02:48Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
-   "published": "2026-12-29T03:02:48Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
-   "published": "2026-12-29T03:02:47Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
-   "published": "2026-12-29T03:02:47Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
-   "published": "2026-12-29T03:02:46Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
-   "published": "2026-12-29T03:02:46Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
-   "published": "2026-12-29T03:02:45Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
-   "published": "2026-12-29T03:02:45Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583",
-   "published": "2026-12-29T03:02:44Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160690",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160690",
-   "published": "2026-12-29T03:02:44Z",
-   "summary": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160691",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160691",
-   "published": "2026-12-29T03:02:44Z",
-   "summary": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUBTOKEN, as proof of the repository owner's identity when the…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
-   "published": "2026-12-29T03:02:43Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160692",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160692",
-   "published": "2026-12-29T03:02:43Z",
-   "summary": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
-   "published": "2026-12-29T03:02:43Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-157206",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157206",
-   "published": "2026-12-29T03:02:43Z",
-   "summary": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
-   "published": "2026-12-29T03:02:42Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160694",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160694",
-   "published": "2026-12-29T03:02:42Z",
-   "summary": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
-   "published": "2026-12-29T03:02:42Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160697",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160697",
-   "published": "2026-12-29T03:02:42Z",
-   "summary": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
-   "published": "2026-12-29T03:02:42Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160603: Mercury MAX1500G dms os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160603",
-   "published": "2026-12-29T03:02:41Z",
-   "summary": "A vulnerability was detected in Mercury MAX1500G 1.01.0.3Build20240624Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591",
-   "published": "2026-12-29T03:02:41Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160861: Baihu Panel 1.1.17 before 1.8.2 Missing Authentication via TravelProxyMiddleware",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160861",
-   "published": "2026-12-29T03:02:41Z",
-   "summary": "Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447",
-   "published": "2026-12-29T03:02:41Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160890: dumbproxy before 1.52.5 Improper Certificate Validation via utls-fp with sni or peername",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160890",
-   "published": "2026-12-29T03:02:40Z",
-   "summary": "dumbproxy before 1.52.5 contains an improper certificate validation vulnerability in TLSFactoryFromURL() that skips server certificate verification when upstream URLs combine utls-fp with sni or peername.…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69372 Windows Network File System Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372",
-   "published": "2026-12-29T03:02:40Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160891: RouteDNS before 1.0.6 Improper Hostname Verification in DTLS Client",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160891",
-   "published": "2026-12-29T03:02:40Z",
-   "summary": "RouteDNS before 1.0.6 contains an improper certificate hostname verification vulnerability in NewDTLSClient() in dtlsclient.go that sets the DTLS ServerName only when a bootstrap address is configured.…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342",
-   "published": "2026-12-29T03:02:40Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160897: Authorizer 2.0.0-rc.1 before 2.5.4 MFA Bypass via resend_otp Challenge Session",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160897",
-   "published": "2026-12-29T03:02:39Z",
-   "summary": "Authorizer 2.0.0-rc.1 before 2.5.4 contains an MFA bypass vulnerability that lets attackers obtain challenge sessions from ResendOTP by supplying only an e-mail or phone number. Attackers who can read a victim's…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331",
-   "published": "2026-12-29T03:02:39Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160357: Unauthenticated Remote Code Execution in Hitachi Content Platform",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160357",
-   "published": "2026-12-29T03:02:39Z",
-   "summary": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an…",
-   "critical": true
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
-   "published": "2026-12-29T03:02:39Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
-   "published": "2026-12-29T03:02:38Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
-   "published": "2026-12-29T03:02:38Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
-   "published": "2026-12-29T03:02:37Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
-   "published": "2026-12-29T03:02:37Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
-   "published": "2026-12-29T03:02:36Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
-   "published": "2026-12-29T03:02:36Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
-   "published": "2026-12-29T03:02:35Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "Microsoft MSRC",
-   "category": "advisory",
-   "title": "CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
-   "published": "2026-12-29T03:02:35Z",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-   "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-   "published": "2026-12-29T03:02:33Z",
-   "summary": "Launched in July 2026, ARTEX has only recently come onto the radar. As of December 2026, the offensive framework and cousins like CAIRN, CyberStrikeAI, HexStrike AI, and PentAGI have struck fear into the hearts of…",
-   "critical": false
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-   "published": "2026-12-29T03:02:32Z",
-   "summary": "Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication…",
-   "critical": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "published": "2026-12-29T03:02:32Z",
-   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "critical": true
-  },
-  {
-   "source": "The Register",
-   "category": "news",
-   "title": "Anthropic under fire for hoovering up metadata on Claude users",
-   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-   "published": "2026-12-29T03:02:32Z",
-   "summary": "If you use Claude Desktop or the Claude Code CLI, Anthropic might have collected a treasure trove of metadata about your system. A company employee has acknowledged that some of the data collection was part of a…",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "A Tour of Hacktivism in the United States",
-   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
-   "published": "2026-12-29T03:02:31Z",
-   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "published": "2026-12-29T03:02:31Z",
-   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "published": "2026-12-29T03:02:31Z",
-   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "critical": false
-  },
-  {
-   "source": "AWS",
-   "category": "status",
-   "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-   "url": "https://status.aws.amazon.com/",
-   "published": "2026-12-28T19:25:07Z",
-   "summary": "We are investigating an issue with Real-Time Metrics in the EU-CENTRAL-1 Region. Starting at 5:05 AM PST, some customers may see agent and queue counts displayed as zero in Real-Time Metrics reports, and real-time…",
-   "critical": false
-  },
-  {
-   "source": "AWS",
-   "category": "status",
-   "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-   "url": "https://status.aws.amazon.com/",
-   "published": "2026-12-28T19:25:06Z",
-   "summary": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate in the…",
-   "critical": false
-  },
-  {
-   "source": "AWS",
-   "category": "status",
-   "title": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-   "url": "https://status.aws.amazon.com/",
-   "published": "2026-12-28T19:25:05Z",
-   "summary": "We completed redriving the conversational analytics data at 9:00 AM PST, and reports for contacts handled during the impact window are now available. The issue has been resolved and the service is operating normally.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "AI Search Billing",
-   "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
-   "published": "2026-12-28T19:23:16Z",
-   "summary": "Resolved - This incident has been resolved.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "TPE (Taipei) on 2026-12-28",
-   "url": "https://www.cloudflarestatus.com/incidents/03zacwwtenm2",
-   "published": "2026-12-28T19:23:15Z",
-   "summary": "In Progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "Network Route Leak",
-   "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
-   "published": "2026-12-28T19:23:15Z",
-   "summary": "Resolved - One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare",
-   "category": "status",
-   "title": "YYZ (Toronto) on 2026-12-29",
-   "url": "https://www.cloudflarestatus.com/incidents/r7294z9nt765",
-   "published": "2026-12-28T19:23:14Z",
-   "summary": "Scheduled - We will be performing scheduled maintenance in YYZ (Toronto) datacenter on 2026-12-29 between 08:00 and 14:00 UTC.",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-84255: PrivateContent Free < 1.6.0 and PrivateContent 7.0 - 9.3.9 - Unauthenticated Account Takeover",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-84255",
-   "published": "2026-12-28T19:12:55Z",
-   "summary": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-149663: Privilege Escalation in Wing FTP Server",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-149663",
-   "published": "2026-12-28T19:12:55Z",
-   "summary": "Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads them with the loadfile() function without escaping their contents, so any data written into a…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-157923: Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+ extension 1.0.0-2.7.5",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157923",
-   "published": "2026-12-28T19:12:54Z",
-   "summary": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+ extension 1.0.0-2.7.5 - The char request value of the site Date view was concatenated into a database query without…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-157948: Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio extension 4.0.0-5.0.1",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-157948",
-   "published": "2026-12-28T19:12:54Z",
-   "summary": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio extension 4.0.0-5.0.1 - The char request value of the site Date view was concatenated into a database query without…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160819: XWiki Platform Wiki Application vulnerable to remote code execution via WikiManager.CreateWiki",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160819",
-   "published": "2026-12-28T19:12:53Z",
-   "summary": "XWiki Platform is a generic wiki platform. Any user with view right on the page WikiManager.CreateWiki, which includes unauthenticated users by default, can execute arbitrary code on the server with the rights of the…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-140888: HCL Digital Experience and Digital Experience Compose may be affected by multiple vulnerabilities in HCL code and in open source components.",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-140888",
-   "published": "2026-12-28T19:12:53Z",
-   "summary": "Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.",
-   "critical": true
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "published": "2026-12-28T19:12:50Z",
-   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.",
-   "critical": true
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "published": "2026-12-28T19:12:50Z",
-   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "published": "2026-12-28T19:12:49Z",
-   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "published": "2026-12-28T19:12:49Z",
-   "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "published": "2026-12-28T19:12:48Z",
-   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
-   "critical": false
-  },
-  {
-   "source": "Have I Been Pwned",
-   "category": "breach",
-   "title": "Mouvement Réformateur - 57,678 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/MR",
-   "published": "2026-12-28T19:12:36Z",
-   "summary": "On Christmas Day 2026, [Belgian political party Mouvement Réformateur (MR) suffered a data…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "published": "2026-12-28T19:12:36Z",
-   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-   "critical": false
-  },
-  {
-   "source": "Have I Been Pwned",
-   "category": "breach",
-   "title": "Leaked.cx - 327,296 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/LeakedCx",
-   "published": "2026-12-28T19:12:36Z",
-   "summary": "In December 2026, the unreleased music forum [Leaked.cx suffered a data breach](https://x.com/DailyDarkWeb/status/2137531019930595331) when an attacker copied its entire database. The data was subsequently published…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "published": "2026-12-28T19:12:35Z",
-   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-   "published": "2026-12-28T19:12:35Z",
-   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "published": "2026-12-28T19:12:35Z",
-   "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar…",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "published": "2026-12-28T19:12:34Z",
-   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-   "published": "2026-12-28T19:12:34Z",
-   "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).",
-   "critical": false
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "news",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "published": "2026-12-28T19:12:34Z",
-   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-   "published": "2026-12-28T19:12:34Z",
-   "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "published": "2026-12-28T19:12:33Z",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…",
-   "critical": false
-  },
-  {
-   "source": "Dark Reading",
-   "category": "news",
-   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-   "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-   "published": "2026-12-28T19:12:33Z",
-   "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "published": "2026-12-28T19:12:33Z",
-   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-   "published": "2026-12-28T06:54:26Z",
-   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.",
-   "critical": false
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160325: Easypanel tRPC Procedures services.wordpress.installPlugin os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160325",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin…",
-   "critical": true
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160464: GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160464",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/79",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "Posted by Jan Hüber via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160465: GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 DNS Set api os command injection",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160465",
-   "published": "2026-12-28T06:54:25Z",
-   "summary": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "published": "2026-12-28T06:54:24Z",
-   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.",
-   "critical": false
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/80",
-   "published": "2026-12-28T06:54:24Z",
-   "summary": "Posted by Jan Hüber via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160639: Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160639",
-   "published": "2026-12-28T06:54:24Z",
-   "summary": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant…",
-   "critical": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "news",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "published": "2026-12-28T06:54:24Z",
-   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without…",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/81",
-   "published": "2026-12-28T06:54:24Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-138599",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-138599",
-   "published": "2026-12-28T06:54:23Z",
-   "summary": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/82",
-   "published": "2026-12-28T06:54:23Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160651: sshpiper before 1.6.4 Authentication Bypass via kubernetes and yaml Plugin TestPassword",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160651",
-   "published": "2026-12-28T06:54:23Z",
-   "summary": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorizedkeys. Unauthenticated…",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/83",
-   "published": "2026-12-28T06:54:23Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160657: Papercut SMTP 8.0.0 before 8.1.1 Unauthenticated RCE via Rules API",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160657",
-   "published": "2026-12-28T06:54:22Z",
-   "summary": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and…",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/84",
-   "published": "2026-12-28T06:54:22Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160675: Magic before 24.5.19 Account Takeover via change-password Endpoint",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160675",
-   "published": "2026-12-28T06:54:22Z",
-   "summary": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can…",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/85",
-   "published": "2026-12-28T06:54:22Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "Cloudflare Radar",
-   "category": "cve",
-   "title": "CVE-2026-160487: TRENDnet TEW-632BRP HNAP httpd httpd_main authorization",
-   "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-160487",
-   "published": "2026-12-28T06:54:21Z",
-   "summary": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpdmain of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization.…",
-   "critical": true
-  },
-  {
-   "source": "Full Disclosure",
-   "category": "advisory",
-   "title": "Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock",
-   "url": "https://seclists.org/fulldisclosure/2026/Dec/86",
-   "published": "2026-12-28T06:54:21Z",
-   "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27",
-   "critical": false
-  },
-  {
-   "source": "SecurityWeek",
-   "category": "news",
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "published": "2026-12-28T06:54:21Z",
-   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
    "critical": false
   }
  ]

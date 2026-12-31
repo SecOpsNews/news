@@ -1,5 +1,191 @@
 [
  {
+  "id": "secopsnews-rundown-2026-12-31-pm",
+  "generated": "2026-12-31T15:19:05Z",
+  "title": "SecOps rundown, Thu 31 Dec afternoon: 16 critical, 68 advisories",
+  "counts": {
+   "last_24h": 145,
+   "critical": 16,
+   "advisories": 68,
+   "status": 17
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 14
+   },
+   {
+    "name": "GitHub",
+    "notices": 2
+   },
+   {
+    "name": "Slack",
+    "notices": 1
+   }
+  ],
+  "critical": {
+   "total": 16,
+   "items": [
+    {
+     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…"
+    },
+    {
+     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+     "source": "The Hacker News",
+     "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication."
+    },
+    {
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "source": "SecurityWeek",
+     "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog."
+    },
+    {
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+     "source": "The Hacker News",
+     "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar."
+    },
+    {
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited…"
+    },
+    {
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 68,
+   "items": [
+    {
+     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4932",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "Vail Resorts - 8,945,406 breached accounts",
+     "url": "https://haveibeenpwned.com/Breach/Vail",
+     "source": "Have I Been Pwned"
+    },
+    {
+     "title": "CC-4930 - PaperCut Releases Security Updates Addressing Exploited Chained Vulnerabilities in MF/NG",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4930",
+     "source": "NHS Digital"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 50,
+   "items": [
+    {
+     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Phishers created fake video conference to fool CEO into giving up his password",
+     "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+     "source": "The Register"
+    },
+    {
+     "title": "Vim flaw lets a crafted text file run commands when opened",
+     "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 1,
+   "items": [
+    {
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "source": "Krebs on Security"
+    }
+   ]
+  },
+  "outages": {
+   "total": 3,
+   "items": [
+    {
+     "title": "Run start delays for Actions runners",
+     "url": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+     "source": "GitHub"
+    },
+    {
+     "title": "Delays in Actions runner group updates",
+     "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+     "source": "GitHub"
+    },
+    {
+     "title": "Incident: Some users seeing outdated information in Slack",
+     "url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+     "source": "Slack"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-30-pm",
   "generated": "2026-12-30T15:14:09Z",
   "title": "SecOps rundown, Wed 30 Dec afternoon: 18 critical, 108 advisories",
@@ -2101,193 +2287,6 @@
      "url": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
      "source": "GitHub"
     },
-    {
-     "title": "Disruption with some GitHub services due to Docker outage",
-     "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-17-pm",
-  "generated": "2026-12-17T14:23:51Z",
-  "title": "SecOps rundown, Thu 17 Dec afternoon: 25 critical, 120 advisories",
-  "counts": {
-   "last_24h": 182,
-   "critical": 25,
-   "advisories": 120,
-   "status": 43
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 42
-   },
-   {
-    "name": "GitHub",
-    "notices": 1
-   }
-  ],
-  "critical": {
-   "total": 25,
-   "items": [
-    {
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-     "source": "The Hacker News",
-     "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild."
-    },
-    {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-     "source": "The Hacker News",
-     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday."
-    },
-    {
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "source": "The Hacker News",
-     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday."
-    },
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…"
-    },
-    {
-     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-     "source": "BleepingComputer",
-     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
-    },
-    {
-     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-     "source": "SecurityWeek",
-     "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure."
-    }
-   ]
-  },
-  "advisories": {
-   "total": 120,
-   "items": [
-    {
-     "title": "TTPnt / Windows Adversary Behavior,\tDetection & Evasion Framework",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/35",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC\tFILEDSN Processing",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/36",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Diagnostic String Formatting",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/37",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC Configuration File Path Processing",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/38",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "unixODBC 2.3.15pre Stack-Based Buffer Overflow in unixODBC ODBCINSTUI Environment Variable Processing",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/40",
-     "source": "Full Disclosure"
-    },
-    {
-     "title": "unixODBC 2.3.15pre Heap-Based Buffer Overflow in NNTP XHDR\tResponse Processing",
-     "url": "https://seclists.org/fulldisclosure/2026/Dec/41",
-     "source": "Full Disclosure"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 86,
-   "items": [
-    {
-     "title": "Redis recovering after attackers creamed creds, boosted backups",
-     "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-     "source": "The Register"
-    },
-    {
-     "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-     "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Resy dining reservation service taken offline after security incident",
-     "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Hostelworld data breach exposes guest bookings, contact details",
-     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-     "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-     "source": "Dark Reading"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 8,
-   "items": [
-    {
-     "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-     "url": "https://grahamcluley.com/smashing-security-podcast-497/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-     "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "A year in milliseconds: 2026 Radar Year in Review",
-     "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 1,
-   "items": [
     {
      "title": "Disruption with some GitHub services due to Docker outage",
      "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
