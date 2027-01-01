@@ -1,5 +1,187 @@
 [
  {
+  "id": "secopsnews-rundown-2027-01-01-pm",
+  "generated": "2027-01-01T15:50:48Z",
+  "title": "SecOps rundown, Fri 1 Jan afternoon: 9 critical, 7 advisories",
+  "counts": {
+   "last_24h": 81,
+   "critical": 9,
+   "advisories": 7,
+   "status": 16
+  },
+  "providers": [
+   {
+    "name": "Cloudflare",
+    "notices": 14
+   },
+   {
+    "name": "GitHub",
+    "notices": 2
+   }
+  ],
+  "critical": {
+   "total": 9,
+   "items": [
+    {
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+     "source": "The Hacker News",
+     "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…"
+    },
+    {
+     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+     "source": "SecurityWeek",
+     "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution."
+    },
+    {
+     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+     "source": "The Hacker News",
+     "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform."
+    },
+    {
+     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+     "source": "The Hacker News",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…"
+    },
+    {
+     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+     "source": "The Hacker News",
+     "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication."
+    },
+    {
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "source": "SecurityWeek",
+     "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog."
+    }
+   ]
+  },
+  "advisories": {
+   "total": 7,
+   "items": [
+    {
+     "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CC-4933 - Broadcom Releases Security Updates for Multiple VMware Products",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4933",
+     "source": "NHS Digital"
+    },
+    {
+     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+     "source": "Microsoft Security"
+    },
+    {
+     "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+     "source": "Microsoft MSRC"
+    },
+    {
+     "title": "CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4932",
+     "source": "NHS Digital"
+    }
+   ]
+  },
+  "headlines": {
+   "total": 40,
+   "items": [
+    {
+     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+     "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+     "source": "The Register"
+    },
+    {
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "source": "BleepingComputer"
+    },
+    {
+     "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+     "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+     "source": "SecurityWeek"
+    },
+    {
+     "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+     "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+     "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+     "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  "blogs": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+     "url": "https://www.troyhunt.com/weekly-update-536/",
+     "source": "Troy Hunt"
+    },
+    {
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "source": "Krebs on Security"
+    }
+   ]
+  },
+  "outages": {
+   "total": 2,
+   "items": [
+    {
+     "title": "Run start delays for Actions runners",
+     "url": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+     "source": "GitHub"
+    },
+    {
+     "title": "Delays in Actions runner group updates",
+     "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+     "source": "GitHub"
+    }
+   ]
+  }
+ },
+ {
   "id": "secopsnews-rundown-2026-12-31-pm",
   "generated": "2026-12-31T15:19:05Z",
   "title": "SecOps rundown, Thu 31 Dec afternoon: 16 critical, 68 advisories",
@@ -2098,198 +2280,6 @@
     {
      "title": "Incident with GitHub services",
      "url": "https://www.githubstatus.com/incidents/clgx3d626whl",
-     "source": "GitHub"
-    }
-   ]
-  }
- },
- {
-  "id": "secopsnews-rundown-2026-12-18-pm",
-  "generated": "2026-12-18T18:57:34Z",
-  "title": "SecOps rundown, Fri 18 Dec afternoon: 41 critical, 96 advisories",
-  "counts": {
-   "last_24h": 204,
-   "critical": 41,
-   "advisories": 96,
-   "status": 47
-  },
-  "providers": [
-   {
-    "name": "Cloudflare",
-    "notices": 45
-   },
-   {
-    "name": "GitHub",
-    "notices": 2
-   }
-  ],
-  "critical": {
-   "total": 41,
-   "items": [
-    {
-     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
-     "source": "NHS Digital",
-     "summary": "Severity: High"
-    },
-    {
-     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
-     "source": "NHS Digital",
-     "summary": "Severity: Medium"
-    },
-    {
-     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-     "source": "SecurityWeek",
-     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files."
-    },
-    {
-     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access."
-    },
-    {
-     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-     "source": "BleepingComputer",
-     "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
-    }
-   ]
-  },
-  "advisories": {
-   "total": 96,
-   "items": [
-    {
-     "title": "CC-4925 - Exploited Vulnerabilities in Mitel MiCollab",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4926 - PHP Releases Security Updates addressing Critical Vulnerabilities",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4926",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances",
-     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4927",
-     "source": "NHS Digital"
-    },
-    {
-     "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
-     "source": "Microsoft MSRC"
-    },
-    {
-     "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
-     "source": "Microsoft MSRC"
-    }
-   ]
-  },
-  "headlines": {
-   "total": 99,
-   "items": [
-    {
-     "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-     "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-     "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-     "source": "Dark Reading"
-    },
-    {
-     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "1Password links November security breach to fake job interview",
-     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-     "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Microsoft Security Scan Triggered Major Azure Outage",
-     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-     "source": "BleepingComputer"
-    },
-    {
-     "title": "Fake Job Interview Led to 1Password Data Breach",
-     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-     "source": "SecurityWeek"
-    },
-    {
-     "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-     "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-     "source": "The Register"
-    }
-   ]
-  },
-  "blogs": {
-   "total": 7,
-   "items": [
-    {
-     "title": "How My Internet Spaceship Got Pwned",
-     "url": "https://scotthelme.co.uk/how-my-internet-spaceship-got-pwned/",
-     "source": "Scott Helme"
-    },
-    {
-     "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-     "url": "https://grahamcluley.com/smashing-security-podcast-497/",
-     "source": "Graham Cluley"
-    },
-    {
-     "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-     "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-     "source": "Cloudflare blog"
-    },
-    {
-     "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-     "source": "Cloudflare blog"
-    }
-   ]
-  },
-  "outages": {
-   "total": 2,
-   "items": [
-    {
-     "title": "Incident with GitHub Services",
-     "url": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
-     "source": "GitHub"
-    },
-    {
-     "title": "Disruption with some GitHub services due to Docker outage",
-     "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
      "source": "GitHub"
     }
    ]
